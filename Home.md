@@ -1,3 +1,3 @@
 Welcome to the golem wiki!
 
-[About Golem]()
+[[About Golem|about]]
