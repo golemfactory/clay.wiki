@@ -62,3 +62,8 @@ Steps 1 and 2 below are covered in more detail here: http://docs.python-guide.or
    ```
 
 That's it!
+
+Useful links: 
+* http://docs.python-guide.org/en/latest/dev/virtualenvs/
+* http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
+
