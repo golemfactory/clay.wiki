@@ -16,5 +16,6 @@
   - `sudo pip install netifaces`
   - `sudo pip install pyelliptic`
   - `sudo pip install pysha3`
+  - `sudo pip install rlp`
 
 
