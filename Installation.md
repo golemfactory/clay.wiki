@@ -10,6 +10,6 @@
   - `sudo pip install openexr`
 
 3.  Install packages:
-  - `sudo pip install ipaddr netifaces psutil pyelliptic pysha3 pystun rlp`
+  - `sudo pip install ipaddr netifaces peewee==2.6.4 psutil pyelliptic pysha3 pystun rlp`
 
 
