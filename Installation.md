@@ -10,12 +10,6 @@
   - `sudo pip install openexr`
 
 3.  Install packages:
-  - `sudo pip install psutil`
-  - `sudo pip install ipaddr`
-  - `sudo pip install pystun`
-  - `sudo pip install netifaces`
-  - `sudo pip install pyelliptic`
-  - `sudo pip install pysha3`
-  - `sudo pip install rlp`
+  - `sudo pip install ipaddr netifaces psutil pyelliptic pysha3 pystun rlp`
 
 
