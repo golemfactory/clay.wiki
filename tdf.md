@@ -16,23 +16,27 @@ Golem task should be an implementation of a class `Task` (from golem/task/task_b
 
 1. `build_task`
 
-`Task` instance should implement methods:
+All `Task` methods should be called by `TaskManager`. `Task` instance should implement methods:
 
 1.  `initialize(self)`
 
-     Called by `TaskManager` after adding new task. 
+     Called after adding a new task, may initialize or create some resources or do other required operations. In Blender render task it usually doesn't have to do anything. 
 
 2. `query_extra_data(self, perf_index, num_cores=1, client_id=None)`
 
-    Called by `TaskManager` when a node asks with given parameters asks for a new subtask to compute. It should   return a `ComputeTaskDef` if a new subtask was assigned or None otherwise. 
+    Called when a node asks with given parameters asks for a new subtask to compute. It should   return a `ComputeTaskDef` if a new subtask was assigned or None otherwise. 
 
 3. `short_extra_data_repr(self, perf_index)`
 
-    Should return a short string with general task description.  
+    Should return a short string with general task description that may be used for logging or stats gathering. 
 
 4. `needs_computation`
 
+    Return True if there are still some subtasks that may be dispended, ie. there are subtasks that were never dispended or subtasks that don't pass verification and must be computed again (todo: tasks that has not been computed by sufficient number of nodes). 
+
 5. `computation_started`
+
+
 
 6. `computation_finished`
 
@@ -60,8 +64,10 @@ Golem task should be an implementation of a class `Task` (from golem/task/task_b
 
 18. `get_price_mod`
 
-19. `get_trust_mod`
+    Return price modifier for given subtask. This number may be taken into account during 
+19. `get_trust_mod(self, subtask_id)`
 
+    Return trust modifier for given subtask. This number may be taken into account during increasing or decreasing trust for given node after successful or failed computation. 
 
 # Golem Renderer Task
 
