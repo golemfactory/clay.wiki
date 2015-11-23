@@ -26,26 +26,33 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
     Called when a node asks with given parameters asks for a new subtask to compute. It should   return a `ComputeTaskDef` if a new subtask was assigned or None otherwise. 
 
-3. `short_extra_data_repr(self, perf_index)`
+3. `short_extra_data_repr(self, perf_index=None)`
 
-    Should return a short string with general task description that may be used for logging or stats gathering. 
+    Should return a short string with general task description that may be used for logging or stats gathering. Performance index is optional and will be needed only in a very specific scenarios. 
 
-4. `needs_computation`
+4. `needs_computation(self)`
 
     Return True if there are still some subtasks that may be dispended, ie. there are subtasks that were never dispended or subtasks that don't pass verification and must be computed again (todo: tasks that has not been computed by sufficient number of nodes). 
 
-5. `computation_started`
+5. `computation_finished(self, subtask_id, task_result, dir_manager=None, result_type=0)`
 
+    Inform about finished subtask computations. Result type should be 0 for data (binary data that should be unziped) or files (list of a files that have already been sent). dir_manager should be a directory manager that will allow to get access to the proper directories where results are kept. 
 
+6. `computation_failed(self, subtask_id)`
 
+   Inform task that computation of a task with given id has failed. 
 
-6. `computation_finished`
+7. `verify_subtask(self, subtask_id)`
 
-7. `computation_failed`
+    Verify given subtask, return True if subtask passes the verification. More about [[verification|verification]].
 
-8. `verify_subtask`
+8. `verify_task(self)`
 
-9. `get_total_tasks`
+    Verify whole task, return True if task passes the verification. 
+
+9. `get_total_tasks(self)`
+
+    
 
 10. `get_total_chunks`
 
@@ -57,18 +64,27 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 14. `accept_results_delay`
 
-15. `prepare_resource_delta`
+15. `prepare_resource_delta(self, task_id, resource_header)`
 
-16. `test_task`
+    Method that is useful for old sending reosurces method. 
 
-17. `update_task_state`
+17. `update_task_state(self, task_state)`
 
-18. `get_price_mod`
+    Update task information taking into account new task state. For example change result preview, move files to different directory or write some informations. 
 
-    Return price modifier for given subtask. This number may be taken into account during 
+18. `get_price_mod(self, subtask_id)`
+
+    Return price modifier for given subtask. This number may be taken into computing total amount that should be payed for this task. 
+
 19. `get_trust_mod(self, subtask_id)`
 
     Return trust modifier for given subtask. This number may be taken into account during increasing or decreasing trust for given node after successful or failed computation. 
+
+Functions that may be added: 
+
+19. `computation_started`
+
+    Will be called after the first part of a task. 
 
 # Golem Renderer Task
 
