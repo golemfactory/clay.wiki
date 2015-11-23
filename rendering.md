@@ -1,4 +1,5 @@
 ["A beginners guide to bitmaps"](http://paulbourke.net/dataformats/bitmaps/)
+
 ["Fotorealistyczny rendering w MentalRay"](http://www.forum3d.pl/f3dwork.php?md=sa&id=22&pg=32)
 
 h1. Kolory
@@ -12,6 +13,7 @@ h1. Typy plików
 * **EXR** - otwarty format zapisu obrazów HDR. Piksele reprezentowane są przez 16-bitowe (half format) lub 32-bitowe liczby zmiennopozycyjne. http://www.openexr.com/
 
 h1. Renderery
+* **LuxRender** - [LuxRender wiki](http://www.luxrender.net/wiki/Main_Page)
 
 * **Mental Ray** - renderer produkcyjnej jakości obecnie rozwijany przez Nvidię, wspiera rozpraszanie po farmach renderingowych. Jest zintegrowany z AutoCAD, Revit, 3ds Max, Maya, Softimage, Catia, Creo, Cinema 4D, FreeForm, Domus 3d, Visoft. Może być też zakupiony w wersji Standalone.  Dane mogą być dostarczona poprzez API lub pliki sceny .mi. 
 "(...) the mental ray renderer renders rectangular blocks called buckets. The order in which the buckets are rendered can vary, depending on the method you choose. By default, mental ray uses the Hilbert method, which picks the next bucket to render based on the cost of switching to the next one. Because objects can be discarded from the memory to render other objects, it’s important to avoid having to reload the same object multiple times."
