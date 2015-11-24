@@ -76,9 +76,10 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 15. `accept_results_delay(self)`
      Right know this method is called after a node informs that he has finished computation and wants to send results. It returns float. If a float is equal -1.0, than client wasn't waiting for this result and connection is dropped. If delay is equal to 0.0 than results are receive at once, otherwise information about delay is send to the computing node (and he should retry sending results after this time). Name of this method should be changed, see [issue](https://github.com/imapp-pl/golem/issues/27). 
 
-16. `prepare_resource_delta(self, task_id, resource_header)`
+16. `get_resources(self, task_id, resource_header, resource_type=0)`
 
-    Method that is useful for old sending resources method. It compares resources that were declared by client in a resource_header and creates a zip file with lacking ones. Task_id in this method is unnecessary and should be replaced with list of subtasks_id, see [issue](https://github.com/imapp-pl/golem/issues/26). 
+    Compare resources that were declared by client in a resource_header and prepare lacking one. Method of
+    preparing resources depends from declared resource_type Task_id in this method is unnecessary and should be replaced with list of subtasks_id, see [issue](https://github.com/imapp-pl/golem/issues/26). Resource type equal to 0 means that resources should be ziped and named of a ziped file should be return. Resource type equal to 1 means that resources should be send with resource network, ie. a pair containing `TaskResourceHeader` and a list of all necessary hash files should be return. 
 
 17. `update_task_state(self, task_state)`
 
