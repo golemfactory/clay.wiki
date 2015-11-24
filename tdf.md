@@ -66,7 +66,7 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 15. `prepare_resource_delta(self, task_id, resource_header)`
 
-    Method that is useful for old sending reosurces method. 
+    Method that is useful for old sending resources method. It compares resources that were declared by client in a resource_header and creates a zip file with lacking ones. Task_id in this method is unnecessary and should be replaced with list of subtasks_id, see [issue](https://github.com/imapp-pl/golem/issues/26). 
 
 17. `update_task_state(self, task_state)`
 
