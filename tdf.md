@@ -16,7 +16,7 @@ Golem task should be an implementation of a class `Task` (from golem/task/task_b
 
 1. `build_task`
 
-All `Task` methods should be called by `TaskManager`. `Task` instance should implement methods:
+All methods should be called by `TaskManager`. `Task` instance should implement methods:
 
 1.  `initialize(self)`
 
@@ -92,11 +92,18 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 19. `get_trust_mod(self, subtask_id)`
 
-    Return trust modifier for given subtask. This number may be taken into account during increasing or decreasing trust for given node after successful or failed computation. 
+    Return trust modifier for given subtask. This number may be taken into account during increasing or decreasing trust for given node after successful or failed computation.
+20. `abort(self)`
+
+    Abort task and all computations.
+
+21. `add_resoursces(self, resource)`
+
+   Add new resources to a file. Right now it's used only with resouce network sending method, after splitting resources into hash-files, the list of hash-files is given to a task as a resource. This methods is exceptionally called by `Client`. 
 
 Functions that may be added: 
 
-20. `computation_started`
+22. `computation_started`
 
     Will be called after the first part of a task. 
 
