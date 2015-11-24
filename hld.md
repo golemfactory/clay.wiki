@@ -1,0 +1,21 @@
+# Golem High Level Design
+
+## Golem Node
+
+A daemon/service that sustains connection to Golem Network. It accepts task execution requests from trusted parties and offers tasks execution coming from the Network. It is controlled through RPC (e.g. Golem CLI, Golem GUI). One instance per machine is enough for multiple users.
+
+Technologies:
+- JSON RPC
+
+## Golem Task Definition Framework (???)
+
+A set of libraries and tools for defining/implementing a Golem task (aka Golem SDK).
+
+## Golem CLI
+
+Command line interface for controlling Golem Node.
+
+## Golem GUI
+
+Graphical User Interface for controlling Golem Node.
+   
