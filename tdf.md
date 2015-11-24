@@ -62,7 +62,8 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 13. `get_progress`
 
-14. `accept_results_delay`
+14. `accept_results_delay(self)`
+     Right know this method is called after a node informs that he has finished computation and wants to send results. It returns float. If a float is equal -1.0, than client wasn't waiting for this result and connection is dropped. If delay is equal to 0.0 than results are receive at once, otherwise information about delay is send to the computing node (and he should retry sending results after this time). Name of this method should be changed, see [issue](https://github.com/imapp-pl/golem/issues/27). 
 
 15. `prepare_resource_delta(self, task_id, resource_header)`
 
