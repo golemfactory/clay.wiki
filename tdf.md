@@ -52,28 +52,33 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 9. `get_total_tasks(self)`
 
+    Return total number of tasks that should be computed
+
+10. `get_active_tasks(self)`
+
+    Return tasks that are currently being computed (may or may not included tasks that has been already computed). 
+    Number should be between 0 and total tasks number. 
+
+11. `get_tasks_left(self)`
+
+    Return tasks that are still waiting for being computed (may or may not include tasks that didn't pass verification method). Number should be between 0 and total tasks number.  
     
+12. `get_progress(self)`
 
-10. `get_total_chunks`
+    Return task computation progress, return number between 0.0 and 1.0. Usually it should just count finished subtask to all subtask ration. 
 
-11. `get_active_chunks`
-
-12. `get_chunks_left`
-
-13. `get_progress`
-
-14. `accept_results_delay(self)`
+13. `accept_results_delay(self)`
      Right know this method is called after a node informs that he has finished computation and wants to send results. It returns float. If a float is equal -1.0, than client wasn't waiting for this result and connection is dropped. If delay is equal to 0.0 than results are receive at once, otherwise information about delay is send to the computing node (and he should retry sending results after this time). Name of this method should be changed, see [issue](https://github.com/imapp-pl/golem/issues/27). 
 
-15. `prepare_resource_delta(self, task_id, resource_header)`
+14. `prepare_resource_delta(self, task_id, resource_header)`
 
     Method that is useful for old sending resources method. It compares resources that were declared by client in a resource_header and creates a zip file with lacking ones. Task_id in this method is unnecessary and should be replaced with list of subtasks_id, see [issue](https://github.com/imapp-pl/golem/issues/26). 
 
-17. `update_task_state(self, task_state)`
+15. `update_task_state(self, task_state)`
 
     Update task information taking into account new task state. For example change result preview, move files to different directory or write some informations. 
 
-18. `get_price_mod(self, subtask_id)`
+16. `get_price_mod(self, subtask_id)`
 
     Return price modifier for given subtask. This number may be taken into computing total amount that should be payed for this task. 
 
@@ -83,7 +88,7 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 Functions that may be added: 
 
-19. `computation_started`
+17. `computation_started`
 
     Will be called after the first part of a task. 
 
