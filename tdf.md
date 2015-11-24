@@ -34,51 +34,57 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
     Return True if there are still some subtasks that may be dispended, ie. there are subtasks that were never dispended or subtasks that don't pass verification and must be computed again (todo: tasks that has not been computed by sufficient number of nodes). 
 
-5. `computation_finished(self, subtask_id, task_result, dir_manager=None, result_type=0)`
+5. `finished_computation(self)`
+   Return True if all subtasks has been computed and has passed verification. 
+
+6. `computation_finished(self, subtask_id, task_result, dir_manager=None, result_type=0)`
 
     Inform about finished subtask computations. Result type should be 0 for data (binary data that should be unziped) or files (list of a files that have already been sent). dir_manager should be a directory manager that will allow to get access to the proper directories where results are kept. 
 
-6. `computation_failed(self, subtask_id)`
+7. `computation_failed(self, subtask_id)`
 
    Inform task that computation of a task with given id has failed. 
 
-7. `verify_subtask(self, subtask_id)`
+8. `verify_subtask(self, subtask_id)`
 
     Verify given subtask, return True if subtask passes the verification. More about [[verification|verification]].
 
-8. `verify_task(self)`
+9. `verify_task(self)`
 
     Verify whole task, return True if task passes the verification. 
 
-9. `get_total_tasks(self)`
+10. `get_total_tasks(self)`
 
     Return total number of tasks that should be computed
 
-10. `get_active_tasks(self)`
+11. `get_active_tasks(self)`
 
     Return tasks that are currently being computed (may or may not included tasks that has been already computed). 
     Number should be between 0 and total tasks number. 
 
-11. `get_tasks_left(self)`
+12. `get_tasks_left(self)`
 
     Return tasks that are still waiting for being computed (may or may not include tasks that didn't pass verification method). Number should be between 0 and total tasks number.  
-    
-12. `get_progress(self)`
+   
+13. `restart(self)`
+    Restart all subtask computation for this task.
+ 
+14. `get_progress(self)`
 
     Return task computation progress, return number between 0.0 and 1.0. Usually it should just count finished subtask to all subtask ration. 
 
-13. `accept_results_delay(self)`
+15. `accept_results_delay(self)`
      Right know this method is called after a node informs that he has finished computation and wants to send results. It returns float. If a float is equal -1.0, than client wasn't waiting for this result and connection is dropped. If delay is equal to 0.0 than results are receive at once, otherwise information about delay is send to the computing node (and he should retry sending results after this time). Name of this method should be changed, see [issue](https://github.com/imapp-pl/golem/issues/27). 
 
-14. `prepare_resource_delta(self, task_id, resource_header)`
+16. `prepare_resource_delta(self, task_id, resource_header)`
 
     Method that is useful for old sending resources method. It compares resources that were declared by client in a resource_header and creates a zip file with lacking ones. Task_id in this method is unnecessary and should be replaced with list of subtasks_id, see [issue](https://github.com/imapp-pl/golem/issues/26). 
 
-15. `update_task_state(self, task_state)`
+17. `update_task_state(self, task_state)`
 
     Update task information taking into account new task state. For example change result preview, move files to different directory or write some informations. 
 
-16. `get_price_mod(self, subtask_id)`
+18. `get_price_mod(self, subtask_id)`
 
     Return price modifier for given subtask. This number may be taken into computing total amount that should be payed for this task. 
 
@@ -88,7 +94,7 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 Functions that may be added: 
 
-17. `computation_started`
+20. `computation_started`
 
     Will be called after the first part of a task. 
 
