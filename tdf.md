@@ -67,6 +67,7 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
     Return tasks that are still waiting for being computed (may or may not include tasks that didn't pass verification method). Number should be between 0 and total tasks number.  
    
 13. `restart(self)`
+
     Restart all subtask computation for this task.
  
 14. `get_progress(self)`
