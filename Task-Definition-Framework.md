@@ -69,6 +69,10 @@ All methods should be called by `TaskManager`. `Task` instance should implement 
 13. `restart(self)`
 
     Restart all subtask computation for this task.
+
+14. `restart_subtask(self, subtask_id)`
+
+    Restart given subtask, ie. mark this subtask as failed and send this part of computation again to different client. 
  
 14. `get_progress(self)`
 
@@ -114,4 +118,5 @@ Rendering Tasks should implement a few additional methods that will be connected
 1. `query_extra_data_for_test_task`
 
    This function is called by `TaskTester`, it should return `ComputeTaskDef` for very small and quick subtask that will be used to check definition correctness. 
+
 
