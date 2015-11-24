@@ -24,7 +24,7 @@ All `Task` methods should be called by `TaskManager`. `Task` instance should imp
 
 2. `query_extra_data(self, perf_index, num_cores=1, client_id=None)`
 
-    Called when a node asks with given parameters asks for a new subtask to compute. It should   return a `ComputeTaskDef` if a new subtask was assigned or None otherwise. 
+    Called when a node asks with given parameters asks for a new subtask to compute. It should   return a `ComputeTaskDef` if a new subtask was assigned or None otherwise. Client_id in that method should be changed to key_id, see [issue](https://github.com/imapp-pl/golem/issues/23). 
 
 3. `short_extra_data_repr(self, perf_index=None)`
 
