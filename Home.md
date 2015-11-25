@@ -8,6 +8,11 @@ Welcome to the golem wiki!
 * [[P2P|p2p]]
 
 ***
+Security:
+* [[VM|VM security]]
+* [[P2P|P2P security]]
+
+***
 Use cases:
 * [[Rendering|rendering]]
 
