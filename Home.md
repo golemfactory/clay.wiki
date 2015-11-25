@@ -6,6 +6,8 @@ Welcome to the golem wiki!
 * [[Golem Task|Golem Task]]
 * [[Task Definition Framework|Task Definition Framework]]
 * [[P2P|p2p]]
+* [[Transaction system|transaction system]]
+* [[Reputation system|reputation system]]
 
 ***
 Security:
