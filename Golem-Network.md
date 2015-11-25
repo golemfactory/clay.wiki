@@ -64,14 +64,15 @@ Reputation messages:
 
 Task negotiation:
 
-* `MessageWantToComputeTask`
-* `MessageCannotAssignTask`
-* `MessageTaskToCompute`
+* `MessageWantToComputeTask` - volunteer to compute task. 
+* `MessageCannotAssignTask` - refuse to assign task to this node.
+* `MessageTaskToCompute` - send `ComputeTaskDef` to node when he was chosen for computation. 
 
 Sending task resources:
 
-* `MessageResourceFormat`
-* `MessageAcceptResourceFormat`
+* `MessageGetResource` - ask requesting node for resources to assigned task. 
+* `MessageResourceFormat` - send information about resource format (sending files with producer or zipped file in one message). 
+* `MessageAcceptResourceFormat` - accept proposed resource format and allow requester nodes to start sending. 
 * `MessagetDeltaParts`
 
 Returning results:
