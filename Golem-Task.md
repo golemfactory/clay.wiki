@@ -119,4 +119,40 @@ Rendering Tasks should implement a few additional methods that will be connected
 
    This function is called by `TaskTester`, it should return `ComputeTaskDef` for very small and quick subtask that will be used to check definition correctness. 
 
+## Implemented redering tasks
+
+### Blender Render Task
+
+Main task that we should work with, it takes blend scene and run blender to compute it. It uses python script called blendercrop to change rendering window for different subtasks. Than all parts are paste together. 
+
+### Lux Render Task
+
+Second main task that we should work with, it takes .lxs scene and run luxconsole to compute it. It's a progressive renderer and work in a different way than other renderes. It renders a whole scene (not just a part of it) but with a small number of samples. Final results are save in two files: .flm that allows to resume computation and graphic files (.exr, .png) that is only used to generate preview. Flm result files are merged with luxmerge software. 
+
+### PBRT Task
+
+POC basic rendering task with open source pbrt renderer. We won't have time to develop it for Golem Renderer. 
+
+### Vray Task
+
+Rendering task for commercial VRay Renderer. We won't have time to develop it for Golem Renderer.
+
+### 3DS Max Task
+
+Rendering task for commercial 3DS Max renderers, especially Mental Ray. We won't have time to develop it for Golem Renderer.
+
+## Other tasks
+
+### Python GNR Task
+
+Simplest task - just add a python source code and execute it on every machine. Doesn't care about resources or verification. It should be only run from gnradmmain. The code is quite old and may not work fully. May be kept only for some test purpose, shouldn't be part of Golem Renderer. 
+
+### Info Task
+
+This tasks sends node state snapshot to node manager. It's was only for play (poc) purpose and should not be longer needed. Sending information to stat server should be done in traditional way.
+
+### Update other Golems Task
+
+This is very dangerous task that replace computing Golem code with a given directory. It's pretty useful and should be left for development process until we add full support for Virtual Machine. After that it can be removed. 
+
 
