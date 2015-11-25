@@ -6,7 +6,7 @@ In the future there will be developed template for task definition, providing pu
 
 
 ***
-
+Right now adding new tasks to Golem is simple but connecting them with user interface and logic is quite complicated and should be simplified. 
 In the Golem GNR example to add a new task user must:
 
 1. Create new task code with a class that inherits after `GNRTask`, `RenderingTask` or `FrameRenderingTask` and put it in the `examples/gnr/task` directory. Implement task builder class that inherits after GNRTaskBuilder, RenderingTaskBuilder or FrameRenderingTaskBuilder.
