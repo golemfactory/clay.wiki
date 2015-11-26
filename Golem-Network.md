@@ -73,7 +73,8 @@ Sending task resources:
 * `MessageGetResource` - ask requesting node for resources to assigned task. 
 * `MessageResourceFormat` - send information about resource format (sending files with producer or zipped file in one message). 
 * `MessageAcceptResourceFormat` - accept proposed resource format and allow requester nodes to start sending. 
-* `MessagetDeltaParts`
+* `MessageResource` - old method for sending resource through task network. 
+* `MessagetDeltaParts` - new method for sending information about resources that need to be collected through resource network. 
 
 Returning results:
 
@@ -102,9 +103,8 @@ Nat traversal messages:
 ### Resource network specific messages
 
 
-* `MessageGetResource`
-* `MessageResourc`
-* `MessagePushResourc`
+
+* `MessagePushResource`
 * `MessageHasResource`
 * `MessageWantResource`
 * `MessagePullResource`
@@ -115,10 +115,10 @@ Nat traversal messages:
 
 ### Manager network specific messages 
 
-_this is old manager implementation = this messages should not be useful anymore_
+_this is old manager implementation = this messages should not be useful and they probably don't work anymore_
 
-* `MessagePeerStatus`
-* `MessageKillNode`
-* `MessageKillAllNodes`
-* `MessageNewTask`
-* `MessageNewNodes`
+* `MessagePeerStatus` - send peer state snapshot to Golem manager. 
+* `MessageKillNode` - ask node to kill himself. 
+* `MessageKillAllNodes` - ask node to kill himself and all other nodes on this machine. 
+* `MessageNewTask` - ask node to add an example task to the network
+* `MessageNewNodes` - ask node to start other nodes on his machine. 
