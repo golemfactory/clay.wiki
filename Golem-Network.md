@@ -86,15 +86,19 @@ Returning results:
 
 Nat traversal messages:
 
-* `MessageStartSessionResponse` - 
-* `MessageNatPunch`
-* `MessageWaitForNatTraverse`
-* `MessageNatPunchFailure`
-* `MessageMiddleman`
-* `MessageJoinMiddlemanConn`
-* `MessageBeingMiddlemanAccepted`
-* `MessageMiddlemanAccepted`
-* `MessageMiddlemanReady`
+* `MessageStartSessionResponse` - inform node that asked for task session with this node that it has been started and he can send his request.  
+* `MessageNatPunch` - if a node1 can't start connection with node2 he send this message to node3 and asks him for help with nat punch.  
+* `MessageWaitForNatTraverse` - node3 send this message to node1 to inform him that he establish connection with node2 and node1 should end this connection and start listening on the same port. 
+* `MessageNatPunchFailure` - inform node1 that node2 was not able to establish connection through nat hole. 
+
+Middleman messages: 
+
+* `MessageMiddleman` - ask other node to became middleman, keep two task sessions with nodes that want to communicate with each other and pass messages between them. 
+* `MessageBeingMiddlemanAccepted` - inform node that this node accepted being middleman. 
+* `MessageJoinMiddlemanConn` - ask node communicate with other through middleman connection (sending node
+   is the middleman and connection with other node is already opened).
+* `MessageMiddlemanAccepted` - accept join middleman proposal. 
+* `MessageMiddlemanReady` - inform node that send MessageMiddleman that connection with other side has been established. 
 
 ***
 
