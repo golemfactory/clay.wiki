@@ -37,13 +37,11 @@ Task messages:
 
 Nat traversal messages (for task session):
 
-* `MessageWantToStartTaskSession`
-* `MessageSetTaskSession`
-* `MessageNatHole`
-* `MessageNatTraverseFailure`
-* `MessageInformAboutNatTraverseFailure`
-* `MessageNatTraverseFailure`
-* `MessageInformAboutNatTraverseFailure`
+* `MessageWantToStartTaskSession` - ask this node to start task session with given node. 
+* `MessageSetTaskSession` - pass information about node that want to start task session with another node. 
+* `MessageNatHole` - inform node that there may be speciallyl prepared nat hole that may allow him to start task session connection with another node. 
+* `MessageNatTraverseFailure` - inform node that prepared nat hole that other node wasn't able to use this.
+* `MessageInformAboutNatTraverseFailure` - pass information about nat traverse failure to specific node. 
 
 Resource messages:
 
@@ -78,16 +76,17 @@ Sending task resources:
 
 Returning results:
 
-* `MessageReportComputedTask`
-* `MessageGetTaskResult`
-* `MessageTaskResult`
-* `MessageTaskFailure`
-* `MessageSubtaskResultAccepted`
-* `MessageSubtaskResultRejected`
+* `MessageReportComputedTask` - inform requester about finished computation.
+* `MessageGetTaskResult` - ask computing node to send results (with or without possible delay). 
+* `MessageTaskFailure` - inform requester about task computation failure. 
+* `MessageSubtaskResultAccepted` - inform computing node that task result pass verification.
+* `MessageSubtaskResultRejected` - inform computing node that task result doesn't pass verification.
+* `MessageTaskResult` - __old message, not used anymore__ computing node is sending task results inside this message. 
+
 
 Nat traversal messages:
 
-* `MessageStartSessionResponse`
+* `MessageStartSessionResponse` - 
 * `MessageNatPunch`
 * `MessageWaitForNatTraverse`
 * `MessageNatPunchFailure`
@@ -104,12 +103,12 @@ Nat traversal messages:
 
 
 
-* `MessagePushResource`
-* `MessageHasResource`
-* `MessageWantResource`
-* `MessagePullResource`
-* `MessagePullAnswer`
-* `MessageSendResource`
+* `MessagePushResource` - inform that expected number of copies of resource should be pushed to the network. 
+* `MessageHasResource` - answer that this node already has this resource. 
+* `MessageWantResource` - ask node to send specific resource. 
+* `MessagePullResource` - ask node if it has specific resource. 
+* `MessagePullAnswer` - inform other node whether this node has or has not specific node. 
+* `MessageSendResource` - __old message, not used anymore__ ask node for a specific resource.
 
 ***
 
