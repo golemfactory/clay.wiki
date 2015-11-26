@@ -100,7 +100,7 @@ Middleman messages:
 * `MessageMiddlemanAccepted` - accept join middleman proposal. 
 * `MessageMiddlemanReady` - inform node that send MessageMiddleman that connection with other side has been established. 
 
-Middleman protocol:
+Middleman connection steps:
 
 1. **node1** --> X _cannot connect_ **node2**
 
