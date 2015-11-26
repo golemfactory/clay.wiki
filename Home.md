@@ -5,7 +5,7 @@ Welcome to the golem wiki!
 * [[High Level Design]]
 * [[Golem Task|Golem Task]]
 * [[Task Definition Framework|Task Definition Framework]]
-* [[P2P|p2p]]
+* [[Golem Network|Golem Network]]
 * [[Transaction system|transaction system]]
 * [[Reputation system|reputation system]]
 
