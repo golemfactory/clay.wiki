@@ -87,7 +87,7 @@ If **node1** cannot start task connection with **node2** and doesn't have P2P co
 
 1. **node1** --`MessageSetTaskSession` --> **node3**
 2. **node3** --`MessageSetTaskSession` --> to all his neighbours
-3. **nodex** --`MessageWantToStartTaskSession --> **node2**
+3. **nodex** --`MessageWantToStartTaskSession` --> **node2**
 4. On task network after hello messages: **node2**--`MessageStartSessionResponse`--> **node1**
 
 If **node1** want connection with **node2** but **node2** cannot start connection with **node1** either and his NAT service is not probably supporting task punching: start middleman procedure (see task network). 
