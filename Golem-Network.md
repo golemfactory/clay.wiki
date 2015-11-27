@@ -214,7 +214,7 @@ Middleman connection steps:
 1. **node1** --> X _cannot connect_ **node2**
 2. **node1** -- `MessageMiddleman` --> **node3**
 3. **node3** -- `MessageBeingMiddlemanAccepted` --> **node1**
-4. **node3** -- `MessageMiddleman` --> **node2**
+4. **node3** -- `MessageJoinMiddlemanConn` --> **node2**
 5. **node2** -- `MessageMiddlemanAccepted` --> **node3**
 6. **node3** -- `MessageMiddlemanReady` --> **node1**
 7 **node1** -- _message encrypted with node2 key_ --> **node3** -- _message encrypted with node2 key_ --> **node2**
