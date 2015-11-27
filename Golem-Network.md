@@ -17,26 +17,24 @@ Network topology should be based on Kademlia-like protocol (there is a beginning
 * `MessageRandVal` - send back signed random value that was added to hello message.
 * `MessageChallengeSolution` - send back signed solution to challenge that was added to hello message. 
 
-Starting connection:
-
+Starting connection when **node2** doesn't have enough connections:
  
 1. **node1** --`MessageHello` --> **node2**    
-
-2. **node2** checks if it has enough incomming connections.  
-    - If yes:  
-3.a Send information about **node2** closest neighboursh: **node2** --`MessagePeers` --> **node1**  
-4.a **node2** --> `MessageDisconnect` --> **node1**  
-   - If no:  
-3.b **node2** verifies it's key by sending signed random value:   
-     **node2** --`MessageRandVal`--> **node1**   
+2. **node2** verifies it's key by sending signed random value:   
+  **node2** --`MessageRandVal`--> **node1**   
      or by sending signed challenge solution:  
      **node2** --`MessageChallengeSolution`--> **node1**   
-4.b  If node2 doesn't send message first: **node2** --`MessageHello`--> **node1** 
+3. **node2** -- `MessageHello` --> **node1** (**node1** does steps 1-2, but doesn't do step 3). 
+
+Starting connection when **node2** has enough connections:
+
+1. **node1** --`MessageHello` --> **node2**    
+2. Send information about **node2** closest neighboursh: **node2** --`MessagePeers` --> **node1**  
+3. **node2** --> `MessageDisconnect` --> **node1**  
 
 Network syncing: 
 
 1. **node1** --`MessagePing`--> **node2**
-
 2. **node2** --`MessagePong`--> **node1** (inform `P2PServer` that node2 is still active). 
 
 ***
@@ -66,6 +64,11 @@ Task messages:
 * `MessageTasks` - send task headers. 
 * `MessageRemoveTask` - remove task from known task headers.
 
+Getting new tasks:
+
+1. **node1** -- `MessageGetTasks` --> **node2**
+2. **node2** -- `MessageTasks` --> **node1**
+
 Nat traversal messages (for task session):
 
 * `MessageWantToStartTaskSession` - ask this node to start task session with given node. 
@@ -74,10 +77,47 @@ Nat traversal messages (for task session):
 * `MessageNatTraverseFailure` - inform node that prepared nat hole that other node wasn't able to use this.
 * `MessageInformAboutNatTraverseFailure` - pass information about nat traverse failure to specific node. 
 
+If **node1** cannot start task connection with **node2** but has P2P connection with him:
+
+1. **node1** --`MessageWantToStartTaskSession`--> **node2**
+2. **node2** starts task network connection with **node1**. 
+3. On task network after hello messages: **node2**--`MessageStartSessionResponse`--> **node1**
+
+If **node1** cannot start task connection with **node2** and doesn't have P2P connection with him:
+
+1. **node1** --`MessageSetTaskSession` --> **node3**
+2. **node3** --`MessageSetTaskSession` --> to all his neighbours
+3. **nodex** --`MessageWantToStartTaskSession --> **node2**
+4. On task network after hello messages: **node2**--`MessageStartSessionResponse`--> **node1**
+
+If **node1** want connection with **node2** but **node2** cannot start connection with **node1** either and his NAT service is not probably supporting task punching: start middleman procedure (see task network). 
+
+If **node1** want connection with **node2** but **node2** cannot start connection with **node1** either and his NAT service is probably supporting task punching: start nat punching procedure.
+
+1. **node2** start task connection with **node3** (or other node with public address). 
+2. On task network: **node2** --`MessageNatPunch` --> **node3**
+3. On task network: **node3** --`MessageWaitForNatTraverse` --> **node2**
+4. **node2** disconnects on task network with **node3** and opens a listening socket on port used to connect with **node3**. 
+5. **node3** --`MessageNatHole` --> **node1**
+6. **node1** opens task network connection with **node2** using nat hole. 
+
+If **node1** cannot use nat hole:
+
+7. **node1** --`MessageInformAboutNatTraverseFailure` --> **node3**
+8. **node3** --`MessageInformAboutNatTraverseFailure` --> all his neighbours
+9. **nodex** --`MessageNatTraverseFailure`--> **node2**. 
+10. **node2** starts middleman procedure (see task network)
+
+
 Resource messages:
 
 * `MessageGetResourcePeers` - ask about known resource network nodes. 
 * `MessageResourcePeers`  - send list of known resource network nodes. 
+
+Getting resource peeers:
+
+1. **node1** --`MessageGetResourcePeers` --> **node2**
+2. **node2** --`MessageResourcePeers` --> **node1**
 
 Reputation messages:
 
@@ -96,6 +136,16 @@ Task negotiation:
 * `MessageWantToComputeTask` - volunteer to compute task. 
 * `MessageCannotAssignTask` - refuse to assign task to this node.
 * `MessageTaskToCompute` - send `ComputeTaskDef` to node when he was chosen for computation. 
+
+Refuse to assign task:
+
+1. **node1** --`MessageWantToComputeTask`--> **node2**
+2. **node2** --`MessageCannotAssignTask` --> **node1**
+
+Assigning a task:
+
+1. **node1** --`MessageWantToComputeTask` --> **node2**
+2. **node2** --`MessageTaskToCompute` --> **node1**
 
 Sending task resources:
 
