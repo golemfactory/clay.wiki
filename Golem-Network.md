@@ -155,6 +155,21 @@ Sending task resources:
 * `MessageResource` - old method for sending resource through task network. 
 * `MessagetDeltaParts` - new method for sending information about resources that need to be collected through resource network. 
 
+Getting resources for the assigned task through task network (old method):
+
+1. **node1** --`MessageGetResources` --> **node2**
+2. **node2** --`MessageResourceFormat`--> **node1**
+3. **node1** --`MessageAcceptResourceFormat`--> **node2**
+4. **node2** sends resource file using `FileProducer` 
+
+Getting resoures for the assigned task through resource network (new method):
+
+1. **node1** --`MessageGetResources` --> **node2**
+2. **node2** --`MessageResourceFormat`--> **node1**
+3. **node1** --`MessageAcceptResourceFormat`--> **node2**
+4. **node2** --`MessageDeltaParts`--> **node1**
+5. **node1** add **node1** to his resource peers and start pull resource operation on resource network. 
+
 Returning results:
 
 * `MessageReportComputedTask` - inform requester about finished computation.
@@ -164,6 +179,17 @@ Returning results:
 * `MessageSubtaskResultRejected` - inform computing node that task result doesn't pass verification.
 * `MessageTaskResult` - __old message, not used anymore__ computing node is sending task results inside this message. 
 
+Send task results (without delay):
+
+1. **node1** --`MessageReportComputedTask`--> **node2**
+2. **node2** --`MessageGetTaskResult`--> **node1**
+3. **node1** sends files or data using `FileProducer` or `DataProducer`
+
+Send task results (with delay):
+
+1. **node1** --`MessageReportComputedTask`--> **node2**
+2. **node2** --`MessageGetTaskResult` (delay > 0) --> **node1**
+3. drop connection, **node1** wait for delay seconds and starts send task results again. 
 
 Nat traversal messages:
 
@@ -171,6 +197,8 @@ Nat traversal messages:
 * `MessageNatPunch` - if a node1 can't start connection with node2 he send this message to node3 and asks him for help with nat punch.  
 * `MessageWaitForNatTraverse` - node3 send this message to node1 to inform him that he establish connection with node2 and node1 should end this connection and start listening on the same port. 
 * `MessageNatPunchFailure` - inform node1 that node2 was not able to establish connection through nat hole. 
+
+See messages description in P2P nat traverse method. 
 
 Middleman messages: 
 
@@ -184,25 +212,16 @@ Middleman messages:
 Middleman connection steps:
 
 1. **node1** --> X _cannot connect_ **node2**
-
 2. **node1** -- `MessageMiddleman` --> **node3**
-
 3. **node3** -- `MessageBeingMiddlemanAccepted` --> **node1**
-
 4. **node3** -- `MessageMiddleman` --> **node2**
-
 5. **node2** -- `MessageMiddlemanAccepted` --> **node3**
-
 6. **node3** -- `MessageMiddlemanReady` --> **node1**
-
 7 **node1** -- _message encrypted with node2 key_ --> **node3** -- _message encrypted with node2 key_ --> **node2**
 
 ***
 
-
 ### Resource network specific messages
-
-
 
 * `MessagePushResource` - inform that expected number of copies of resource should be pushed to the network. 
 * `MessageHasResource` - answer that this node already has this resource. 
