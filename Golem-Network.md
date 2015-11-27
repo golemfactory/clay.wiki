@@ -56,6 +56,7 @@ Getting new random peers:
 2. **node2** --`MessagePeers` --> **node1**
 
 Getting peers closest to the given address:
+
 1. **node1** --`MessageFindNode` --> **node2**
 2. **node2** --`MessagePeers` --> **node1**
 
