@@ -17,6 +17,27 @@ Network topology should be based on Kademlia-like protocol (there is a beginning
 * `MessageRandVal` - send back signed random value that was added to hello message.
 * `MessageChallengeSolution` - send back signed solution to challenge that was added to hello message. 
 
+Starting connection:
+
+ 
+1. **node1** --`MessageHello` --> **node2**    
+
+2. **node2** checks if it has enough incomming connections.  
+    - If yes:  
+3.a Send information about **node2** closest neighboursh: **node2** --`MessagePeers` --> **node1**  
+4.a **node2** --> `MessageDisconnect` --> **node1**  
+   - If no:  
+3.b **node2** verifies it's key by sending signed random value:   
+     **node2** --`MessageRandVal`--> **node1**   
+     or by sending signed challenge solution:  
+     **node2** --`MessageChallengeSolution`--> **node1**   
+4.b  If node2 doesn't send message first: **node2** --`MessageHello`--> **node1** 
+
+Network syncing: 
+
+1. **node1** --`MessagePing`--> **node2**
+
+2. **node2** --`MessagePong`--> **node1** (inform `P2PServer` that node2 is still active). 
 
 ***
 
@@ -28,6 +49,15 @@ P2P messages:
 * `MessageGetPeers` - ask for known peers.
 * `MessagePeers` - send information about other peers.
 * `MessageFindNode` - ask about peers that are close to given id.
+
+Getting new random peers:
+
+1. **node1** --`MessageGetPeers`--> **node2**
+2. **node2** --`MessagePeers` --> **node1**
+
+Getting peers closest to the given address:
+1. **node1** --`MessageFindNode` --> **node2**
+2. **node2** --`MessagePeers` --> **node1**
 
 Task messages:
 
