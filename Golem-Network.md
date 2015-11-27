@@ -161,6 +161,34 @@ Middleman connection steps:
 * `MessagePullAnswer` - inform other node whether this node has or has not specific node. 
 * `MessageSendResource` - __old message, not used anymore__ ask node for a specific resource.
 
+Pushing new file:
+
+1. **node1** --`MessagePushResource` --> **node2**
+2. **node2** --`MessageWantResource` --> **node1**
+3. **node1** -- send file using `FileProducer` --> **node2**
+4. **node2** --`MessageHasResource` --> **node1**
+5. If copies > 1: **node2** --`MessagePushResource` --> **node3** (copies-1)
+
+Pushing old file:
+
+1. **node1** --`MessagePushResource` --> **node2**
+2. **node2** --`MessageHasResource` --> **node1**
+3. If copies > 1: **node2** --`MessagePushResource` --> **node3** (copies-1)
+
+Pulling file (node2 has it):
+
+1. **node1** --`MessagePullResource` --> **node2**
+2. **node2** --`MessageAnswerPullResource`(yes) --> **node1**
+3. **node2** --send file using `FileProdure` --> **node1**
+
+Pulling file (node2 doesn't have it ):
+
+1. **node1** --`MessagePullResource` --> **node2**
+2. **node2** --`MessageAnswerPullResource`(no) --> **node1**
+3. **node2** collets information about new resource peers that he can share with **node1**
+
+
+
 ***
 
 ### Manager network specific messages 
