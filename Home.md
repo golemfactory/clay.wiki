@@ -9,6 +9,7 @@ Welcome to the golem wiki!
 * [[Transaction system|transaction system]]
 * [[Reputation system|reputation system]]
 * [[Verification|Verification]]
+* [[Environment|Environment]]
 
 ***
 Security:
