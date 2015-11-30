@@ -8,6 +8,7 @@ Welcome to the golem wiki!
 * [[Golem Network|Golem Network]]
 * [[Transaction system|transaction system]]
 * [[Reputation system|reputation system]]
+* [[Verification|Verification]]
 
 ***
 Security:
