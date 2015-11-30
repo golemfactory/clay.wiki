@@ -4,14 +4,13 @@
 
 1. Install Qt4 bindings for Python
   - `sudo apt-get install python-qt4`
-  - `sudo apt-get install python-qt4reactor`
 
 2. Install OpenExr for Python
   - `sudo apt-get install libopenexr-dev`
   - `sudo pip install openexr`
 
 3.  Install packages:
-  - `sudo pip install ipaddr netifaces peewee==2.6.4 psutil pyelliptic pysha3 pystun rlp`
+  - `sudo pip install ipaddr netifaces peewee==2.6.4 psutil pyelliptic pysha3 pystun qt4reactor rlp`
 
 
 ## Ubuntu: Alternative method using virtualenv
@@ -67,3 +66,7 @@ Useful links:
 * http://docs.python-guide.org/en/latest/dev/virtualenvs/
 * http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
 
+
+## Windows
+
+Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/. You'll also need to install `OpenSSL` dll's, `pycrypto` requires them.
