@@ -88,11 +88,25 @@ $ curl "http://127.0.0.1:5001/api/v0/object/get?arg=QmVtU7ths96fMgZ8YSZAbKghyieq
 [...]
 ```
 
+### Python API
+
+There is a python module that uses the HTTP API: https://github.com/ipfs/python-ipfs-api
+Example use:
+```
+>>> import ipfsApi
+>>> api = ipfsApi.Client('127.0.0.1', 5001)
+>>> obj = api.object_get('QmVtU7ths96fMgZ8YSZAbKghyieq7AjxNdcqyVzxTt3qVe')
+>>> obj
+{u'Data': u'\x08\x01', u'Links': [{u'Hash': u'QmZTR5bcpQD7cFgTorqxZDYaew1Wqgfbd2ud9QqGPAkK2V', u'Name': u'about', u'Size': 1688}, {u'Hash': u'QmYCvbfNbCwFR45HiNP45rwJgvatpiW38D961L5qAhUM5Y', u'Name': u'contact', u'Size': 200}, {u'Hash': u'QmY5heUM5qgRubMDD1og9fhCPA6QdkMp3QCwd4s7gJsyE7', u'Name': u'help', u'Size': 322}, {u'Hash': u'QmUzLxaXnM8RYCPEqLDX5foToi5aNZHqfYr285w2BKhkft', u'Name': u'quick-start', u'Size': 1697}, {u'Hash': u'QmPZ9gcCEpqKTo6aq61g2nXGUhM4iCL3ewB6LDXZCtioEB', u'Name': u'readme', u'Size': 1102}, {u'Hash': u'QmTumTjvcYCAvRRwQ8sDRxh8ezmrcr88YFU7iYNroGGTBZ', u'Name': u'security-notes', u'Size': 1027}]}
+```
 
 
 ## References
 
 * IPFS paper: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
+* API Reference: https://ipfs.io/docs/api/
+* Command Reference: https://ipfs.io/docs/commands/
+
 
 
 
