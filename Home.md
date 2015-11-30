@@ -10,6 +10,7 @@ Welcome to the golem wiki!
 * [[Reputation system|reputation system]]
 * [[Verification|Verification]]
 * [[Environment|Environment]]
+* [[VM|VM]]
 
 ***
 Security:
