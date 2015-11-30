@@ -32,8 +32,67 @@ the task data will be eventually deleted.
 
 ## IPFS implementation
 
+IPFS client is implemented in Go (but Go is not required to use it). Linux and Windows binaries can be downloaded from https://gobuilder.me/github.com/ipfs/go-ipfs/cmd/ipfs. 
+
+IPFS client runs as a daemon and can be controlled using a command-line interface or via a HTTP API exposed on port 5001 (default port number, configurable). 
+
+Example command line for getting contents of an object identified by `QmVtU7ths96fMgZ8YSZAbKghyieq7AjxNdcqyVzxTt3qVe` (`base58` encoding of the object's multihash):
+```
+$ ipfs object get /ipfs/QmVtU7ths96fMgZ8YSZAbKghyieq7AjxNdcqyVzxTt3qVe
+{
+  "Links": [
+    {
+      "Name": "about",
+      "Hash": "QmZTR5bcpQD7cFgTorqxZDYaew1Wqgfbd2ud9QqGPAkK2V",
+      "Size": 1688
+    },
+    {
+      "Name": "contact",
+      "Hash": "QmYCvbfNbCwFR45HiNP45rwJgvatpiW38D961L5qAhUM5Y",
+      "Size": 200
+    },
+    {
+      "Name": "help",
+      "Hash": "QmY5heUM5qgRubMDD1og9fhCPA6QdkMp3QCwd4s7gJsyE7",
+      "Size": 322
+    },
+    {
+      "Name": "quick-start",
+      "Hash": "QmUzLxaXnM8RYCPEqLDX5foToi5aNZHqfYr285w2BKhkft",
+      "Size": 1697
+    },
+    {
+      "Name": "readme",
+      "Hash": "QmPZ9gcCEpqKTo6aq61g2nXGUhM4iCL3ewB6LDXZCtioEB",
+      "Size": 1102
+    },
+    {
+      "Name": "security-notes",
+      "Hash": "QmTumTjvcYCAvRRwQ8sDRxh8ezmrcr88YFU7iYNroGGTBZ",
+      "Size": 1027
+    }
+  ],
+  "Data": "\u0008\u0001"
+}
+```
+The same command via HTTP API:
+```
+$ curl "http://127.0.0.1:5001/api/v0/object/get?arg=QmVtU7ths96fMgZ8YSZAbKghyieq7AjxNdcqyVzxTt3qVe&encoding=json"
+{
+  "Links": [
+    {
+      "Name": "about",
+      "Hash": "QmZTR5bcpQD7cFgTorqxZDYaew1Wqgfbd2ud9QqGPAkK2V",
+      "Size": 1688
+    },
+[...]
+```
 
 
+
+## References
+
+* IPFS paper: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
 
 
 
