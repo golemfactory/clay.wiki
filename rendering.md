@@ -1,21 +1,21 @@
 ["A beginners guide to bitmaps"](http://paulbourke.net/dataformats/bitmaps/)
 
-["Fotorealistyczny rendering w MentalRay"](http://www.forum3d.pl/f3dwork.php?md=sa&id=22&pg=32)
+["Photorealistic rendering in MentalRay"](http://www.forum3d.pl/f3dwork.php?md=sa&id=22&pg=32)
 
-h1. Kolory
+# Colors
 
-* **RGB8** - RGB gdzie każdy kolor reprezentowany jest przez 8-bitów czyli przyjmuje wartośc [0-255]
-* **RGBF** - RGB + Filter, RGB z dodanym filtrem przezroczystości
+* **RGB8** - RGB where each color is represented with 8-bits, ie has value from 0 to 255. 
+* **RGBF** - RGB + Filter, RGB with transparency filter
 
 
-h1. Typy plików
+# File type
 
-* **EXR** - otwarty format zapisu obrazów HDR. Piksele reprezentowane są przez 16-bitowe (half format) lub 32-bitowe liczby zmiennopozycyjne. http://www.openexr.com/
+* **EXR** - open HDR image file formax. Pixels are represented as 16-bit (half format) or 32-bit floating-point numbers. http://www.openexr.com/
 
-h1. Renderery
+# Renderers
 * **LuxRender** - [LuxRender wiki](http://www.luxrender.net/wiki/Main_Page)
 
-* **Mental Ray** - renderer produkcyjnej jakości obecnie rozwijany przez Nvidię, wspiera rozpraszanie po farmach renderingowych. Jest zintegrowany z AutoCAD, Revit, 3ds Max, Maya, Softimage, Catia, Creo, Cinema 4D, FreeForm, Domus 3d, Visoft. Może być też zakupiony w wersji Standalone.  Dane mogą być dostarczona poprzez API lub pliki sceny .mi. 
+* **Mental Ray** - production quality renderer, developed by Nvidia. It supports rendering farm distribution. It is integrated with AutoCAD, Revit, 3ds Max, Maya, Softimage, Catia, Creo, Cinema 4D, FreeForm, Domus 3d, Visoft. Standalone version is available. Data are loaded by API or scene files .mi.
 "(...) the mental ray renderer renders rectangular blocks called buckets. The order in which the buckets are rendered can vary, depending on the method you choose. By default, mental ray uses the Hilbert method, which picks the next bucket to render based on the cost of switching to the next one. Because objects can be discarded from the memory to render other objects, it’s important to avoid having to reload the same object multiple times."
 
     [Mental Ray File Formats](http://knowledge.autodesk.com/support/3ds-max/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/3DSMax/files/GUID-A95F7259-3C2A-4F3B-8FBE-AD3E6E7CFEA7-htm.html)
@@ -26,12 +26,12 @@ h1. Renderery
     [Mental Ray Scene Description Language](http://docs.autodesk.com/MENTALRAY/2015/ENU/mental-ray-help/files/manual/chapter2.html)
 
 * **PBRT**
-* **V-Ray** - renderer produkcyjnej klasy rozwijany przez Chaos Group. Jest zintegrowany z 3ds Max, Maya, Cinema 4D, Softimage, Sketchup, Blender i Rhinoceros 3D, Clara.io.
+* **V-Ray** - production quality renderer developed by Chaos Group. It is integrated with 3ds Max, Maya, Cinema 4D, Softimage, Sketchup, Blender and Rhinoceros 3D, Clara.io.
 
-h1. Programy
+# Software
 
 * **Blender**
-* **3DS MAX** - posiada specjalny język skryptowy MAXScript. Do tego dołączone jest API Pythonowe oraz zewnętrzne SDK pozwalające na tworzenie nowych pluginów (pisanych w C++, jest dodatkowy wizard do rozpoczynania projektów pod visual studio). Pluginy zwykle instaluje się poprzez dorzucenie nowych dll-ek do katalogu z pluginami.
+* **3DS MAX** - has special script language MAXScript. There is also additional Python API and SDK that allow for creation new plugins (in C++, there is additional Wizard that allows to start Visula Studio projects). Plugins are usually installed by adding new dll-s to plugin directory.
 
     [3DS MAX Python API](http://help.autodesk.com/view/3DSMAX/2015/ENU/?  guid=__files_GUID_91CB6C3E_A9FB_4DC0_AEDA_03E4D68272A8_htm)
 
@@ -43,9 +43,9 @@ h1. Programy
 
     ["Mental Ray Renderer"](http://help.autodesk.com/view/3DSMAX/2015/ENU/?guid=GUID-484B095B-1229-4CB9-BC53-952AC40F67C2)
 
-h1. Pojęcia
+# Dictionary
 
-* **Approximation** - w Mental Rayu podział obiektu na trójkąty. 
-* **Pass** - pojedyncza część zadania renderowania, np. cienie, światła odbicia. Wszystkie zabrane razem tworzą pełną scenę. Czasami używane zamiennie z "layer". [Pass Types](http://3drender.com/light/compositing/index.html)
-* **Phenomen** - w Mental Ray-u grupa współpracujących ze sobą shaderów. 
-* **Shader** - w Mental Ray-u pluginy, dołączane dynamiczne biblioteki (DLL, DSO). Wywoływane są oddzielnie na różnych etapach renderowania sceny i odpowiadają za inne jej elementy, np. material, texture, photon, light, lens, volume.
+* **Approximation** - in Mental Rayu model object with triangle mesh. 
+* **Pass** - single part of rendering task, eg. shadows, reflection. All together create full scene. Sometimes it may be called "layer".[Pass Types](http://3drender.com/light/compositing/index.html)
+* **Phenomen** - in Mental Ray a group of cooperating shaders.
+* **Shader** - plugins in Mental Ray, dynamic libraries (DLL, DSO). Called separately on different stages of rendering, correspond to different scene elements, eg. material, texture, photon, light, lens, volume.
