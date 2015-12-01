@@ -18,6 +18,8 @@ Possible solutions:
 
 # VM communication and starting computation
 
+Scope for starting task may be written in an external file. 
+
 Possible solutions:
 * SSH 
 * daemon on VM checking shared directory
@@ -34,4 +36,6 @@ Possible solutions:
 Possible solutions:
 * VBoxManage
 * Docker
-* Vagrant 
+* Vagrant  - problem with Vagrant - it doesn't have to support newest VM (for example for a pretty long time it doesn't support VirtualBox 15). 
+
+Problem with disk resizing - getting smaller disk size requires discarding old machine and creating new one. Getting bigger disk is possible but requires additional operations on machine - changing partition size. 
