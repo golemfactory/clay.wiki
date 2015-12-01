@@ -4,7 +4,8 @@ Golem is using TCP/IP. For making and keeping connections it uses [twisted.inter
 
 To connect with the network seed address and port is required. Seed data are placed in app_cfg.ini configuration file and can be changed by editing this file or by editing properties in Golem GUI. 
 
-Network topology should be based on Kademlia-like protocol (there is a beginning but it should be modified and optimized to be more like RLPx or Coral).
+Network topology should be based on Kademlia-like protocol (there is a beginning but it should be modified and optimized to be more like RLPx or Coral). This protocol should allow to find specific node in the network and find new nodes. 
+
 
 ## Protocols
 
