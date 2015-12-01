@@ -1,0 +1,1 @@
+Node id is a node's public key. Private and public keys are based on ECC (curve secp256k1). 
