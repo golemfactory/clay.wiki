@@ -1,3 +1,7 @@
+# Golem architecture
+
+![Golem architecture](http://golemproject.net/img/golemschem.png)
+
 # Golem use cases
 
 * Rendering
