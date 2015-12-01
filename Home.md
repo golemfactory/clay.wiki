@@ -6,6 +6,7 @@ Welcome to the golem wiki!
 * [[Golem Task|Golem Task]]
 * [[Task Definition Framework|Task Definition Framework]]
 * [[Golem Network|Golem Network]]
+* [[Authorization|Authorization]]
 * [[Transaction system|transaction system]]
 * [[Reputation system|reputation system]]
 * [[Verification|Verification]]
