@@ -26,7 +26,7 @@
 
 # Software
 
-* **Blender**
+* **Blender** - open source 3D graphics and animation software. More about [[Blender|Blender]].
 * **3DS MAX** - has special script language MAXScript. There is also additional Python API and SDK that allow for creation new plugins (in C++, there is additional Wizard that allows to start Visula Studio projects). Plugins are usually installed by adding new dll-s to plugin directory.
     * [3DS MAX Python API](http://help.autodesk.com/view/3DSMAX/2015/ENU/?  guid=__files_GUID_91CB6C3E_A9FB_4DC0_AEDA_03E4D68272A8_htm)
     * [3DS MAX C++ API](http://help.autodesk.com/view/3DSMAX/2015/ENU/?guid=__cpp_ref_class_renderer_html)
