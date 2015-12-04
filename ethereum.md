@@ -9,6 +9,8 @@ Payments channels are usually useful, when two parties have many succeeding micr
 2. Making transactions off-chain
 3. Submiting final state to blockchain. 
 
+Difficulties: someone must be only to send appropriate state (if other side tries to submit the old one), it may be the user or someone else who has access to signed off-chain state updated. 
+
 Peter Todd: _Micropayment channels can be extended to arbitrary numbers of parties using a nearly completley untrusted hub, greatly decreasing transaction fees and greatly increasing the maximum number of financial transactions per second that Bitcoin can support._
 
 _Using a nearly completely untrusted hub we can allow any number of parties to mutually send and receive Bitcoins instantly with near-zero transaction fees. Each participant creates one or two micropayment channels with the hub; for Alice to send Bob some funds Alice first sends the funds to the hub in some small increment, the hub sends the funds to Bob, and finally the hub gives proof of that send to Alice. The incremental amount of Bitcoins sent can be set arbitrarily low, limited only by bandwidth and CPU time, and Bob does not necessarily need to actually be online. The worst that the hub can do is leave user's funds locked until the timeout expires._
@@ -22,3 +24,5 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 * [Payments channel resources](https://github.com/utxo/wheels/wiki)
 * [HydraChain](https://github.com/HydraChain/hydrachain)
 * [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
+* [Gnosis state channel forum topic](http://forum.groupgnosis.com/t/how-offchain-trading-will-work/63/6)
+* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels]
