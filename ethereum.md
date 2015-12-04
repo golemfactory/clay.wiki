@@ -25,4 +25,4 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 * [HydraChain](https://github.com/HydraChain/hydrachain)
 * [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
 * [Gnosis state channel forum topic](http://forum.groupgnosis.com/t/how-offchain-trading-will-work/63/6)
-* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels]
+* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
