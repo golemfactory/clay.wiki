@@ -15,6 +15,7 @@ Peter Todd: _Micropayment channels can be extended to arbitrary numbers of parti
 
 _Using a nearly completely untrusted hub we can allow any number of parties to mutually send and receive Bitcoins instantly with near-zero transaction fees. Each participant creates one or two micropayment channels with the hub; for Alice to send Bob some funds Alice first sends the funds to the hub in some small increment, the hub sends the funds to Bob, and finally the hub gives proof of that send to Alice. The incremental amount of Bitcoins sent can be set arbitrarily low, limited only by bandwidth and CPU time, and Bob does not necessarily need to actually be online. The worst that the hub can do is leave user's funds locked until the timeout expires._
 
+**Gnosis** must use off-chain transaction to allow bets on short-time predictions. 
 
 **HydraChain** - extension of Ethereum, that allows to create private and consortium chains. It uses Ethereum API. 
 
@@ -26,4 +27,5 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 * [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
 * [Gnosis state channel forum topic](http://forum.groupgnosis.com/t/how-offchain-trading-will-work/63/6)
 * [Gnosis state channel code](http://pastebin.com/fbCt9V3P)
-* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf) 
+* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
+* [Universal Payments Channels](https://gist.github.com/jtremback/058daafe1116435b6a2e)
