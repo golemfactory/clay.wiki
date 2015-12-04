@@ -2,6 +2,18 @@
 
 ### Payments channels
 
+Jeff Coleman: _State chanells (...) interactions which could occur on the blockchain, but instead get conducted off of the blockchain, without significantly increasing the risk of any participant_.
+
+Payments channels are usually useful, when two parties have many succeeding micropayments between them, eg. paying for each downloaded kB of data (between downloading user and service provider), for accepting forum post (between forum owner and moderator), for clicking on ads on one's website (between advertiser and website owner). There are three main steps:
+1. Creating a channel (with locking escrow for both parties). 
+2. Making transactions off-chain
+3. Submiting final state to blockchain. 
+
+Peter Todd: _Micropayment channels can be extended to arbitrary numbers of parties using a nearly completley untrusted hub, greatly decreasing transaction fees and greatly increasing the maximum number of financial transactions per second that Bitcoin can support._
+
+_Using a nearly completely untrusted hub we can allow any number of parties to mutually send and receive Bitcoins instantly with near-zero transaction fees. Each participant creates one or two micropayment channels with the hub; for Alice to send Bob some funds Alice first sends the funds to the hub in some small increment, the hub sends the funds to Bob, and finally the hub gives proof of that send to Alice. The incremental amount of Bitcoins sent can be set arbitrarily low, limited only by bandwidth and CPU time, and Bob does not necessarily need to actually be online. The worst that the hub can do is leave user's funds locked until the timeout expires._
+
+
 **HydraChain** - extension of Ethereum, that allows to create private and consortium chains. It uses Ethereum API. 
 
 **Sources:**
@@ -9,3 +21,4 @@
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
 * [Payments channel resources](https://github.com/utxo/wheels/wiki)
 * [HydraChain](https://github.com/HydraChain/hydrachain)
+* [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
