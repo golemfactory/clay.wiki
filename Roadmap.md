@@ -9,7 +9,7 @@
 # GNR Milestones
 
 1. [P2P Network](https://github.com/imapp-pl/golem/milestones/P2P%20Network%20Interoperability)
-2. [Payments system]
-3. [Blender Environment]
-4. [User interface]
+2. [Payments system](https://github.com/imapp-pl/golem/milestones/Payment%20system)
+3. [Blender Environment](https://github.com/imapp-pl/golem/milestones/Blender%20Environment)
+4. [User interface](https://github.com/imapp-pl/golem/milestones/User%20Interface)
 5. [Golem Network Renderer](https://github.com/imapp-pl/golem/milestones/Golem%20Worldwide%20Renderer) 
