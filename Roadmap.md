@@ -1,10 +1,22 @@
 # GNR Milestones
 
-1. Integration test framework (on Core); **December 23, 2015**.
+1. P2P Network
+   1. Integration test framework (on Core); **December 23, 2015**.
+   2. NAT test scenarios.
+   3. Messaging Protocol (makes network topology irrelevant).
 2. Running tasks in Docker (on Linux and Windows); **January 31, 2016**.
-3. Payments contracts repository with subaccounts contract (private Ethereum network); **Februrary 15, 2015**.
-4. Golem-Ethereum integration, **February 29, 2015**.
-5. Payments contracts repository with lottery contract (optional); **February 29, 2015**. 
+3. Resource distribution.
+   1. IPFS.
+   2. Point2Point.
+4. Payment System
+   1. Payments contracts repository with subaccounts contract (private Ethereum network); **Februrary 15, 2015**.
+   2. Golem-Ethereum integration, **February 29, 2015**.
+   3. Payments contracts repository with lottery contract (optional); **February 29, 2015**.
+5. Design and implement User Interface.
+6. Blender.
+   1. Integration with Blender (plugin).
+   2. Examples of Blender rendering tasks.
+
 
 # Milestones from grants documentation
 
