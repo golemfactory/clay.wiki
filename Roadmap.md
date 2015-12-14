@@ -13,9 +13,13 @@
    2. Golem-Ethereum integration, **February 29, 2015**.
    3. Payments contracts repository with lottery contract (optional); **February 29, 2015**.
 5. Design and implement User Interface.
+   1. Console interface
+   2. Graphical interface for requesting nodes;
+   3. Graphical interface for computing nodes
+   4. Node monitor
 6. Blender.
-   1. Integration with Blender (plugin).
-   2. Examples of Blender rendering tasks.
+   1. Integration with Blender (plugin). **May 31, 2016**. 
+   2. Examples of Blender rendering tasks. **January 31, 2016**.
 
 
 # Milestones from grants documentation
