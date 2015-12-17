@@ -12,6 +12,7 @@
    1. Payments contracts repository with subaccounts contract (private Ethereum network); **Februrary 15, 2015**.
    2. Golem-Ethereum integration, **February 29, 2015**.
    3. Payments contracts repository with lottery contract (optional); **February 29, 2015**.
+   4. Transaction negotiation protocol (simple auction system that may be optimized in the future). **January 31, 2016**. 
 5. Design and implement User Interface.
    1. Console interface
    2. Graphical interface for requesting nodes;
