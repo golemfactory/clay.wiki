@@ -1,4 +1,4 @@
-## Micropyaments
+## Micropayments
 
 ### Payments channels
 
