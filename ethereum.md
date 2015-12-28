@@ -23,6 +23,7 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users don't have to have micropayment channel opened between them to make payments, they just need to find a path of opened channels between them. It uses new bitcoin op code: OP_CHECKLOCKTIMEVERIFY (bitcoin fork required). 
 
 Problem: "finding route", how to this effectively is ignored in papers. 
+Current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. 
 
 **Sources (general):**
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
@@ -40,6 +41,7 @@ Problem: "finding route", how to this effectively is ignored in papers.
 * [Official Lightning Network site](https://lightning.network/)
 * [Lightning network slides](https://lightning.network/lightning-network.pdf)
 * [Lightning network whitepaper](https://lightning.network/lightning-network-paper-DRAFT-0.5.pdf)
+* [Lightning network implementation (in Python)](https://github.com/hashplex/Lightning) - _current implementation is very naive (trusting, slow, unsecured)._
 
 **Sources (Ethereum):**
 * [HydraChain](https://github.com/HydraChain/hydrachain)
