@@ -45,6 +45,7 @@ Chris Pacia: _If more than 50% of transactions fail to find a route, the lightni
 * [Lightning network slides](https://lightning.network/lightning-network.pdf)
 * [Lightning network whitepaper](https://lightning.network/lightning-network-paper-DRAFT-0.5.pdf)
 * [Hashplex](https://github.com/hashplex/Lightning) - Lightning network implementation (in Python), _current implementation is very naive (trusting, slow, unsecured)._
+* [Thunder network implementation](https://matsjj.github.io/) - _My current estimate for OP_CLTV and OP_CSV activation is around Q3 2016._
 * [Lightning network skepticism by Chris Pacia](https://chrispacia.wordpress.com/2015/12/23/lightning-network-skepticism/?)
 
 **Sources (Ethereum):**
