@@ -22,11 +22,12 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 **Sources (general):**
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
 * [Payments channel resources](https://github.com/utxo/wheels/wiki)
-
 * [Universal Payments Channels](https://gist.github.com/jtremback/058daafe1116435b6a2e)
 
 **Sources (Bitcoin):**
 * [Micropayments channels in Bitcoin](https://bitcoin.org/en/developer-guide#micropayment-channel)
+* [BitcoinJ code](https://github.com/bitcoinj/bitcoinj)
+* [BitcoinJ documentation](https://bitcoinj.github.io/#documentation)
 * [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
 * [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
 
