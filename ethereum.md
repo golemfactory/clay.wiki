@@ -42,7 +42,7 @@ Current implementation _is in its infancy_. There are 4 parts: server, channel, 
 * [Official Lightning Network site](https://lightning.network/)
 * [Lightning network slides](https://lightning.network/lightning-network.pdf)
 * [Lightning network whitepaper](https://lightning.network/lightning-network-paper-DRAFT-0.5.pdf)
-* [Lightning network implementation (in Python)](https://github.com/hashplex/Lightning) - _current implementation is very naive (trusting, slow, unsecured)._
+* [Hashplex](https://github.com/hashplex/Lightning) - Lightning network implementation (in Python), _current implementation is very naive (trusting, slow, unsecured)._
 
 **Sources (Ethereum):**
 * [HydraChain](https://github.com/HydraChain/hydrachain)
