@@ -19,13 +19,19 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 
 **HydraChain** - extension of Ethereum, that allows to create private and consortium chains. It uses Ethereum API. 
 
-**Sources:**
-* [Micropayments channels in Bitcoin](https://bitcoin.org/en/developer-guide#micropayment-channel)
+**Sources (general):**
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
 * [Payments channel resources](https://github.com/utxo/wheels/wiki)
-* [HydraChain](https://github.com/HydraChain/hydrachain)
+
+* [Universal Payments Channels](https://gist.github.com/jtremback/058daafe1116435b6a2e)
+
+**Sources (Bitcoin):**
+* [Micropayments channels in Bitcoin](https://bitcoin.org/en/developer-guide#micropayment-channel)
 * [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
+* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
+
+
+**Sources (Ethereum):**
+* [HydraChain](https://github.com/HydraChain/hydrachain)
 * [Gnosis state channel forum topic](http://forum.groupgnosis.com/t/how-offchain-trading-will-work/63/6)
 * [Gnosis state channel code](http://pastebin.com/fbCt9V3P)
-* [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
-* [Universal Payments Channels](https://gist.github.com/jtremback/058daafe1116435b6a2e)
