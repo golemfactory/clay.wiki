@@ -24,7 +24,10 @@ Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users d
 
 Problem: "finding route", how to this effectively is ignored in papers. 
 
-Current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. Routing is implemented as routing table that sends payment over multiple hops. It listens for new open channels and protopagates update of routing table. Right now payments propagation to the next hop is not secured by HTLC.
+There are currently few implementation, but all of them are in an early stage. 
+Hashplex current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. Routing is implemented as routing table that sends payment over multiple hops. It listens for new open channels and protopagates update of routing table. Right now payments propagation to the next hop is not secured by HTLC.
+
+Thunder network has HTLC implemented but no idea how to solve routing problem. 
 
 Chris Pacia: _If more than 50% of transactions fail to find a route, the lightning network will actually result in more on-chain bitcoin transactions than just paying people directly._
 
@@ -45,7 +48,8 @@ Chris Pacia: _If more than 50% of transactions fail to find a route, the lightni
 * [Lightning network slides](https://lightning.network/lightning-network.pdf)
 * [Lightning network whitepaper](https://lightning.network/lightning-network-paper-DRAFT-0.5.pdf)
 * [Hashplex](https://github.com/hashplex/Lightning) - Lightning network implementation (in Python), _current implementation is very naive (trusting, slow, unsecured)._
-* [Thunder network implementation](https://matsjj.github.io/) - _My current estimate for OP_CLTV and OP_CSV activation is around Q3 2016._
+* [Thunder network implementation](https://matsjj.github.io/) - _My current estimate for OP_CLTV and OP_CSV activation is around Q3 2016. (...) there are many unresolved problems like routing that are open for discussion_
+* [Protocol for lightning development](https://github.com/ElementsProject/lightning) - 
 * [Lightning network skepticism by Chris Pacia](https://chrispacia.wordpress.com/2015/12/23/lightning-network-skepticism/?)
 
 **Sources (Ethereum):**
