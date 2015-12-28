@@ -23,7 +23,8 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users don't have to have micropayment channel opened between them to make payments, they just need to find a path of opened channels between them. It uses new bitcoin op code: OP_CHECKLOCKTIMEVERIFY (bitcoin fork required). 
 
 Problem: "finding route", how to this effectively is ignored in papers. 
-Current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. 
+
+Current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. Routing is implemented as routing table that sends payment over multiple hops. It listens for new open channels and protopagates update of routing table. Right now payments propagation to the next hop is not secured by HTLC
 
 **Sources (general):**
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
