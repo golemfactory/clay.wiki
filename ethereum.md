@@ -19,6 +19,11 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 
 **HydraChain** - extension of Ethereum, that allows to create private and consortium chains. It uses Ethereum API. 
 
+### Lightning network
+Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users don't have to have micropayment channel opened between them to make payments, they just need to find a path of opened channels between them. It uses new bitcoin op code: OP_CHECKLOCKTIMEVERIFY (bitcoin fork required). 
+
+Problem: "finding route", how to this effectively is ignored in papers. 
+
 **Sources (general):**
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
 * [Payments channel resources](https://github.com/utxo/wheels/wiki)
@@ -26,11 +31,15 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 
 **Sources (Bitcoin):**
 * [Micropayments channels in Bitcoin](https://bitcoin.org/en/developer-guide#micropayment-channel)
-* [BitcoinJ code](https://github.com/bitcoinj/bitcoinj)
+* [BitcoinJ code](https://github.com/bitcoinj/bitcoinj) - Java library for working with bitcoin protocol, supports bitcoin micropayment channels. 
 * [BitcoinJ documentation](https://bitcoinj.github.io/#documentation)
 * [Near Zero fee transactions with hub-and-spoke micropayments](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06576.html) bitcoin development post by Peter Todd. 
 * [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
 
+**Sources (Lightning network):**
+* [Official Lightning Network site](https://lightning.network/)
+* [Lightning network slides](https://lightning.network/lightning-network.pdf)
+* [Lightning network whitepaper](https://lightning.network/lightning-network-paper-DRAFT-0.5.pdf)
 
 **Sources (Ethereum):**
 * [HydraChain](https://github.com/HydraChain/hydrachain)
