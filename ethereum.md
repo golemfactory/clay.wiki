@@ -24,7 +24,9 @@ Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users d
 
 Problem: "finding route", how to this effectively is ignored in papers. 
 
-Current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. Routing is implemented as routing table that sends payment over multiple hops. It listens for new open channels and protopagates update of routing table. Right now payments propagation to the next hop is not secured by HTLC
+Current implementation _is in its infancy_. There are 4 parts: server, channel, user interface and lightning routing. JSON-RPC is used for inter-node communication and user communication. Routing is implemented as routing table that sends payment over multiple hops. It listens for new open channels and protopagates update of routing table. Right now payments propagation to the next hop is not secured by HTLC.
+
+Chris Pacia: _If more than 50% of transactions fail to find a route, the lightning network will actually result in more on-chain bitcoin transactions than just paying people directly._
 
 **Sources (general):**
 * [Payments channel Jeff Coleman blog post](http://www.jeffcoleman.ca/state-channels)
@@ -43,6 +45,7 @@ Current implementation _is in its infancy_. There are 4 parts: server, channel, 
 * [Lightning network slides](https://lightning.network/lightning-network.pdf)
 * [Lightning network whitepaper](https://lightning.network/lightning-network-paper-DRAFT-0.5.pdf)
 * [Hashplex](https://github.com/hashplex/Lightning) - Lightning network implementation (in Python), _current implementation is very naive (trusting, slow, unsecured)._
+* [Lightning network skepticism by Chris Pacia](https://chrispacia.wordpress.com/2015/12/23/lightning-network-skepticism/?)
 
 **Sources (Ethereum):**
 * [HydraChain](https://github.com/HydraChain/hydrachain)
