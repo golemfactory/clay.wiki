@@ -17,9 +17,15 @@ _Using a nearly completely untrusted hub we can allow any number of parties to m
 
 **Gnosis** must use off-chain transaction to allow bets on short-time predictions. 
 
-**HydraChain** - extension of Ethereum, that allows to create private and consortium chains. It uses Ethereum API. 
+**HydraChain** 
 
-### Lightning network
+HydraChain is an extension of Ethereum, that allows to create private and consortium chains. It uses Ethereum API. It has its own byzantine tolerant consensus protocol that doesn't use proof-of-work but depends on register set of validators.
+Validatators are voting for blocks, their decision is final (there are no forks or reverts). Block times are very short but new blocks are produced only when needed (there are new transactions). 
+
+No more than 1/3 of validators in the protocol must be byzantine. The proposer of a block is byzantine (by round-robin algorithm). Voting is done in rounds. In a given round proposer is creating a new block and validators are voting for that block. Round may end when 2/3 of validators have voted. 
+
+**Lightning network**
+
 Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users don't have to have micropayment channel opened between them to make payments, they just need to find a path of opened channels between them. It uses new bitcoin op code: OP_CHECKLOCKTIMEVERIFY (bitcoin fork required). 
 
 Problem: "finding route", how to this effectively is ignored in papers. 
