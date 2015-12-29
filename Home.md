@@ -21,11 +21,11 @@ Security:
 
 ***
 Use cases:
-* [[Rendering|rendering]]
+* [[Rendering]]
 
 ***
 Useful technologies:
-* [[Ethereum|ethereum]]
-* [[IPFS|ipfs]]
+* [[Ethereum]]
+* [[IPFS]]
 * [[Docker]]
 * [[IOTA]]
