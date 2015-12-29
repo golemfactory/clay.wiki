@@ -28,3 +28,4 @@ Useful technologies:
 * [[Ethereum|ethereum]]
 * [[IPFS|ipfs]]
 * [[Docker]]
+* [[IOTC]]
