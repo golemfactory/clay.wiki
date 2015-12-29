@@ -24,6 +24,8 @@ Validatators are voting for blocks, their decision is final (there are no forks 
 
 No more than 1/3 of validators in the protocol must be byzantine. The proposer of a block is byzantine (by round-robin algorithm). Voting is done in rounds. In a given round proposer is creating a new block and validators are voting for that block. Round may end when 2/3 of validators have voted. 
 
+Hydrachain seems to be created for small private blockchains when all voting nodes and their number is well known to all nodes. It doesn't seem to fit to dynamic high scale network like Golems. It may be used for tests but not in a live version of a network. 
+
 **Lightning network**
 
 Bitcoin instant, high-volumen anyone-to-anyone micropayments system. Two users don't have to have micropayment channel opened between them to make payments, they just need to find a path of opened channels between them. It uses new bitcoin op code: OP_CHECKLOCKTIMEVERIFY (bitcoin fork required). 
