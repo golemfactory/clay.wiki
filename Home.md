@@ -1,14 +1,14 @@
 Welcome to the golem wiki!
 
-* [[About Golem|about]]
+* [[About]]
 * [[Installation]]
 * [[High Level Design]]
 * [[Golem Task]]
 * [[Task Definition Framework]]
 * [[Golem Network]]
 * [[Authorization]]
-* [[Transaction system|transaction system]]
-* [[Reputation system|reputation system]]
+* [[Transaction system]]
+* [[Reputation system]]
 * [[Verification]]
 * [[Environment]]
 * [[VM]]
