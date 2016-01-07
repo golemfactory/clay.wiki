@@ -12,7 +12,8 @@ Computing nodes parameters:
 * price per hour
 * performance index on benchmark(s)
 
-Idea: 
+Idea:
+
 1. Requesting node prepare estimated computing nodes based on tests (eg. rendering image in a very low resolution) or on its own knowledge (scene like this usually takes him x to render). Then he should choose benchmark that is the most similiar to this task (computational heavy, memory heavy, etc.). 
 2. Computing nodes share their performance index on given benchmark and price per hour. Golem may suggest price per hour based on prices of nodes with similiar performance indexes (and trust levels). 
 3. Requesting nodes scale his own performance on given benchmark with nodes performance and compute estimated time of compliting subtask by given nodes. He mulitply this value by price offered by nodes and send it back to chosen computing nodes as a proposal. 
