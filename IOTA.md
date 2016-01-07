@@ -15,3 +15,8 @@ Transactions have weights that are in 3^n and represents the amount of work that
 Users accepts results of transaction with high enough cumulative weight. Cumulative weight should grow in linear time. 
 
 In the whitepaper it is said that double-spending attack that is based on big double-spending transactions (second transaction has huge weight) will always succeed. Therefore they need weight limits in the system. Then system will allow to succeed double-spending transaction with a low probability, but only if computing power of the attacker is lower then overall transaction arrival rate mulitplied by mean weight of generic transaction. Therefore system will be only safed if it will be actively used by many users. Taking into account that there is no mining and no rewards for keeping tangle working it may be problematic. 
+
+
+***
+
+IOTA proposed solution based on mulitsignature. Requesting user will make one payment for a multisig account that is controlled by all computing user. Computing user will decide between themselves how to divide profits. Probably 2/3 of users must sign payout transaction. 
