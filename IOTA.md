@@ -19,4 +19,4 @@ In the whitepaper it is said that double-spending attack that is based on big do
 
 ***
 
-IOTA proposed solution based on mulitsignature. Requesting user will make one payment for a multisig account that is controlled by all computing user. Computing user will decide between themselves how to divide profits. Probably 2/3 of users must sign payout transaction. 
+IOTA proposed solution based on mulitsignature. Requesting user will make one payment for a multisig account that is controlled by all computing user. Computing user will decide between themselves how to divide profits. Probably 2/3 of users must sign payout transaction. Transaction should be free. 
