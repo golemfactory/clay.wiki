@@ -19,7 +19,14 @@ Idea:
 4. Nodes may agree to given bid (there is a risk that they will compute the task longer (but no longer than timeout) and they will decide whether they want to take the risk. This bid won't change later. 
 
 
+In which way offers should be distributed?
+* get_tasks
+* get_nodes (with benchmarka as a parameter)
+* maybe both ?
 
+
+Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
+Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). He should choose nodes that has highest metric which is defined by sum of weighted price, time and trust. User should be allowed to choose weight for each element. 
 
 
 
