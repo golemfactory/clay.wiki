@@ -8,7 +8,9 @@
 * Requesting node should be allowed to set max price that he doesn't want to exceed. 
 * Computing node shuld be allowed to set max timeout. He doesn't want to compute task that may be comupted longer than this timeout. 
 
+# Real price negotiation
 
+How we may try to scale the price, so computing users won't lengthen computing time. 
 
 [Price negotation scheme](https://docs.google.com/drawings/d/1YX4FLHLyQhs2gkiUK7lIROVcxjVsYhWEgErrjNOnjEM/edit?usp=sharing)
 
