@@ -5,6 +5,8 @@
     - Choose best computing nodes from computing nodes list
     - Start an auction and choose best offers. 
 * Quality of an offer of computing node should be counted as a function of price, performance and trust. Probably parameters should be weighted and requesting user should be allowed to choose those weights. 
+* Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
+* Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). 
 * Requesting node should be allowed to set max price that he doesn't want to exceed. 
 * Computing node shuld be allowed to set max timeout. He doesn't want to compute task that may be comupted longer than this timeout. 
 
@@ -36,15 +38,13 @@ Idea:
 3. Requesting nodes scale his own performance on given benchmark with nodes performance and compute estimated time of compliting subtask by given nodes. He mulitply this value by price offered by nodes and send it back to chosen computing nodes as a proposal. 
 4. Nodes may agree to given bid (there is a risk that they will compute the task longer (but no longer than timeout) and they will decide whether they want to take the risk. This bid won't change later. 
 
+# Questions
 
 In which way offers should be distributed?
 * get_tasks
 * get_nodes (with benchmarka as a parameter)
 * maybe both ?
 
-
-Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
-Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). He should choose nodes that has highest metric which is defined by sum of weighted price, time and trust. User should be allowed to choose weight for each element. 
 
 ***
 
