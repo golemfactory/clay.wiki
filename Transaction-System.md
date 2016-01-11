@@ -1,16 +1,31 @@
-# Transaction System 
+# Basic concepts
+
+* First scenario: requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
+* Second scenario: requesting node doesn't set price. He may (we should choose only one): 
+    - Choose best computing nodes from computing nodes list
+    - Start an auction and choose best offers. 
+* Quality of an offer of computing node should be counted as a function of price, performance and trust. Probably parameters should be weighted and requesting user should be allowed to choose those weights. 
+* Requesting node should be allowed to set max price that he doesn't want to exceed. 
+* Computing node shuld be allowed to set max timeout. He doesn't want to compute task that may be comupted longer than this timeout. 
+
+
 
 [Price negotation scheme](https://docs.google.com/drawings/d/1YX4FLHLyQhs2gkiUK7lIROVcxjVsYhWEgErrjNOnjEM/edit?usp=sharing)
 
 Task parameters: 
 * task timeout
 * subtask timeout
+* price (?) (per hour? per subtask?)
+* number of subtasks (?)
 * estimated computing time (?) 
-* environment (define benchmark)
+* environment (define benchmark) (?)
+* owner performance (?)
 
 Computing nodes parameters:
 * price per hour
 * performance index on benchmark(s)
+* general performance index (?)
+* max timeout (?)
 
 Idea:
 
@@ -28,8 +43,6 @@ In which way offers should be distributed?
 
 Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
 Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). He should choose nodes that has highest metric which is defined by sum of weighted price, time and trust. User should be allowed to choose weight for each element. 
-
-
 
 ***
 
