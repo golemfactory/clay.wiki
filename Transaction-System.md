@@ -38,6 +38,17 @@ Idea:
 3. Requesting nodes scale his own performance on given benchmark with nodes performance and compute estimated time of compliting subtask by given nodes. He mulitply this value by price offered by nodes and send it back to chosen computing nodes as a proposal. 
 4. Nodes may agree to given bid (there is a risk that they will compute the task longer (but no longer than timeout) and they will decide whether they want to take the risk. This bid won't change later. 
 
+# Auctions 
+
+* In auction theory we use metric called _usability_. Usability equals benefit that a user will gain by buying product (computing time) minus product price. 
+* We're searching for a set of computing nodes, ie. vector of prices that maximize usability function. 
+* What _bidding rules_ do we have? Ie. who and where may put offer?
+    - Computing node to requester after receiving task with price call for proposal.  
+    - Requesting node to computing node after seeing computing node cfp. (?)
+    - Computing node to requester after receiving task without price call for proposal. (?)
+* 
+
+
 # Questions
 
 In which way offers should be distributed?
@@ -59,3 +70,6 @@ Literature that may be useful:
 * [An Introduction to MultiAgent Systems](http://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/IMAS2e.html)
 * Shoham, Yoav, Keving Leyton-Brown: Multiagent Systems: Algorithmic, game-theoretic and logical foudations
 Smith, Reid, The contract net protocol: a high level negotiation protocol for distributed problem solving.  
+
+Some keywords that may be useful:
+* _market oriented programming_ 
