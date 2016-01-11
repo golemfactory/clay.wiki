@@ -46,7 +46,10 @@ Idea:
     - Computing node to requester after receiving task with price call for proposal.  
     - Requesting node to computing node after seeing computing node cfp. (?)
     - Computing node to requester after receiving task without price call for proposal. (?)
-* 
+* How do we define _resource_? It may be unique, unimodular, continuous? What is our resource?
+* How do we define _offer_? It may be restricted with time (we may share computing power only at night) or geographical location (for exactly we want to compute only on computers located in Europe)?
+* How do we define _auction_ type? It may be one-shot, time-contineous, repeatable, iterrable, dynamic, open cry, sealed bid, ... (many more). 
+* How do define _prices_ type? It may private or common. Probably we should choose private. 
 
 
 # Questions
