@@ -1,13 +1,40 @@
 # Basic concepts
 * Main scenario (_ask_): requesting node doesn't set price. He may (we should choose only one): 
-    - Choose best computing nodes from computing nodes list. 
-    - Start an auction and choose best offers. 
+    - Market scenario: Choose best computing nodes from a list of computing ndoes. 
+    - Auction scenario: Start an auction and choose best offers. 
 * Optional scenario (_bid_, probably won't be used): requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
 * Quality of an offer of computing node should be counted as a function of price, performance and trust. Probably parameters should be weighted and requesting user should be allowed to choose those weights. 
 * Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
 * Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). 
 * Requesting node should be allowed to set max price that he doesn't want to exceed. 
 * Computing node shuld be allowed to set max timeout. He doesn't want to compute task that may be comupted longer than this timeout. 
+
+## Market scenario
+
+We need to define a set of typical benchmarks for different type of tasks. Node that wants to compute tasks of given type should execute all assigned to given task type tests. Than he should publish his offer: benchmark results + price per hour + max timeout. We can share it in the network in the same way that we share tasks right now, ie. actively ask for nodes offers and keep a list of actual offers (with some timeout). We can also push it from time to time to the network.
+
+Pros:
+* It will be probably quicker for requester (all offers are available at once). 
+
+Cons:
+* List of computing nodes is much longer than a list of tasks. Syncing and keeping it may be difficul and require huge bandwith and memory. Are there any sense of keeping kademlia, if we have to keep all offers anyway?
+
+?
+* Computing nodes prices may be more varied.
+
+## Auction scenario
+
+Each node should keep a list of known tasks. It may ask for new task all the time (like now) or just push new task to the network. 
+
+Pros:
+* List of tasks is much shorter than a list of computing nodes. Syncing will be easier and require smaller bandwith and memory. 
+* It will allow to add specific benchmarks to the task. 
+
+Cons: 
+* Requester will have to deal with many connections coming from nodes that want to pass their offer shortly after broadcasting of a new task. 
+
+?
+* Computing nodes prices should be very similiar.
 
 # Real price negotiation
 
