@@ -3,7 +3,7 @@
     - Market scenario: Choose best computing nodes from a list of computing ndoes. 
     - Auction scenario: Start an auction and choose best offers. 
 * Optional scenario (_bid_, probably won't be used): requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
-* Quality of an offer of computing node should be counted as a function of price, performance and trust. Probably parameters should be weighted and requesting user should be allowed to choose those weights. 
+* Quality of an offer of computing node should be counted as a function of price, performance and trust. One idea is to add weights (defined by requester) to all this parameters. Another (probably better) is to optimize price for certain trust level and timeout. Timeout will define required performance - we want to accept only offers from nodes that are able to finish the task in specified time. 
 * Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
 * Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). 
 * Requesting node should be allowed to set max price that he doesn't want to exceed. 
