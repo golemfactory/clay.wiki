@@ -1,9 +1,8 @@
 # Basic concepts
-
-* First scenario: requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
-* Second scenario: requesting node doesn't set price. He may (we should choose only one): 
-    - Choose best computing nodes from computing nodes list
+* Main scenario (_ask_): requesting node doesn't set price. He may (we should choose only one): 
+    - Choose best computing nodes from computing nodes list. 
     - Start an auction and choose best offers. 
+* Optional scenario (_bid_, probably won't be used): requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
 * Quality of an offer of computing node should be counted as a function of price, performance and trust. Probably parameters should be weighted and requesting user should be allowed to choose those weights. 
 * Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
 * Requesting nodes should consider only nodes that have high enough trust level (and whose id is good enough). 
