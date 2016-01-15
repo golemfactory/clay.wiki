@@ -99,6 +99,10 @@ Steps 1 and 2 may be iterated.
 * _bid price_ is the highest bid in the auction so far. 
 * _ask price_ is the bid price + epsilon, if bid price is defined or just any price, if the bid price is undefined. 
 
+Combinatorial Auction Protocol
+
+Combinatorial auctions take place when user are allow to propose their offers not for a single unit but for a combination of goods. Computational problem for combinatorical auction is NP-complete. Generalized Vickrey Auction (GVA) is an combinatorical auction mechanism that allows to find efficient solution, 
+
 Scheduling mechanism, however, is not really very representative for Golem so proposed in the paper solutions: ascending single-good markets and the GVA may not be best for as. 
 
 
