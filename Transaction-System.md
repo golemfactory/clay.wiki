@@ -32,6 +32,7 @@ Pros:
 
 Cons: 
 * Requester will have to deal with many connections coming from nodes that want to pass their offer shortly after broadcasting of a new task. 
+* If we don't allow nodes to withdraw their offer they will loose time because they won't be able to take part in other auctions. If we allow them to do this, we may be forced to repeat auction several times, because there won't be enough number of still interested computing nodes. 
 
 ?
 * Computing nodes prices should be very similiar.
@@ -66,16 +67,40 @@ Idea:
 
 # Auctions 
 
-* In auction theory we use metric called _usability_. Usability equals benefit that a user will gain by buying product (computing time) minus product price. 
+* In auction theory we use metric called _usability_. For requesting nodes usability equals benefit that a user will gain by buying product (computing time) minus product price. For computing nodes usbaility equals payment for computing time minus operational costs (electricity, transfer, etc.).
 * We're searching for a set of computing nodes, ie. vector of prices that maximize usability function. 
 * What _bidding rules_ do we have? Ie. who and where may put offer?
     - Computing node to requester after receiving task with price call for proposal.  
     - Requesting node to computing node after seeing computing node cfp. (?)
     - Computing node to requester after receiving task without price call for proposal. (?)
-* How do we define _resource_? It may be unique, unimodular, continuous? What is our resource?
+* How do we define _resource_? It may be unique, unimodular, continuous? What is our resource? It may be computing time or a subtask that should be computed. 
 * How do we define _offer_? It may be restricted with time (we may share computing power only at night) or geographical location (for exactly we want to compute only on computers located in Europe)?
 * How do we define _auction_ type? It may be one-shot, time-contineous, repeatable, iterrable, dynamic, open cry, sealed bid, ... (many more). 
 * How do define _prices_ type? It may private or common. Probably we should choose private. 
+
+
+### Wellman's "Auction protocols for decentralized scheduling"
+Wellman is writing mainly about scheduling mechanism that should have four properties:
+
+1. _Self-interested agents can make effective decisions with local (private) information, without knowing the private information and strategies of other agents._
+2. _The method requires minimal communication overhead._
+3. _The method reaches closure in reasonable time and at reasonable computation expense._
+4. _Solutions do not waste resources. If there is some way to make some agent(s) better off without harming others, it should be done (ie. it should be Pareto optimal solution)._
+
+Problems with those properties may be solved by _market-oriented programming_. MOP means that we define agent activities in terms of resources required and produced, reducing agent's decision problem to evaluating the tradeoffs of acquiring different resources. Tradeoffs = market price. Markets are naturally decentralized. Communications should be limited to the exchnage of bids and prices between agents.
+
+Ascending auction mechanism:
+
+1. Agent send bids to indicate their wilingness to exchange gooods.
+2. Auction may post price quotes - summarized information about the status of price-determination process. 
+Steps 1 and 2 may be iterated. 
+3. The auction determines the allocation and notifies the agents. 
+
+* _bid price_ is the highest bid in the auction so far. 
+* _ask price_ is the bid price + epsilon, if bid price is defined or just any price, if the bid price is undefined. 
+
+Scheduling mechanism, however, is not really very representative for Golem so proposed in the paper solutions: ascending single-good markets and the GVA may not be best for as. 
+
 
 
 # Questions
