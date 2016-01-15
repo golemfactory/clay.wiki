@@ -101,7 +101,7 @@ Steps 1 and 2 may be iterated.
 
 Combinatorial Auction Protocol
 
-Combinatorial auctions take place when user are allow to propose their offers not for a single unit but for a combination of goods. Computational problem for combinatorical auction is NP-complete. Generalized Vickrey Auction (GVA) is an combinatorical auction mechanism that allows to find efficient solution, 
+Combinatorial auctions take place when user are allow to propose their offers not for a single unit but for a combination of goods. Computational problem for combinatorical auction is NP-complete. Generalized Vickrey Auction (GVA) is an combinatorical auction mechanism that allows to find optimal solution. For single-unit problem it can be done in efficient time m^2 * log m or m^3 * log m, where m is a number of agents, however for mulit-unit problem it is NP-complete. 
 
 Scheduling mechanism, however, is not really very representative for Golem so proposed in the paper solutions: ascending single-good markets and the GVA may not be best for as. 
 
