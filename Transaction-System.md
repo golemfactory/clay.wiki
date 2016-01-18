@@ -110,9 +110,11 @@ Scheduling mechanism, however, is not really very representative for Golem so pr
 
 ### Wellman's "A market oriented programming enviornment and its application to distributed multicommoidty flow problems"
 
-This paper is about distributed planing system. In this system, agens' individual plans are used to produce a plan for the whole system. 
+This paper is about distributed planing system. In this system, agens' individual plans are used to produce a plan for the whole system. There is described implementation of solution for multicommodity flow problem. 
 
 Mechanism of tatonnement (walrasian auction) is an auction where each agent calcluates its demand for the good at every pice from a vector of initial prices. Based on this auctioneer iteratively adjust the prices. This method allows to achieve equilibrium (but not in general).
+
+
 
 # Questions
 
