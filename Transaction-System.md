@@ -112,7 +112,7 @@ Scheduling mechanism, however, is not really very representative for Golem so pr
 
 This paper is about distributed planing system. In this system, agens' individual plans are used to produce a plan for the whole system. 
 
-Mechanism of tatonnement (walrasian auction) is an auction where each agent calcluates its demand for the good at every pice from a vector of initial prices. Based on this auctioneer iteratively adjust the prices. This method allows to achieve equilibrium.
+Mechanism of tatonnement (walrasian auction) is an auction where each agent calcluates its demand for the good at every pice from a vector of initial prices. Based on this auctioneer iteratively adjust the prices. This method allows to achieve equilibrium (but not in general).
 
 # Questions
 
