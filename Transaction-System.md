@@ -1,7 +1,9 @@
 # Basic concepts
 * Main scenario (_ask_): requesting node doesn't set price. He may (we should choose only one): 
-    - Market scenario: Choose best computing nodes from a list of computing ndoes. 
-    - Auction scenario: Start an auction and choose best offers. 
+    - choose best computing nodes from a list of computing nodes (market scenario).
+    - start an auction and choose best offers (auction scenario). 
+
+ The **auction scenario** is probably more suitable to Golem system.
 * Optional scenario (_bid_, probably won't be used): requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
 * Quality of an offer of computing node should be counted as a function of price, performance and trust. One idea is to add weights (defined by requester) to all this parameters. Another (probably better) is to optimize price for certain trust level and timeout. Timeout will define required performance - we want to accept only offers from nodes that are able to finish the task in specified time. 
 * Computing nodes should consider only offers from requesting nodes that have high enough trust level (and whose id is good enough) and for tasks that they want to support. 
@@ -106,6 +108,11 @@ Combinatorial auctions take place when user are allow to propose their offers no
 Scheduling mechanism, however, is not really very representative for Golem so proposed in the paper solutions: ascending single-good markets and the GVA may not be best for as. 
 
 
+### Wellman's "A market oriented programming enviornment and its application to distributed multicommoidty flow problems"
+
+This paper is about distributed planing system. In this system, agens' individual plans are used to produce a plan for the whole system. 
+
+Mechanism of tatonnement (walrasian auction) is an auction where each agent calcluates its demand for the good at every pice from a vector of initial prices. Based on this auctioneer iteratively adjust the prices. This method allows to achieve equilibrium.
 
 # Questions
 
