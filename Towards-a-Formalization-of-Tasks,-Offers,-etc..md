@@ -7,8 +7,8 @@ Task description is the set of parameters characterizing a computation task from
 
 **Task description** `t = (W, T, C)`, where:
 * `W` (the **workload**?, **size**?) is the estimated amount of work required to complete the task, in hours of work of the standard computer; `W` may be a vector with components `W_cpu`, `W_gpu`, `W_mem`, `W_band`, for example a task that requires a lot of memory but is not very computation-intensive could have `W_mem = 3h` and `W_cpu = 1h`.
-* `T` is the **deadline**, ie a time at which the task should be completed.
-* `C` is the **budget**, ie max total price for the task.
+* `T` is the **deadline**, i.e. a time at which the task should be completed.
+* `C` is the **budget**, i.e. max total price for the task.
 
 It is reasonable to expect that either `T < T_loc` or `C < C_loc`, where `T_loc` and `C_loc` is the estimated time and cost of computing the task by the requester, respectively.
 
@@ -34,9 +34,32 @@ Provider respond to task announcements with offers. There is also a possibility 
 * `P` is the **price** for an hour of work of the provider machine.
 * `u` and `U` are the min and max **amount of work** the provider is willing to accept.
 
-We may also consider adding an **expiration time** to an offer, or maybe even a **start time** in the future at which the offer becomes valid.
+Additionally, an offer may be valid for a particular task only, or may be "generic". We may also consider adding an **expiration time** to an offer, or maybe even a **start time** in the future at which the offer becomes valid.
+
+Paweł's suggestion: allow prices of the form `(P, K)`, where `P` is the price per unit of work (hour) and `K` is a constant price (analogous to a price for using a cab). If the offer refers to a specific task then `K` may depend e.g. on the size of the resources.
 
 Anything else?
+
+
+## Sketch of Online Algorithm
+
+The state of the algorithm should contain 
+* a triple `(W', T', C')`, where `W'` is the amount of work that remains to be done, `T'` is the time remaining to the deadline and `C'` is the amount that can be spent;
+* a list of valid offers;
+* some information on the subtasks that has been already computed and that are currently computed, used for example to estimated the completion time and price and to detect that a subtask is computed for too long and should be sent to some other provider;
+Anything else?
+
+An algorithm reacts to a number of events. The following events cause the termination of the algorithm:
+* deadline elapses -- this means failure, task is not computed on time;
+* no more funds -- this should never happen!
+
+The following events cause the state to be updated; the algorithm continues unless `W' = 0` which means success:
+* subtask is completed -- `W'` goes down, if the provider's offer is still valid it is returned to the list of offers or we may assign a new subtask right away; we also update the provider's reputation etc.;
+* subtask deadline -- `W'` goes up again, the provider is blacklisted etc.;
+* new offer arrives -- list of offers is updated, if the offer is good we may want to assign a subtask;
+* an offer expires -- it is removed from the list;
+* nothing happens for some time -- `T'` goes down so maybe we should not wait for better offers but use what is available at the moment?
+
 
 
 ## Reputation
