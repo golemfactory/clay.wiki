@@ -17,9 +17,13 @@ We need to define a set of typical benchmarks for different type of tasks. Node 
 
 Pros:
 * It will be probably quicker for requester (all offers are available at once). 
+* Classical auction algorithms may be used (we're buying computing power). 
+* More "intuitive" method. 
 
 Cons:
 * List of computing nodes is much longer than a list of tasks. Syncing and keeping it may be difficul and require huge bandwith and memory. Are there any sense of keeping kademlia, if we have to keep all offers anyway?
+* Computing nodes state and prices may be short-lived, it will create additional problems with syncing network. 
+* Difficultier to implement.
 
 ?
 * Computing nodes prices may be more varied.
@@ -31,9 +35,11 @@ Each node should keep a list of known tasks. It may ask for new task all the tim
 Pros:
 * List of tasks is much shorter than a list of computing nodes. Syncing will be easier and require smaller bandwith and memory. 
 * It will allow to add specific benchmarks to the task. 
+* Simpler to implement.
 
 Cons: 
 * Requester will have to deal with many connections coming from nodes that want to pass their offer shortly after broadcasting of a new task. 
+* Less intuitive. 
 * If we don't allow nodes to withdraw their offer they will loose time because they won't be able to take part in other auctions. If we allow them to do this, we may be forced to repeat auction several times, because there won't be enough number of still interested computing nodes. 
 
 ?
