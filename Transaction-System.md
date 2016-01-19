@@ -2,7 +2,6 @@
 * Main scenario (_ask_): requesting node doesn't set price. He may (we should choose only one): 
     - choose best computing nodes from a list of computing nodes (market scenario).
     - start an auction and choose best offers (auction scenario). 
-
  The **auction scenario** is probably more suitable to Golem system.
 * Optional scenario (_bid_, probably won't be used): requesting node may set price per task, than first nodes who accept price and fulfil requirements may compute it. 
 * Quality of an offer of computing node should be counted as a function of price, performance and trust. One idea is to add weights (defined by requester) to all this parameters. Another (probably better) is to optimize price for certain trust level and timeout. Timeout will define required performance - we want to accept only offers from nodes that are able to finish the task in specified time. 
@@ -36,6 +35,7 @@ Pros:
 * List of tasks is much shorter than a list of computing nodes. Syncing will be easier and require smaller bandwith and memory. 
 * It will allow to add specific benchmarks to the task. 
 * Simpler to implement.
+* Connected with Contract Net Protocol.
 
 Cons: 
 * Requester will have to deal with many connections coming from nodes that want to pass their offer shortly after broadcasting of a new task. 
@@ -72,6 +72,18 @@ Idea:
 2. Computing nodes share their performance index on given benchmark and price per hour. Golem may suggest price per hour based on prices of nodes with similiar performance indexes (and trust levels). 
 3. Requesting nodes scale his own performance on given benchmark with nodes performance and compute estimated time of compliting subtask by given nodes. He mulitply this value by price offered by nodes and send it back to chosen computing nodes as a proposal. 
 4. Nodes may agree to given bid (there is a risk that they will compute the task longer (but no longer than timeout) and they will decide whether they want to take the risk. This bid won't change later. 
+
+# Procedures
+
+Names are based on Contract Net Protocol
+
+1. Announecement Procedure: requester defines task parameters (as many as possible should be filled automatically). Then we have two possibilites:
+    - broadcasting new task to the network 
+    - just adding it to a list of known tasks if somebody asks for it (implemented). 
+2. Announcement Ranking Procedure: computing node chooses task that he likes to compute. Currently he chooses random task that he is able to compute, but maybe he should choose task from node with highest rank?
+3. Bid procedure: A computing task send his offer to the requesting node. He may do it as long as the task is set as active (maybe there should be defined expiration time?) 
+4. Bid ranking procedure: Requesting node should choose offers that are best for him, probably the offers with best prices for nodes that have performance index which allows to compute task in time. There should be some "auction windows". Node is collecting offers for a within particular timeframe than he chooses a best node from given set. 
+
 
 # Auctions 
 
@@ -142,7 +154,6 @@ In which way offers should be distributed?
 * get_nodes (with benchmarka as a parameter)
 * maybe both ?
 
-
 ***
 
 Literature that may be useful:
@@ -155,6 +166,3 @@ Literature that may be useful:
 * [Contract Net Protocol](http://www2.ensc.sfu.ca/research/iDEA/courses/files/Contract%20Net%20Protocol1.pdf) - standard transaction protocol in mulit-agent systems
 * [An Introduction to MultiAgent Systems](http://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/IMAS2e.html)
 * Smith, Reid, [The contract net protocol: a high level negotiation protocol for distributed problem solving.](http://www.reidgsmith.com/The_Contract_Net_Protocol_Dec-1980.pdf).
-
-Some keywords that may be useful:
-* _market oriented programming_ 
