@@ -122,6 +122,16 @@ Mechanism of tatonnement (walrasian auction) is an auction where each agent calc
 
 We should also check if _agent-oriented programming_ may be useful in Golem. 
 
+### Bertsekas' Auction Algorithms For Network Flow Problems
+
+Naive auction algorithm: algorithm ends when all agents are assigned to an object. At the beginning of each iteration a set of unassigned agents is chosen. Each agent chooses a product that maximize his utility function and computes a bidding increment for this object as the difference of best object value and second best object value. If this object was assigned to different person, this person's status is changed to unassigned. 
+
+Gauss-Seidel auction algorithm- only one unassigned agent is chosen at each iterration. 
+
+Jacobi auction algorithm - all unassigned agents are chosen at each iterration. 
+
+Auction algorithm - bidding increment must be higher than given epsilon. 
+
 # Questions
 
 In which way offers should be distributed?
