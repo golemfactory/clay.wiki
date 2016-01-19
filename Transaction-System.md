@@ -164,5 +164,5 @@ Literature that may be useful:
 * Bertsekas, Dimitri. P. [Linear network optimization: algorithms and codes](https://books.google.pl/books?hl=pl&id=7i3XQVNkJqIC). Chapter 4 [Auction algorithms](http://web.mit.edu/dimitrib/www/LNets_Chapter%204.pdf).
 * Shoham, Yaov, Kevin Leyton-Brown. [Multiagents systems: Algorithmic, game-theoretic and logical foundations.](http://www.masfoundations.org/mas.pdf). 
 * [Contract Net Protocol](http://www2.ensc.sfu.ca/research/iDEA/courses/files/Contract%20Net%20Protocol1.pdf) - standard transaction protocol in mulit-agent systems
-* [An Introduction to MultiAgent Systems](http://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/IMAS2e.html)
+* [An Introduction to MultiAgent Systems](http://coltech.vnu.edu.vn/httt/media/courses/AI++/Tai%20lieu/TLTK.pdf)
 * Smith, Reid, [The contract net protocol: a high level negotiation protocol for distributed problem solving.](http://www.reidgsmith.com/The_Contract_Net_Protocol_Dec-1980.pdf).
