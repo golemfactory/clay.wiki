@@ -114,7 +114,7 @@ This paper is about distributed planing system. In this system, agens' individua
 
 Mechanism of tatonnement (walrasian auction) is an auction where each agent calcluates its demand for the good at every pice from a vector of initial prices. Based on this auctioneer iteratively adjust the prices. This method allows to achieve equilibrium (but not in general).
 
-
+We should also check if _agent-oriented programming_ may be useful in Golem. 
 
 # Questions
 
