@@ -150,7 +150,7 @@ Literature that may be useful:
 * Wellman, Michael P. et. al. [Auction protocols for decentralized scheduling](http://ai.eecs.umich.edu/people/dreeves/dexter/pubs/GEB-00.pdf),. In:Games and Economic Behavior, 271-303.
 * Wellman, Michael P. [A market-oriented programming environment and its application to distiributed multicommodity flow problems.](http://ai.eecs.umich.edu/people/wellman/pubs/jair93.pdf). 
 * Bertsekas, Dimitri. [Auction algorithms for network flow problems: A tutorial introduction.](https://dspace.mit.edu/bitstream/handle/1721.1/3233/P-2064-24690022.pdf?sequence=1)
-* Bertsekas, Dimitri. P. [Linear network optimization: algorithms and codes](https://books.google.pl/books?hl=pl&id=7i3XQVNkJqIC). Chapter 4 (Auction algorithms)[http://web.mit.edu/dimitrib/www/LNets_Chapter%204.pdf]
+* Bertsekas, Dimitri. P. [Linear network optimization: algorithms and codes](https://books.google.pl/books?hl=pl&id=7i3XQVNkJqIC). Chapter 4 [Auction algorithms](http://web.mit.edu/dimitrib/www/LNets_Chapter%204.pdf).
 * Shoham, Yaov, Kevin Leyton-Brown. Multiagents systems: Algorithmic, game-theoretic and logical foundations.
 * [Contract Net Protocol](http://www2.ensc.sfu.ca/research/iDEA/courses/files/Contract%20Net%20Protocol1.pdf) - standard transaction protocol in mulit-agent systems
 * [An Introduction to MultiAgent Systems](http://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/IMAS2e.html)
