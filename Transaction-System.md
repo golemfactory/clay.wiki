@@ -154,8 +154,7 @@ Literature that may be useful:
 * Shoham, Yaov, Kevin Leyton-Brown. [Multiagents systems: Algorithmic, game-theoretic and logical foundations.](http://www.masfoundations.org/mas.pdf). 
 * [Contract Net Protocol](http://www2.ensc.sfu.ca/research/iDEA/courses/files/Contract%20Net%20Protocol1.pdf) - standard transaction protocol in mulit-agent systems
 * [An Introduction to MultiAgent Systems](http://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/IMAS2e.html)
-* Shoham, Yoav, Keving Leyton-Brown: Multiagent Systems: Algorithmic, game-theoretic and logical foudations
-Smith, Reid, The contract net protocol: a high level negotiation protocol for distributed problem solving.  
+* Smith, Reid, [The contract net protocol: a high level negotiation protocol for distributed problem solving.](http://www.reidgsmith.com/The_Contract_Net_Protocol_Dec-1980.pdf).
 
 Some keywords that may be useful:
 * _market oriented programming_ 
