@@ -31,8 +31,8 @@ Provider respond to task announcements with offers. There is also a possibility 
 
 **Offer** `o = (I, P, u, U)`, where
 * `I` is the **performance index** of the provider. `I` may be a vector with components corresponding to those of `W` in the task description. The meaning of `I` is that it is the measure of the guaranteed performance that the provider, relative to the performance of the standard computer.
-* `P` is the price for an hour of work of the provider machine.
-* `u` and `U` are the min and max amount of work the provider is willing to offer.
+* `P` is the **price** for an hour of work of the provider machine.
+* `u` and `U` are the min and max **amount of work** the provider is willing to accept.
 
 We may also consider adding an **expiration time** to an offer, or maybe even a **start time** in the future at which the offer becomes valid.
 
