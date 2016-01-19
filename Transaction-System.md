@@ -77,6 +77,7 @@ Idea:
 
 * In auction theory we use metric called _usability_. For requesting nodes usability equals benefit that a user will gain by buying product (computing time) minus product price. For computing nodes usbaility equals payment for computing time minus operational costs (electricity, transfer, etc.).
 * We're searching for a set of computing nodes, ie. vector of prices that maximize usability function. 
+* We're probably need **reverse auction**. In reverse autction objects compete for persons by lowering their prices. 
 * What _bidding rules_ do we have? Ie. who and where may put offer?
     - Computing node to requester after receiving task with price call for proposal.  
     - Requesting node to computing node after seeing computing node cfp. (?)
@@ -131,6 +132,8 @@ Gauss-Seidel auction algorithm- only one unassigned agent is chosen at each iter
 Jacobi auction algorithm - all unassigned agents are chosen at each iterration. 
 
 Auction algorithm - bidding increment must be higher than given epsilon. 
+
+**Reverse auction** (important for Golem!) is an auction where objects compete for persons by lowering prices. This auction forms can solve the symmetric and asymmetric assignment problems and inequality-constrained assignment-like problems, more efficientlyl than forward auction. 
 
 # Questions
 
