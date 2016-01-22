@@ -59,13 +59,23 @@ $ sudo cleanupAll
 
 ## Running tests with the `imunes.py` script
 
-The default test scenario (and the only one supported so far) is to start an IMUNES simulation using a specified IMUNES project file (`.imn`), and run GNR (ie `python gnr/node.py`) at each simulated machine. One GNR instance starts with a single task, added using the `--task` commandline argument. The scripts then waits until the task is computed in the simulated network. 
+The default test scenario (and the only one supported so far) is to start an IMUNES simulation using a specified IMUNES project file (`.imn`), and run GNR (ie `python gnr/node.py`) at each simulated machine. One GNR instance starts with a single task. The script then waits until the task is computed in the simulated network. 
 
-This scenario is run by executing:
+This scenario is run by executing the script:
 ```
-$ sudo python $GOLEM/tests/imunes/imunes.py network.imn task.json
+$ sudo python $GOLEM/tests/imunes/imunes.py network.imn task.json --requester pc1 --supernode host1 --seed host1
 ```
+The meaning of the arguments is as follows:
+* `network.imn` is the IMUNES network topology file; this is the only mandatory argument.
+* `task.json` is the file with the task description; if this argument is not specified then Golem nodes will start but no task will be computed.
+* `--requester pc1` indicates that the node called `pc1` in the IMUNES project will request task computation; this argument is mandatory iff the task is specified.
+* `--supernode host1` means that the node called `host1` will act as a Golem supernode; multiple supernodes may be speficied (or none).
+* `--seed host1` means that it will also be used as a seed, i.e. other nodes will connect to it at their startup; multiple seeds may be specified (or none).
+
 This should open few terminal windows, one for each simulated machine, displaying logs of GNR nodes computing the specified task. After the task is completed the terminal windows are closed and the simulation is terminated.
+
+Note that the script has to be run as `root`. This is required to start IMUNES.
+
 
 ### The test task
 
@@ -73,13 +83,7 @@ The task to run in the simulated network is read from a JSON file. The file is c
 
 Pickled task definitions may be converted to JSON files using the script at `scripts/pickle2json.py`.
 
+
 ### Log files
 
 Simulated GNR nodes write their log files to `/tmp/imunes/<node-name>/golem.log`, where `<node-name>` is the name of the simulated machine, for example `pc1` or `host2`. These names can be set in the IMUNES GUI. The logs are available even after the simulation ends but are overwritten when the test is restarted.
-
-
-### Determining the seed and the requester machine
-
-Node names (see above) are also used to determine which node will be the seed of the network and which node will act as a requester. Namely, the first node with the name starting with `host` will be set as the seed, and the first node with the name starting with `pc` will be used as a requester (here, `first` uses the ordering determined by IMUNES, it probably depends on the order of node definition in the imunes `.imn` file, or maybe it's in the alphabetic order?). The seed's address will be passed in the `--peer` argument when starting non-seed nodes, and the requester node will be the one to which the task file and the resource files are copied and which is started with the `--task` argument.
-
-At the moment there is no way to override this mechanism without editing `imunes.py`. The corresponding code is in the function `set_default_seed_and_requester(node_names, node_infos)`.
