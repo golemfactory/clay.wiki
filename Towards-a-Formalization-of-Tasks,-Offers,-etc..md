@@ -5,8 +5,9 @@
 
 Task description is the set of parameters characterizing a computation task from the point of view of task requester. Not all of those parameters are relevant for the providers, for example the requester does not to have to announce the deadline for the whole task to collect the offers (but it will be taken into account when selecting offers).
 
-**Task description** `t = (W, T, C)`, where:
+**Task description** `t = (W, R, T, C)`, where:
 * `W` (the **workload**?, **size**?) is the estimated amount of work required to complete the task, in hours of work of the standard computer; `W` may be a vector with components `W_cpu`, `W_gpu`, `W_mem`, `W_band`, for example a task that requires a lot of memory but is not very computation-intensive could have `W_mem = 3h` and `W_cpu = 1h`.
+* `R` is the description of **resources** required by the task, for example the sizes and hashes of files that have to be downloaded.
 * `T` is the **deadline**, i.e. a time at which the task should be completed.
 * `C` is the **budget**, i.e. max total price for the task.
 
@@ -14,7 +15,6 @@ It is reasonable to expect that either `T < T_loc` or `C < C_loc`, where `T_loc`
 
 Besides `W`, `T` and `C` we may consider other possible parameters of a task description:
 * `N` -- the max number of subtasks (with more or less equal workload) to which the task may be divided, or alternatively, the workload `w` of a smallest subtask computable by a provider (this is equivalent since `w = W/N`).
-* `R` -- the size of resources (eg in Mbytes). But `R` may be also encoded as a component(s) of `W` (or omitted altogether).
 * `Q` -- information on the capabilities required for completing the task, for example that the task requires Blender ver. 2.7. Some such requirements can perhaps be encoded in `W`?
 
 Anything else?
@@ -36,7 +36,7 @@ Provider respond to task announcements with offers. There is also a possibility 
 
 Additionally, an offer may be valid for a particular task only, or may be "generic". We may also consider adding an **expiration time** to an offer, or maybe even a **start time** in the future at which the offer becomes valid.
 
-Paweł's suggestion: allow prices of the form `(P, K)`, where `P` is the price per unit of work (hour) and `K` is a constant price (analogous to a price for using a cab). If the offer refers to a specific task then `K` may depend e.g. on the size of the resources.
+Paweł's suggestion: allow prices of the form `(P, K)`, where `P` is the price per unit of work (hour) and `K` is a constant price (analogous to a price for using a cab). If the offer refers to a specific task then `K` may depend e.g. on the size of the resources that have to be downloaded (`R` in the task description). 
 
 Anything else?
 
