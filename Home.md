@@ -22,6 +22,7 @@ Security:
 ***
 Use cases:
 * [[Rendering]]
+    - [[Blender]]
 
 ***
 Useful technologies:
