@@ -38,6 +38,7 @@
 
 * **Approximation** - in Mental Rayu model object with triangle mesh. 
 * **Bumpmapping** - simulating bumps and wrinkles on the surface of an object. The surface geometry is not modified, instead the suface normal is modified as if the surface had been dispaced. The modified surface normal is used for lightning calcluations, giving the apperance of detail instaed of smooth surface. 
+* **Fresnel coefficient** - describes the reflection of light when moving between media of differing refractive indices. High fresnel coefficient: silicon. 
 * **Normalmapping** - technique for faking the lighting of bumps and dents, enhancement of bumpmapping. Used to add more details without using more polygons. The normal map is generated from high polygod model or height map and than used to with polygon models. Normal maps are sotred as regular RGB images. 
 * **Pass** - single part of rendering task, eg. shadows, reflection. All together create full scene. Sometimes it may be called "layer".[Pass Types](http://3drender.com/light/compositing/index.html)
 * **Phenomen** - in Mental Ray a group of cooperating shaders.
