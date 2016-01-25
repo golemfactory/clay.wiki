@@ -37,6 +37,7 @@
 # Dictionary
 
 * **Approximation** - in Mental Rayu model object with triangle mesh. 
+* **Bumpmapping** - simulating bumps and wrinkles on the surface of an object. The surface geometry is not modified, instead the suface normal is modified as if the surface had been dispaced. The modified surface normal is used for lightning calcluations, giving the apperance of detail instaed of smooth surface. 
 * **Pass** - single part of rendering task, eg. shadows, reflection. All together create full scene. Sometimes it may be called "layer".[Pass Types](http://3drender.com/light/compositing/index.html)
 * **Phenomen** - in Mental Ray a group of cooperating shaders.
 * **Shader** - plugins in Mental Ray, dynamic libraries (DLL, DSO). Called separately on different stages of rendering, correspond to different scene elements, eg. material, texture, photon, light, lens, volume.
