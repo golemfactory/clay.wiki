@@ -70,3 +70,8 @@ Useful links:
 ## Windows
 
 Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/. You'll also need to install `OpenSSL` dll's, `pycrypto` requires them.
+
+Install also ethash manually:
+```
+pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.1.28-cp27-none-win32.whl
+```
