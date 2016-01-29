@@ -4,7 +4,7 @@ Welcome to the golem wiki!
 * [[Installation]]
 * [[Roadmap]]
 
-***
+### System elements
 
 * [[High Level Design]]
 * [[Golem Task]]
@@ -17,19 +17,17 @@ Welcome to the golem wiki!
 * [[Environment]]
 * [[VM]]
 
-***
-Security:
+### Security:
 * [[General|Security]]
 * [[VM|VM security]]
 * [[P2P|P2P security]]
 
-***
-Use cases:
+
+### Use cases:
 * [[Rendering]]
     - [[Blender]]
 
-***
-Useful technologies:
+### Useful technologies:
 * [[Ethereum]]
 * [[IPFS]]
 * [[Docker]]
