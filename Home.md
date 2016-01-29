@@ -4,8 +4,9 @@ Welcome to the golem wiki!
 * [[Installation]]
 * [[Roadmap]]
 
-* [[High Level Design]]
+***
 
+* [[High Level Design]]
 * [[Golem Task]]
 * [[Task Definition Framework]]
 * [[Golem Network]]
