@@ -2,7 +2,10 @@ Welcome to the golem wiki!
 
 * [[About]]
 * [[Installation]]
+* [[Roadmap]]
+
 * [[High Level Design]]
+
 * [[Golem Task]]
 * [[Task Definition Framework]]
 * [[Golem Network]]
