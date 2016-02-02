@@ -1,9 +1,3 @@
-## Renderers:
-
-### GPU availability
-* Benchmarks
-* Summary
-
 ## Useful sites:
 
 ### English
@@ -31,3 +25,7 @@
 * [Blenchmark](http://blenchmark.com/) - automated and user-aware method of benchmarking, to check how this is done
 * [Glassy monkeys](http://benchmark.cd3dtech.com/) - scene with glassy material
 * [Playtime](http://www.reynantemartinez.com/playtime.html) - very difficult scene with fur
+
+## GPU
+
+* [Availability among differen supported renderers|]
