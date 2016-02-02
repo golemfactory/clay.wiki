@@ -1,3 +1,9 @@
+## Renderers:
+
+### GPU availability
+* Benchmarks
+* Summary
+
 ## Useful sites:
 
 ### English
