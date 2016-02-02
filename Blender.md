@@ -28,4 +28,4 @@
 
 ## GPU
 
-* [Availability among differen supported renderers|https://github.com/imapp-pl/golem/wiki/GPU-rendering]
+* [Availability among different, supported renderers](https://github.com/imapp-pl/golem/wiki/GPU-rendering)
