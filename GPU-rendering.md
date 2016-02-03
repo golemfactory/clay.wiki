@@ -17,7 +17,7 @@ In general, most renderers supported by Blender can be used with GPU to some deg
 
 * [Maxwell](http://www.maxwellrender.com/)
   * An unbiased 3D render engine.
-  * There is na [GPU prototype](http://blog.maxwellrender.com/news/v3-1-is-around-the-corner/) of the renderer but last updates are more than a year old and there is no information about GPU rendering in last released version of the renderer.
+  * There is a [GPU prototype](http://blog.maxwellrender.com/news/v3-1-is-around-the-corner/) of the renderer but the most recent updates are more than a year old and there is no information about GPU rendering in last released version of the renderer.
 * [Mitsuba](http://www.mitsuba-renderer.org/)
   * Mitsuba is a research-oriented rendering system in the style of [PBRT](http://www.pbrt.org/), from which it derives much inspiration. It is written in portable C++, implements unbiased as well as biased techniques, and contains heavy optimizations targeted towards current CPU architectures.
   * It is an open source solution which provides a rich [API](http://www.mitsuba-renderer.org/api/index.html) but is still a CPU-oriented renderer which scales well when additional computing nodes are considered but **lacks any GPU support**.
