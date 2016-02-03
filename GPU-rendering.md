@@ -32,8 +32,8 @@ In general, most renderers supported by Blender can be used with GPU to some deg
   * Version 3.3 of the renderer adds a few [GPU improvements](http://www.v-ray.com/features/sp3/)
   * Comparison of [CPU vs GPU](http://blog.boxxtech.com/2014/10/02/gpu-rendering-vs-cpu-rendering-a-method-to-compare-render-times-with-empirical-benchmarks/) rendering.
   * Additional set of [test scenes](http://help.chaosgroup.com/vray/images/stuff/rt_gpu/) rendered with CPU and GPU.
-  * [Setting up](http://docs.chaosgroup.com/display/VRAY3MAX/Set+Up+V-Ray+RT+GPU)
+  * Example of [setting up](http://docs.chaosgroup.com/display/VRAY3MAX/Set+Up+V-Ray+RT+GPU) a GPU renderer.
 
 ### NVIDIA list of renderers with implemented GPU support
 
-A more or less comprehensive summary of renderers which can take advantage of NVIDIA GPUs can be found [here](http://www.nvidia.com/object/gpu-ray-tracing.html)
+A more or less comprehensive summary of renderers which can take advantage of NVIDIA GPUs can be found [here](http://www.nvidia.com/object/gpu-ray-tracing.html).
