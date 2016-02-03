@@ -29,6 +29,7 @@ Welcome to the golem wiki!
 ### Use cases:
 * [[Rendering]]
     - [[Blender]]
+    - [[GPU Rendering]]
 
 ### Useful technologies:
 * [[Ethereum]]
