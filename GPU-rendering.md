@@ -22,7 +22,7 @@ In general, most renderers supported by Blender can be used with GPU to some deg
   * Mitsuba is a research-oriented rendering system in the style of [PBRT](http://www.pbrt.org/), from which it derives much inspiration. It is written in portable C++, implements unbiased as well as biased techniques, and contains heavy optimizations targeted towards current CPU architectures.
   * It is an open source solution which provides a rich [API](http://www.mitsuba-renderer.org/api/index.html) but is still a CPU-oriented renderer which scales well when additional computing nodes are considered but **lacks any GPU support**.
 
-### Separate Blender build
+### Separate Blender builds
 * [OctaneRender](https://home.otoy.com/render/octane-render/)
   * The world’s first and fastest GPU-accelerated, unbiased, physically correct renderer... and so on.
   * Unfortunately it only [supports CUDA](https://home.otoy.com/render/octane-render/faqs/#collapse5) which renders it **virtually useless** when VM context is considered.
