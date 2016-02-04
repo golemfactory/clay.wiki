@@ -29,7 +29,7 @@
 (Updated-BMW)) - famous benchmark, nice scene for OpenGL viewport rendering done for BGE engigne. I contains no bitmap textures, just refelctions. 
 * [Gooseberry benchmark file](https://gooseberry.blender.org/gooseberry-production-benchmark-file/) huge file for strong computers
 * [Blender demo files](https://www.blender.org/download/demo-files/)
-* [Blender Render Benchmark] - simple scene (http://www.eofw.org/bench/)
+* [Blender Render Benchmark](http://www.eofw.org/bench/) - simple scene 
 * [Blenchmark](http://blenchmark.com/) - automated and user-aware method of benchmarking, to check how this is done
 * [Glassy monkeys](http://benchmark.cd3dtech.com/) - scene with glassy material
 * [Playtime](http://www.reynantemartinez.com/playtime.html) - very difficult scene with fur
