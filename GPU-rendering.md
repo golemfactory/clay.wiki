@@ -37,3 +37,8 @@ In general, most renderers supported by Blender can be used with GPU to some deg
 ### NVIDIA list of renderers with implemented GPU support
 
 A more or less comprehensive summary of renderers which can take advantage of NVIDIA GPUs can be found [here](http://www.nvidia.com/object/gpu-ray-tracing.html).
+
+### Docker and Virtualization
+
+* Docker provides access to GPU for containers by allowing them to use host's devices, like `/dev/nvidia0`. So it is definitely possible on Linux hosts.
+* On Windows docker run inside VirtualBox. To have a change of using a GPU in a container VirtualBox's Linux guest must have direct access to it. The only possible solution for now seems to be PCI passthrough. Support for that in VirtualBox is experimental. And there are also hardware restrictions.
