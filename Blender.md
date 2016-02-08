@@ -9,6 +9,8 @@
     - 8k UHD: 7680x4320 
 * Popular sample rates: 500-1500
 * Usual image formats are: exr, png and jpg. 
+* Typical frame rate: 24-30 fps.
+* Typical number of frames in single shot: 200-900.
 
 
 ## Useful sites:
