@@ -1,5 +1,6 @@
 ## Useful information:
 * [Piotr Arłukowicz on Blender](https://slack-files.com/files-pri-safe/T0JCGL1CN-F0K8W9Y82/piotao_on_blender.pdf?c=1454587226-a03ac335779e4d5358b80b09c2d61e4102c1f21f)
+* [Todd McIntosh on Blender](https://slack-files.com/files-pri-safe/T0JCGL1CN-F0LJC2PEU/golemqa.pdf?c=1454959857-47928f1e15ad28ffa0041a47ff2989132cfba666)
 * Usual tile size is 32x32 for CPU and 256x256 for GPU.
 * Max image size in Blender is 10 000 x 10 000. Typical sizes:
     - HD: 1280x720
@@ -41,6 +42,8 @@
 * Cornerstone Center ArchViz Rendering Shot - 900 frames animation with lots of building geometry and trees (link will be added). 
 * Dottlers Shoe Turntable with Studio Lightning - 180 frames animation (link will be added). 
 * [Cycles Island](http://blenderartists.org/forum/showthread.php?249664-UPDATED-bend-19-Billions-of-Polygons-not-a-ridiculous-number-anymore) - high number of instanced duplicated object for tress on island. 
+* Barcelona Pavillon (link will be added). 
+* [Braun Coffee Maker](http://www.blendswap.com/blends/view/81696) 
 
 ## GPU
 
