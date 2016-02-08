@@ -41,10 +41,10 @@
 * [Blenchmark](http://blenchmark.com/) - automated and user-aware method of benchmarking, to check how this is done
 * [Glassy monkeys](http://benchmark.cd3dtech.com/) - scene with glassy material
 * [Playtime](http://www.reynantemartinez.com/playtime.html) - very difficult scene with fur
-* Cornerstone Center ArchViz Rendering Shot - 900 frames animation with lots of building geometry and trees (link will be added). 
-* Dottlers Shoe Turntable with Studio Lightning - 180 frames animation (link will be added). 
+* Cornerstone Center ArchViz Rendering Shot - 900 frames animation with lots of building geometry and trees (check Golem Dropbox account). 
+* Dottlers Shoe Turntable with Studio Lightning - 180 frames animation (check Golem Dropbox account)
 * [Cycles Island](http://blenderartists.org/forum/showthread.php?249664-UPDATED-bend-19-Billions-of-Polygons-not-a-ridiculous-number-anymore) - high number of instanced duplicated object for tress on island. 
-* Barcelona Pavillon (link will be added). 
+* Barcelona Pavillon (check Golem Dropbox Account)
 * [Braun Coffee Maker](http://www.blendswap.com/blends/view/81696) 
 
 ## GPU
