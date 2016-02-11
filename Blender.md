@@ -50,3 +50,7 @@
 ## GPU
 
 * [Availability among different, supported renderers](https://github.com/imapp-pl/golem/wiki/GPU-rendering)
+
+## Python scripting in Blender
+
+* [[Rendering multiple images in one Blender run]]
