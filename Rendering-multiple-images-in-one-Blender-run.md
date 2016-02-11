@@ -32,3 +32,5 @@ Save the script in `blenderscript.py` and run:
 $ blender gnr/benchmarks/blender/blender_task/scene-Helicopter-27.blend -b -P ./blenderscript.py
 ```
 This will produce files `scene-0.png` ... `scene-4.png` in the current dir.
+
+**Note:** the `write_still = True` is crucial, without it no file is written.
