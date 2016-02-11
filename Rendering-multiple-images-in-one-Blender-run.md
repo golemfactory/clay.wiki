@@ -16,7 +16,7 @@ def render_fragment(n, x0, y0, dx, dy):
     scene.render.border_max_x = x0 + dx
     scene.render.border_max_y = y0 + dy
 
-    scene.render.filepath = "/home/artur/scene-%d.png" % n
+    scene.render.filepath = "scene-%d.png" % n
     bpy.ops.render.render(scene = 'Scene', write_still = True)
 
 
