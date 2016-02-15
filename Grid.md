@@ -20,3 +20,8 @@ Some Grid solutions:
 * GRIP - Globus Toolkit and Unicore integration
 * NetSolve
 * Ninf
+
+***
+
+Cluster technologies:
+* Linux [Rock Cluster Distribution](http://www.rocksclusters.org/) 
