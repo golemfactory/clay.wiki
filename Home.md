@@ -30,6 +30,8 @@ Welcome to the golem wiki!
 * [[Rendering]]
     - [[Blender]]
     - [[GPU Rendering]]
+* [[Computational chemistry]]
+    - [[RASPA]]
 
 ### Useful technologies:
 * [[Ethereum]]
