@@ -6,7 +6,7 @@ Golem can be seen as a form of grid.
     - communication via HTTP
     - calls via SOAP
     - interfaces defined via WSDL
-* **JSDL** (Job Submission Description Language) - task description language based on XML.
+* **JSDL** (Job Submission Description Language) - task description language based on XML. [JSDL specification](https://www.ogf.org/documents/GFD.56.pdf)
 * **GridRPC** - RPC API for grid environments
 
 Some Grid solutions:
