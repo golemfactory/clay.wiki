@@ -1,3 +1,12 @@
+# Getting the code
+
+Clone the repo and fetch the git submodules (currently one at `golem/ethereum/contracts`).
+
+```
+git clone git@github.com:imapp-pl/golem.git
+git submodule update --init
+```
+
 ## Ubuntu
 
 ### Dependencies
