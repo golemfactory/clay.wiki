@@ -5,8 +5,22 @@ Various bits of information on the implementation of Docker-based tasks in Golem
 ## Overview of the implementation
 
 Docker support is implemented by patching existing class hierarchy with a few Docker-specific fields and methods.
+TODO:...
 
+## How to build required Docker images
 
+So far there are three images:
+* `Dockerfile.base` for building the base image `golem/base` based on `debian/jessie`
+* `Dockerfile.blender` for building the Blender image `golem/blender` based on `golem/base`
+* `Dockerfile.luxrender` for building the LuxRendef image `golem/luxrender` based on `golem/base`
+
+To build, go to the golem root dir and execute, for `<image>` in `{"base", "blender", "luxrender"}`:
+```
+$ docker build -t golem/<image> -f scripts/Dockerfile.<image> .
+```
+
+Note that `Dockerfile.luxrender` downloads the luxrender binary distribution from imapp's repo 
+`https://github.com/imapp-pl/golem-binary-dependencies`.
 
 ## How to prepare a Docker-based task
 
@@ -24,3 +38,22 @@ The resulting file `docker-blendertask.json` may now be submitted for computatio
 ```
 $ python gnr/node.py --task docker-blendertask.py
 ```
+
+## How to monitor Docker computations
+
+Standard output and error streams of the process running in the container may be redirected to Golem logs.
+For this, set the logging level for the logger `golem.task.docker.job.container` to `DEBUG`:
+```
+[loggers]
+keys=container,...
+
+[logger_container]
+level=DEBUG
+qualname=golem.task.docker.job.container
+propagate=0
+```
+I suspect that for performance reasons this should probably be turned on only during development.
+
+
+
+
