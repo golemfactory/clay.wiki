@@ -2,10 +2,35 @@
 
 Various bits of information on the implementation of Docker-based tasks in Golem (a **Docker-based task** is a task that is computed in a Docker container).
 
+**This is work in progress**
+
 ## Overview of the implementation
 
-Docker support is implemented by patching existing class hierarchy with a few Docker-specific fields and methods.
-TODO:...
+Most of the new code resides in the package `golem.docker`. The most interesting class there is `golem.docker.job.DockerJob` which wraps Python Docker API calls for convenient use in Golem. Example use:
+
+```python
+with DockerJob(DockerImage("golem/blender"), task_script_src, task_params,
+               resources_dir, work_dir, output_dir) as job:
+    job.start()
+    exit_code = job.wait()
+    job.dump_logs(stdout_file="stdout.log")
+```
+The above code will 
+* create a new Docker container based on the image `golem/blender:latest`;
+* mount the host directories `resources_dir`, `work_dir`, `output_dir` as `/golem/resources`, `/golem/work` and `/golem/output`, respectively, in the container;
+* save the string `task_script_src` as `/golem/work/job.py`;
+* execute the command `/usr/bin/python /golem/work/job.py` in the container (with `/golem/work` as the working dir);
+* wait for the container to exit;
+* save the output of the command to file `stdout.log` on the host;
+* remove the container.
+
+GNR specific Docker support is implemented by patching existing class hierarchy with a few Docker-specific fields and methods.
+
+* `golem.task.taskbase.TaskHeader`
+There is a new field `docker_images` which holds a list of `DockerImages`. The idea is that any of these images has to be present in order to compute the task. Usually the list will be singleton, for example will contain just `golem/blender`.
+
+
+**To be continued...**
 
 ## How to build required Docker images
 
