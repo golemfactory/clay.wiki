@@ -9,12 +9,12 @@ It will be Golem Render that will allow users to render picture with Blender and
 > the weakest of all golems and may go berserk
 
 Multipurpose Golem with various use cases from different domains (rendering, computational chemistry, machine learning, business). Computation may take place on Virtual Machine. Reputation and auction system will be improved. 
-There will be also impreved GUI. 
+There will be also improved GUI, fully functional console interface (interactive?).  
 
 ## **Clay Golem**
 > likely representative of tranditional golems
 
-This version will be the first universal solution. There will be full task api specifiaction and task defintion framework that will allow users to define their own tasks. 
+This version will be the first universal solution. There will be full task api specifiaction and task defintion framework that will allow users to define their own tasks. This version should also addadditional verication methods.  
 
 ## **Stone Golem**
 > twice as strong as Flesh Golems and do not revoke their creators
@@ -25,6 +25,25 @@ This version will be even more useful for requesteros thanks to the golem standa
 > Its features are much smoother than those of a stone golem.
 
 SaaS ready version of Golem with a set of plugins, optimized and deeply tested. There may be also brower interface for requester. 
+
+
+Open questions:
+* network abstraction layer 
+   - potential nat-punching improvement?
+   - upnp support (is it really worth it?)
+   - network adapters (for http, fpt, etc) do we still want them?
+* communication protocols
+   - are we still palnning to use Ethereum p2p protocols? (when?) 
+* virtual machine
+   - on windows docker is already in virtual machine - we shouldn't care
+   - should we care on Linux? how safe are dockers?
+   - are we going to allow to use computation environments with windows (on virtual machine)? how may it work?
+* saas
+   - any ideas how to do it? computational users should own the software and put it in specific directory? binaries with ttl? 
+   - how saas contract may look like?
+* task definition framework
+   - just a template? are we going to use an interface?
+
 
 # Golem Renderer 
 
