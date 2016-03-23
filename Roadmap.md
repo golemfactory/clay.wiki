@@ -1,4 +1,32 @@
-# GNR Milestones
+# Golem Milestones
+
+## Brass Golem 
+> these are created to fulfill one goal 
+
+It will be Golem Render that will allow users to render picture with Blender and LuxRender. Comutation will take place inside Docker containers, resources will be transfered with IPFS and transaction system will be integrated with Ethereum.
+
+## **Flesh Golem**
+> the weakest of all golems and may go berserk
+
+Multipurpose Golem with various use cases from different domains (rendering, computational chemistry, machine learning, business). Computation may take place on Virtual Machine. Reputation and auction system will be improved. 
+There will be also impreved GUI. 
+
+## **Clay Golem**
+> likely representative of tranditional golems
+
+This version will be the first universal solution. There will be full task api specifiaction and task defintion framework that will allow users to define their own tasks. 
+
+## **Stone Golem**
+> twice as strong as Flesh Golems and do not revoke their creators
+
+This version will be even more useful for requesteros thanks to the golem standard library and programming language support.It will also contain map-reduce like algorithm for sorting tasks. 
+
+## **Iron Golem**
+> Its features are much smoother than those of a stone golem.
+
+SaaS ready version of Golem with a set of plugins, optimized and deeply tested. There may be also brower interface for requester. 
+
+# Golem Renderer 
 
 1. P2P Network
    1. Integration test framework (on Core); **December 23, 2015**.
