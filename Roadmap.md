@@ -27,6 +27,15 @@ This version will be even more useful for requesteros thanks to the golem standa
 SaaS ready version of Golem with a set of plugins, optimized and deeply tested. There may be also brower interface for requester. 
 
 
+| Version     | Requester                    | Provider                           | SaaS                  |
+|-------------|------------------------------|------------------------------------|-----------------------|
+| Brass       | Blender, Ethereum, IPFS      | docker, basic auction & reputation |                       |
+| Flesh       | various use cases, GUI       | VM, reputation, console UI         |                       |
+| Clay        | Task API, TDF, verification  | lottery contracts (?)              |                       |
+| Stone       | GSTD, topological sorting    |                                    |                       |
+| Iron        |                              |                                    | support and contracts |
+    
+
 Open questions:
 * network abstraction layer 
    - potential nat-punching improvement?
