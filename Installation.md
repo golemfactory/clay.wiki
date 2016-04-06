@@ -21,6 +21,8 @@ git submodule update --init
 3.  Install additional libraries: 
   - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool`
 
+4. To run tests install additional libraries:
+  - `sudo apt-get install libyaml-dev`
 
 ## Ubuntu: Alternative method using virtualenv
 
