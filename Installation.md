@@ -19,7 +19,7 @@ git submodule update --init
   - `sudo pip install openexr`
 
 3.  Install additional libraries: 
-  - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf`
+  - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool`
 
 
 ## Ubuntu: Alternative method using virtualenv
