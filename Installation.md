@@ -18,8 +18,8 @@ git submodule update --init
   - `sudo apt-get install libopenexr-dev`
   - `sudo pip install openexr`
 
-3.  Install packages:
-  - `sudo pip install ipaddr netifaces peewee==2.6.4 psutil pyelliptic pysha3 pystun qt4reactor rlp`
+3.  Install additional libraries: 
+  - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf`
 
 
 ## Ubuntu: Alternative method using virtualenv
