@@ -138,12 +138,14 @@ Take a look at the contents of the `$GOLEM/scripts/packaging/runner`. You can fi
 
 ## Running
 
-In order to start Golem package do the following:
+In order to start Golem:
 
-1. Make sure you followed the instructions in the Prerequisites section
+1. Follow the instructions in the Prerequisites section
 
 2. In terminal, go to the package directory and type:
    - `golem` or `golem --gui` on Windows
    - `./golem.sh` or `./golem.sh --gui` on Linux and OS X
 
-The runner script may do some preparations on the first run. The process should take up to few minutes.
+   You can include some other script parameters, f.e. `-p HOST:PORT` (connect to target host on start).
+
+The helper script may do some additional work on the first run. This process should take up to few minutes.
