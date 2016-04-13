@@ -7,6 +7,22 @@ git clone git@github.com:imapp-pl/golem.git
 git submodule update --init
 ```
 
+# Prerequisites
+
+## Docker
+
+Follow the official Docker installation guide for your operating system: https://docs.docker.com/engine/installation/
+
+If you're not on Linux, you might prefer to run Golem in a Docker Quickstart Terminal.
+
+## IPFS
+
+Install and run the IPFS daemon as instructed in https://ipfs.io/docs/install/
+
+Don't forget to keep the daemon up and running while using Golem.
+
+# System setup
+
 ## Ubuntu
 
 ### Dependencies
@@ -18,11 +34,16 @@ git submodule update --init
   - `sudo apt-get install libopenexr-dev`
   - `sudo pip install openexr`
 
-3.  Install additional libraries: 
+3. Install additional libraries: 
   - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool`
+  - `sudo pip install service-identity`
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev`
+
+If you run into import problems, e.g. `ImportError: cannot import name keccak`, run:
+  - `sudo apt-get remove python-crypto`
+  - `sudo pip install --upgrade pycryptodome`
 
 ## Ubuntu: Alternative method using virtualenv
 
@@ -80,9 +101,36 @@ Useful links:
 
 ## Windows
 
-Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/. You'll also need to install `OpenSSL` dll's, `pycrypto` requires them.
+Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/. You'll also need to install `OpenSSL` dll's, `pycryptodome` requires them.
 
 Install also ethash manually:
 ```
 pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.1.28-cp27-none-win32.whl
 ```
+
+# Packaging
+
+If you want to create a stand-alone Golem executable package, you may do so for (64-bit) Linux, Windows and OS X. Make sure that you:
+
+1. Have all the prerequisites and libraries in place.
+
+2. Checked out the `packaging` branch.
+
+3. Have the `cx_Freeze` python module installed. If not, run 
+   ```
+   sudo pip install cx_Freeze
+   ```
+4. Copied the `$GOLEM/scripts/packaging/cx_Freeze/initscripts/ConsoleCustom.py` to your `cx_Freeze/initscripts` module directory. To find out where it is located, type the following in terminal:
+   ```
+   python -c "import cx_Freeze; print cx_Freeze.__file__"
+   ```
+
+
+To build the executable, simply run 
+```
+python setup.py pack
+```
+An `exe_*` directory will be created in `$GOLEM/build`.
+
+Take a look at the contents of the `$GOLEM/scripts/packaging/runner`. You can find some helper scripts located there, which ease the process of configuring and running your Golem package.
+
