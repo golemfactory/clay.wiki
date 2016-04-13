@@ -110,6 +110,8 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
 
 # Packaging
 
+## Creating
+
 If you want to create a stand-alone Golem executable package, you may do so for (64-bit) Linux, Windows and OS X. Make sure that you:
 
 1. Have all the prerequisites and libraries in place.
@@ -134,3 +136,14 @@ An `exe_*` directory will be created in `$GOLEM/build`.
 
 Take a look at the contents of the `$GOLEM/scripts/packaging/runner`. You can find some helper scripts located there, which ease the process of configuring and running your Golem package.
 
+## Running
+
+In order to start Golem package do the following:
+
+1. Make sure you followed the instructions in the Prerequisites section
+
+2. In terminal, go to the package directory and type:
+   - `golem` or `golem --gui` on Windows
+   - `./golem.sh` or `./golem.sh --gui` on Linux and OS X
+
+The runner script may do some preparations on the first run. The process should take up to few minutes.
