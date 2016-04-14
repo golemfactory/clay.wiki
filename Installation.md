@@ -143,7 +143,7 @@ In order to start Golem:
 1. Follow the instructions in the Prerequisites section
 
 2. In terminal, go to the package directory and type:
-   - `golem` or `golem --gui` on Windows
+   - `./golem.cmd` or `./golem.cmd --gui` on Windows
    - `./golem.sh` or `./golem.sh --gui` on Linux and OS X
 
    You can include some other script parameters, f.e. `-p HOST:PORT` (connect to target host on start).
