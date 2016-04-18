@@ -1,9 +1,9 @@
 # Golem Milestones
 
-## Brass Golem 
+## [Brass Golem](https://github.com/imapp-pl/golem/milestones/Brass%20Golem) 
 > these are created to fulfill one goal 
 
-It will be Golem Render that will allow users to render picture with Blender and LuxRender. Comutation will take place inside Docker containers, resources will be transfered with IPFS and transaction system will be integrated with Ethereum.
+It will be Golem Render that will allow users to render picture with Blender and LuxRender. Comutation will take place inside Docker containers, resources will be transfered with IPFS. There will be also experimental payment system integrated with Ethereum.
 
 ## **Flesh Golem**
 > the weakest of all golems and may go berserk
