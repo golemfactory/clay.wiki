@@ -33,6 +33,8 @@ Welcome to the golem wiki!
     - [[GPU Rendering]]
 * [[Computational chemistry]]
     - [[RASPA]]
+* Blockchain
+    - [[Ethereum mining]]
 
 ### Useful technologies:
 * [[Ethereum]]
