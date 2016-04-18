@@ -31,7 +31,7 @@ Welcome to the golem wiki!
 * [[Rendering]]
     - [[Blender]]
     - [[GPU Rendering]]
-* [[Computational chemistry]]
+* Computational chemistry
     - [[RASPA]]
 * Blockchain
     - [[Ethereum mining]]
