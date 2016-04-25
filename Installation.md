@@ -110,7 +110,7 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
 
 # Packaging
 
-## Creating
+## Building
 
 If you want to create a stand-alone Golem executable package, you may do so for (64-bit) Linux, Windows and OS X. Make sure that you:
 
@@ -132,20 +132,23 @@ To build the executable, simply run
 ```
 python setup.py pack
 ```
-An `exe_*` directory will be created in `$GOLEM/build`.
+A `golem-[platform].zip` package will be created in `$GOLEM/build`.
 
-Take a look at the contents of the `$GOLEM/scripts/packaging/runner`. You can find some helper scripts located there, which ease the process of configuring and running your Golem package.
+Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts located there start and configure the package on the first run.
 
 ## Running
 
 In order to start Golem:
 
-1. Follow the instructions in the Prerequisites section
+1. Install Docker as instructed in the Prerequisites section
 
 2. In terminal, go to the package directory and type:
-   - `./golem.cmd` or `./golem.cmd --gui` on Windows
-   - `./golem.sh` or `./golem.sh --gui` on Linux and OS X
+   - Linux and OS X
+      * `./golem.sh` or `./golem.sh --gui`
+   - Windows:
+      * `./golem.cmd` or `./golem.cmd --gui` in Docker Quickstart Terminal
+      * `golem` or `golem.cmd` in Console, if your environment was configured for Docker
 
-   You can include some other script parameters, f.e. `-p HOST:PORT` (connect to target host on start).
+   You can append additional script parameters, f.e. `-p HOST:PORT` (connect to target host on start).
 
-The helper script may do some additional work on the first run. This process should take up to few minutes.
+The runner script may do some additional work on the first run. This process should take up to few minutes.
