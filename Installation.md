@@ -118,9 +118,9 @@ If you want to create a stand-alone Golem executable package, you may do so for 
 
 2. Checked out the `packaging` branch.
 
-3. Have the `cx_Freeze` python module installed. If not, run 
+3. Have the `cx_Freeze>=5.0` python module installed. If not, download and extract sources from https://bitbucket.org/anthony_tuininga/cx_freeze/downloads and run
    ```
-   sudo pip install cx_Freeze
+   sudo python setup.py install
    ```
 4. Copied the `$GOLEM/scripts/packaging/cx_Freeze/initscripts/ConsoleCustom.py` to your `cx_Freeze/initscripts` module directory. To find out where it is located, type the following in terminal:
 
