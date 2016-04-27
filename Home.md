@@ -6,6 +6,7 @@ Welcome to the golem wiki!
 * [[Testing]]
     - [[Imunes|Testing-with-IMUNES]]
 * [[Common problems]]
+* [[FAQ]]
 
 ### System elements
 
