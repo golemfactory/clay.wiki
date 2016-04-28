@@ -9,7 +9,7 @@
 ## Payments
 
 * How will the payments look like?  Will user use their credit cards?
-* Aren't you afraid to use Ethereum? It's still an experiment rather than real currency?
+* Aren't you afraid to use Ethereum? It's still an experiment rather than real currency.
 * How users will get Ethers?
 * Have you thought about using Lightning Network?
 
