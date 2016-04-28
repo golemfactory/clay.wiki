@@ -1,9 +1,10 @@
 ## General
 
-* How are your going to verify computations?
 * Is it safe?
-* Are you using some external solutions / libraries?
 * Is it legal?
+* How are your going to verify computations?
+* Are you using some external solutions / libraries?
+* Why are you making it decentralized? 
 
 ## Payments
 
