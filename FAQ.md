@@ -17,6 +17,7 @@
 
 * Have you thought about renting a disk space? 
 * Is there a real demand for such things?
+* Can you use private data for computation? Can computing users see your data?
 * What if someone would like to use for DDoS or other illegal activities?
 * What if someone will use files with illegal content?
 
