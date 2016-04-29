@@ -24,7 +24,7 @@ Welcome to the golem wiki!
 
 ### Security:
 * [[General|Security]]
-* [[VM|VM security]]
+* [[Docker|Docker security]]
 * [[P2P|P2P security]]
 
 
