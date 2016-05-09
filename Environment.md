@@ -1,3 +1,13 @@
+## Kinds of environments
+
+* Sandboxed
+  * Docker
+  * Web browser sandbox
+* Native
+  * OS process
+
+## Current implementation
+
 Right now Golem environment is a class identified by id (string with enviornment name). TaskHeader contains environment id. Node has a list of a known environments. It can compute tasks only from known, supported environments, that use accepted to be used (by changing configuration). 
 
 Environment should implement class method:
