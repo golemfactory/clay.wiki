@@ -152,3 +152,6 @@ In order to start Golem:
    You can append additional script parameters, f.e. `-p HOST:PORT` (connect to target host on start).
 
 The runner script may do some additional work on the first run. This process should take up to few minutes.
+
+3. Known seeds:
+   - 52.37.205.43:40102
