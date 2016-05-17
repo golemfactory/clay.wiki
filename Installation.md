@@ -32,6 +32,8 @@
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the instruction from: (https://docs.docker.com/engine/installation/linux/ubuntulinux/)._
 
+5. To compute tasks from the network you may want to increase limits in provider section. To do so, open `Preferences`, choose `Provider` tab and increase max resource size and max memory usage. 
+
 # Runing from the source
 
 ## Getting the code
