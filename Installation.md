@@ -1,4 +1,40 @@
-# Getting the code
+# Running from package
+
+1. Install Docker
+
+   Follow the official Docker installation guide for your operating system: https://docs.docker.com/engine/installation/
+
+2. Download the latest Golem package for your operating system from Dropbox (https://www.dropbox.com/sh/b6bhcav47komg59/AAA1Jm80ImmU66XdjVD_Sz3ra?dl=0)
+
+3. Extract golem package.  
+
+4. In terminal, go to the package directory and run application. The runner script may do some additional work on the first run. This process should take up to few minutes.
+
+   - **On Windows**
+
+      Open Docker Quickstart Terminal and write:
+
+       `cd <unix path to the extracted golem packaged>`
+
+       `./golem.cmd --gui`
+      
+      **Important!** Docker Quickstart Terminal uses path in Unix format, ie. if you're extracted your package to `C:\Program Files\golem\` you should write: `cd /c/Program\ Files/golem`. Try using Tab for autocompletion. 
+
+     _Optional: you can run Golem from command line. To do this follow the proper instruction that allows to run Docker from command line: https://docs.docker.com/engine/installation/windows/. After that you can use cmd.exe and windows path instead of Docker Quickstart Terminal. Open cmd.exe and write `cd <path to the extracted golem pakcage>` and then `golem.cmd --gui`._
+
+   - **On Linux**
+
+     In terminal write: 
+
+     `cd <path to the extracted packaged>`
+
+     `sudo ./golem.sh --gui`
+
+     _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the instruction from: (https://docs.docker.com/engine/installation/linux/ubuntulinux/)._
+
+# Runing from the source
+
+## Getting the code
 
 Clone the repo and fetch the git submodules (currently one at `golem/ethereum/contracts`).
 
@@ -7,25 +43,25 @@ git clone git@github.com:imapp-pl/golem.git
 git submodule update --init
 ```
 
-# Prerequisites
+## Prerequisites
 
-## Docker
+### Docker
 
 Follow the official Docker installation guide for your operating system: https://docs.docker.com/engine/installation/
 
 If you're not on Linux, you might prefer to run Golem in a Docker Quickstart Terminal.
 
-## IPFS
+### IPFS
 
 Install and run the IPFS daemon as instructed in https://ipfs.io/docs/install/
 
 Don't forget to keep the daemon up and running while using Golem.
 
-# System setup
+## System setup
 
-## Ubuntu
+### Ubuntu
 
-### Dependencies
+**Dependencies**
 
 1. Install Qt4 bindings for Python
   - `sudo apt-get install python-qt4`
@@ -45,7 +81,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
   - `sudo apt-get remove python-crypto`
   - `sudo pip install --upgrade pycryptodome`
 
-## Ubuntu: Alternative method using virtualenv
+### Ubuntu: Alternative method using virtualenv
 
 Steps 1 and 2 below are covered in more detail here: http://docs.python-guide.org/en/latest/dev/virtualenvs/.
 
@@ -99,7 +135,7 @@ Useful links:
 * http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
 
 
-## Windows
+### Windows
 
 Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/. You'll also need to install `OpenSSL` dll's, `pycryptodome` requires them.
 
@@ -136,22 +172,5 @@ A `golem-[platform].zip` package will be created in `$GOLEM/build`.
 
 Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts located there start and configure the package on the first run.
 
-## Running
-
-In order to start Golem:
-
-1. Install Docker as instructed in the Prerequisites section
-
-2. In terminal, go to the package directory and type:
-   - Linux and OS X
-      * `./golem.sh` or `./golem.sh --gui`
-   - Windows:
-      * `./golem.cmd` or `./golem.cmd --gui` in Docker Quickstart Terminal
-      * `golem` or `golem.cmd` in Console, if your environment was configured for Docker
-
-   You can append additional script parameters, f.e. `-p HOST:PORT` (connect to target host on start).
-
-The runner script may do some additional work on the first run. This process should take up to few minutes.
-
-3. Known seeds:
+## Known seeds: 
    - 52.37.205.43:40102
