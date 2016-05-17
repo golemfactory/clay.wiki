@@ -12,15 +12,13 @@
 
    - **On Windows**
 
-      Open Docker Quickstart Terminal and write:
+      **Double-click the `golem.cmd` file.**
 
-       `cd <unix path to the extracted golem packaged>`
+      If you want to pass additional parameters, open the windows command prompt and type (f.e.):
 
-       `./golem.cmd --gui`
-      
-      **Important!** Docker Quickstart Terminal uses path in Unix format, ie. if you're extracted your package to `C:\Program Files\golem\` you should write: `cd /c/Program\ Files/golem`. Try using Tab for autocompletion. 
+      `cd <path to the extracted packaged>`
 
-     _Optional: you can run Golem from command line. To do this follow the proper instruction that allows to run Docker from command line: https://docs.docker.com/engine/installation/windows/. After that you can use cmd.exe and windows path instead of Docker Quickstart Terminal. Open cmd.exe and write `cd <path to the extracted golem pakcage>` and then `golem.cmd --gui`._
+      `golem -p 52.37.205.43:40102`
 
    - **On Linux**
 
