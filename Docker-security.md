@@ -5,7 +5,7 @@
 
 > Best practice recommendations for Linux systems administration include the application of **the principle of least privilege.** (...) The Docker container model supports and enforces these restrictions by running applications in their own root filesystem, allows the use of separate user accounts, and goes a step further to provide  application sandboxing using Linux **namespaces** and **cgroups** to mandate resource constraints. 
 
-> The default bounding set of capabilities inside a Docker container is **less than half the total capabilities ** assigned to a Linux process (...).  This reduces the possibility of escalation to a fully privileged root user through application-level vulnerabilities.
+> The default bounding set of capabilities inside a Docker container is **less than half the total capabilities** assigned to a Linux process (...).  This reduces the possibility of escalation to a fully privileged root user through application-level vulnerabilities.
 
 > Containers have **no default device access** and have to be explicitly granted device access. These restrictions protect a container host kernel and its hardware, whether physical or virtual, from the running applications.
 
