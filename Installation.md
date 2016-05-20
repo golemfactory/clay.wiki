@@ -174,3 +174,4 @@ Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts
 
 ## Known seeds: 
    - 52.37.205.43:40102
+   - 94.23.17.170:40102
