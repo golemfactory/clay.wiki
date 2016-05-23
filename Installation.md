@@ -81,6 +81,20 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
   - `sudo apt-get remove python-crypto`
   - `sudo pip install --upgrade pycryptodome`
 
+**Build taskcollector**
+
+1. Download and install FreeImage:
+  - source code from this site: http://freeimage.sourceforge.net/download.html
+  - `unzip <free_image_archive>`
+  - `cd FreeImage`
+  - applay this patch:
+  - `make`
+  - `sudo make install`
+  - `make clean`
+2. Build taskcollector:
+  - `cd $GOLEM/gnr/taskcollector`
+  - `make`
+
 ### Ubuntu: Alternative method using virtualenv
 
 Steps 1 and 2 below are covered in more detail here: http://docs.python-guide.org/en/latest/dev/virtualenvs/.
@@ -143,6 +157,14 @@ Install also ethash manually:
 ```
 pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.1.28-cp27-none-win32.whl
 ```
+
+**Build taskcollector**
+
+1. Open project in VisualStudio:
+  - If you don't have installed VS download it for free from this site: https://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx
+2. Open `taskcollector.sln`
+3. Set build type as _Release_
+4. Build the project
 
 # Packaging
 
