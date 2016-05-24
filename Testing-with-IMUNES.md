@@ -15,6 +15,7 @@ The next step is to build the docker image that will run at the simulated nodes.
 $ cd $GOLEM
 $ tests/imunes/build-images.sh
 ```
+_Note_ This script should be run on "clean" repository, this mean there should be no files added by user, especially files without read privileges.
 Note that this script has to be run from the main `$GOLEM` dir.
 The script uses two docker files from `$GOLEM/tests/imunes`:
 * `Dockerfile.blender` is used to build the image `imapp/blender`; this is essentially the docker file for `ikester/blender`, but based on (`FROM`) `imunes/vroot` instead of `ubuntu:trusty`. 
