@@ -195,5 +195,7 @@ A `golem-[platform].zip` package will be created in `$GOLEM/build`.
 Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts located there start and configure the package on the first run.
 
 ## Known seeds: 
-   - 52.37.205.43:40102
    - 94.23.17.170:40102
+   - 52.37.205.43:40102
+   - 52.40.149.24:40102
+   - 52.40.149.71:40102
