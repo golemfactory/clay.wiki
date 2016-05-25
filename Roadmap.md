@@ -1,28 +1,22 @@
 # Golem Milestones
 
 ## [Brass Golem](https://github.com/imapp-pl/golem/milestones/Brass%20Golem) 
-> these are created to fulfill one goal 
+> ...these are created to fulfill one goal, set at the time of their creation, and wait with absolute patience until activated to perform this task.
 
-It will be Golem Render that will allow users to render picture with Blender and LuxRender. Comutation will take place inside Docker containers, resources will be transfered with IPFS. There will be also experimental payment system integrated with Ethereum.
+Brass Golem is where we are at the moment. The current version of Golem is focused only on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily proof of concept and training ground.
 
-## **Flesh Golem**
-> the weakest of all golems and may go berserk
-
-Multipurpose Golem with various use cases from different domains (rendering, computational chemistry, machine learning, business). Computation may take place on Virtual Machine. Reputation and auction system will be improved. 
-There will be also improved GUI, fully functional console interface (interactive?).  
-
-## **Clay Golem**
-> likely representative of tranditional golems
+## [Clay Golem](https://github.com/imapp-pl/golem/milestones/Clay%20)
+> There is a chance (...) that a Clay Golem will be possessed by a chaotic evil spirit. If this happens control is lost and the Golem attacks the closest living creature.
 
 This version will be the first universal solution. There will be full task api specifiaction and task defintion framework that will allow users to define their own tasks. This version should also addadditional verication methods.  
 
-## **Stone Golem**
-> twice as strong as Flesh Golems and do not revoke their creators
+## [Stone Golem](https://github.com/imapp-pl/golem/milestones/Stone%20)
+> Stone Golems do not revoke their creators control like (...) Clay Golems.
 
 This version will be even more useful for requesteros thanks to the golem standard library and programming language support.It will also contain map-reduce like algorithm for sorting tasks. 
 
-## **Iron Golem**
-> Its features are much smoother than those of a stone golem.
+## [Iron Golem](https://github.com/imapp-pl/golem/milestones/Iron)
+> Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
 SaaS ready version of Golem with a set of plugins, optimized and deeply tested. There may be also brower interface for requester. 
 
