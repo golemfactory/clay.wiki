@@ -27,70 +27,19 @@ This version will be even more useful for requesteros thanks to the golem standa
 SaaS ready version of Golem with a set of plugins, optimized and deeply tested. There may be also brower interface for requester. 
 
 
-| Version     | Requester                    | Provider                           | SaaS                  |
-|-------------|------------------------------|------------------------------------|-----------------------|
-| Brass       | Blender, Ethereum, IPFS      | docker, basic auction & reputation |                       |
-| Flesh       | various use cases, GUI       | VM, reputation, console UI         |                       |
-| Clay        | Task API, TDF, verification  | lottery contracts (?)              |                       |
-| Stone       | GSTD, topological sorting    |                                    |                       |
-| Iron        |                              |                                    | support and contracts |
+| Version | Brass Golem                  | Clay Golem                         | Stone Golem           | Iron Golem |
+|---------|------------------------------|------------------------------------|-----------------------|------------|
+| Delivery | Now | 28 II 2017 | 31 IV 2017 | 31 I 2018 |
+| Milestone | Start of the project  | Milestone 1 | Milestone 2 | Milestone 3 |
+| Purpose | Blender rendering | General rendering, <br> crypto mining, <br> scientific & <br> engineering use cases | Basic task API<br> Basic task definition framework | Task API<br> Task defintion framework |
+| Asset sharing & management | IPFS | IPFS <br> Public data link | IPFS <br> Public data link | IPFS <br> Public data link |
+| Computing environment | Docker container | Docker container <br> Virtual Machine <br> Host-direct mode | Docker container <br> Virtual Machine <br> Host-direct mode <br> Environment distribution system | Docker container <br> Virtual Machine <br> Host-direct mode <br> Environment distribution system |
+| Reputation system | Basic gossip protocol <br> Local verification | Gossip protocol <br> + reduntant verification | + software creator reputation <br> + whitelist and blacklist | + Potential integration <br> with Ethereum reputation system  |
+| Client | Integrated, basic GUI |Integrated, basic GUI <br> console | + advance GUI | + task definition UI/GUI |
+| Network | ÐΞVp2p inspired protocol | significant nat-punching improvement | (basic ALEX's p2p) | (advance ALEX's p2p) |
+| Transaction system  | Integrated Ethereum-based | + lottery contract  | + basic SaaS support | + advanced SaaS support <br> + Potential Raiden integration |
+
     
 
-Open questions:
-* network abstraction layer 
-   - potential nat-punching improvement?
-   - upnp support (is it really worth it?)
-   - network adapters (for http, fpt, etc) do we still want them?
-* communication protocols
-   - are we still palnning to use Ethereum p2p protocols? (when?) 
-* virtual machine
-   - on windows docker is already in virtual machine - we shouldn't care
-   - should we care on Linux? how safe are dockers?
-   - are we going to allow to use computation environments with windows (on virtual machine)? how may it work?
-* saas
-   - any ideas how to do it? computational users should own the software and put it in specific directory? binaries with ttl? 
-   - how saas contract may look like?
-* task definition framework
-   - just a template? are we going to use an interface?
 
 
-# Golem Renderer 
-
-1. P2P Network
-   1. Integration test framework (on Core); **December 23, 2015**.
-   2. NAT test scenarios.
-   3. Messaging Protocol (makes network topology irrelevant).
-2. Running tasks in Docker (on Linux and Windows); **January 31, 2016**.
-3. Resource distribution.
-   1. IPFS.
-   2. Point2Point.
-4. Payment System
-   1. Payments contracts repository with subaccounts contract (private Ethereum network); **Februrary 15, 2015**.
-   2. Golem-Ethereum integration, **February 29, 2015**.
-   3. Payments contracts repository with lottery contract (optional); **February 29, 2015**.
-   4. Transaction negotiation protocol (simple auction system that may be optimized in the future). **January 31, 2016**. 
-5. Design and implement User Interface.
-   1. Console interface
-   2. Graphical interface for requesting nodes;
-   3. Graphical interface for computing nodes
-   4. Node monitor
-6. Blender.
-   1. Integration with Blender (plugin). **May 31, 2016**. 
-   2. Examples of Blender rendering tasks. **January 31, 2016**.
-
-
-# Milestones from grants documentation
-
-1. Public repository of Ethereum contracts for micropayments; **February 29, 2016**.
-2. Implementation of Golem peer-to-peer client; **March 31, 2016**. 
-3. Integration of Ethereum payments with Golem; **April 30, 2016**. 
-4. Blender plugin for Golem; **May 31, 2016**.
-5. GUI for managing distributed rendering tasks; **June 30, 2016**.
-
-# Features and tests to add
-
-* [P2P Network](https://github.com/imapp-pl/golem/milestones/P2P%20Network%20Interoperability)
-* [Payments system](https://github.com/imapp-pl/golem/milestones/Payment%20system)
-* [Blender Environment](https://github.com/imapp-pl/golem/milestones/Blender%20Environment)
-* [User interface](https://github.com/imapp-pl/golem/milestones/User%20Interface)
-* [Golem Network Renderer](https://github.com/imapp-pl/golem/milestones/Golem%20Worldwide%20Renderer) 
