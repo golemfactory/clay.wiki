@@ -22,12 +22,6 @@ Welcome to the golem wiki!
 * [[Environment]]
 * [[VM]]
 
-### Security:
-* [[General|Security]]
-* [[Docker|Docker security]]
-* [[P2P|P2P security]]
-
-
 ### Use cases:
 * [[Rendering]]
     - [[Blender]]
