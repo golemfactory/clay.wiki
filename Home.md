@@ -24,12 +24,3 @@ Welcome to the golem wiki!
 * [[Verification]]
 * [[Environment]]
 * [[VM]]
-
-### Use cases:
-* [[Rendering]]
-    - [[Blender]]
-    - [[GPU Rendering]]
-* Computational chemistry
-    - [[RASPA]]
-* Blockchain
-    - [[Ethereum mining]]
