@@ -3,7 +3,7 @@
 ## [Brass Golem](https://github.com/imapp-pl/golem/milestones/Brass%200.3) 
 > ...these are created to fulfill one goal, set at the time of their creation, and wait with absolute patience until activated to perform this task.
 
-Brass Golem is where we are at the moment. The current version of Golem is focused only on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily proof of concept and training ground.
+Brass Golem is where we are at the moment. The current version of Golem is focused only on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily proof of concept and training ground. Brass Golem, after full cycle of test will be released in Autumn this year and although we do not expect blender CGI rendering alone to create enough turnover to justify all the work we have put in the project, still this will be the first decentralised computing power market and at the same time (most likely) the first thing you will be able to pay for with your Ethers (other than The DAO tokens). 
 
 Next versions: 
  * [0.3] (https://github.com/imapp-pl/golem/milestones/Brass%200.3) 
@@ -12,17 +12,18 @@ Next versions:
 ## [Clay Golem](https://github.com/imapp-pl/golem/milestones/Clay%20)
 > There is a chance (...) that a Clay Golem will be possessed by a chaotic evil spirit. If this happens control is lost and the Golem attacks the closest living creature.
 
-This version will be the first universal solution. There will be full task api specifiaction and task defintion framework that will allow users to define their own tasks. This version should also addadditional verication methods.  
+Clay Golem is meant to be a big leap from where we are at the moment and that will come at costs of not necessarily full stability and security. So although some of the features of the Clay Golem (especially improved nat-punching and new use cases) will probably make it to release phase, Clay Golem as defined at milestone 1 will remain a laboratory creature, serving as a bridge between Brass and Stone phase. 
 
 ## [Stone Golem](https://github.com/imapp-pl/golem/milestones/Stone%20)
 > Stone Golems do not revoke their creators control like (...) Clay Golems.
 
-This version will be even more useful for requesteros thanks to the golem standard library and programming language support.It will also contain map-reduce like algorithm for sorting tasks. 
+Stone Golem will be the first version close to what we meant Golem to be. Apart from increased security and stability, the most important improvement will be introduction of basic task API and task deployment framework: we do not want to develop use case by use case by ourselves, but our objective is to give the developers means to integrate with Golem. This will also be supplemented with the transaction system features allowing for payments for software use - along with the payments for the use of hardware. 
 
 ## [Iron Golem](https://github.com/imapp-pl/golem/milestones/Iron)
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-SaaS ready version of Golem with a set of plugins, optimized and deeply tested. There may be also brower interface for requester. 
+Compared to Stone Golem, it will have much more and advanced task API and task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum space, like on-chain reputation systems or extensions of transaction system enhancing it capacity and functionality (at the moment Raiden seems to be a good fit for that). 
+
 
 
 | Version | Brass Golem                  | Clay Golem                         | Stone Golem           | Iron Golem |
