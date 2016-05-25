@@ -10,17 +10,3 @@ Welcome to the golem wiki!
   - [[Blender]]
   - [[LuxRender]]
 * [[Common problems]]
-
-### System elements
-
-* [[High Level Design]]
-* [[Golem Task]]
-    - [[Formalization of Task|Towards-a-Formalization-of-Tasks,-Offers,-etc.]]
-* [[Task Definition Framework]]
-* [[Golem Network]]
-* [[Authorization]]
-* [[Transaction system]]
-* [[Reputation system]]
-* [[Verification]]
-* [[Environment]]
-* [[VM]]
