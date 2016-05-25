@@ -36,12 +36,3 @@ Welcome to the golem wiki!
     - [[RASPA]]
 * Blockchain
     - [[Ethereum mining]]
-
-### Useful technologies:
-* [[Ethereum]]
-* [[IPFS]]
-* [[Docker]]
-* [[IOTA]]
-* [[Grid]]
-* [[BitWrk]]
-* [[DAO]]
