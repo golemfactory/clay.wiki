@@ -14,16 +14,24 @@ Next versions:
 
 Clay Golem is meant to be a big leap from where we are at the moment and that will come at costs of not necessarily full stability and security. So although some of the features of the Clay Golem (especially improved nat-punching and new use cases) will probably make it to release phase, Clay Golem as defined at milestone 1 will remain a laboratory creature, serving as a bridge between Brass and Stone phase. 
 
+Most important changes: improved protocols, more computing environments (VM, host-direct). 
+
 ## [Stone Golem](https://github.com/imapp-pl/golem/milestones/Stone%20)
 > Stone Golems do not revoke their creators control like (...) Clay Golems.
 
 Stone Golem will be the first version close to what we meant Golem to be. Apart from increased security and stability, the most important improvement will be introduction of basic task API and task deployment framework: we do not want to develop use case by use case by ourselves, but our objective is to give the developers means to integrate with Golem. This will also be supplemented with the transaction system features allowing for payments for software use - along with the payments for the use of hardware. 
+
+Most important changes: basic Task API, basic SaaS support
 
 ## [Iron Golem](https://github.com/imapp-pl/golem/milestones/Iron)
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
 Compared to Stone Golem, it will have much more and advanced task API and task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum space, like on-chain reputation systems or extensions of transaction system enhancing it capacity and functionality (at the moment Raiden seems to be a good fit for that). 
 
+Most important changes: Task API, SaaS support
+
+
+***
 
 
 | Version | Brass Golem                  | Clay Golem                         | Stone Golem           | Iron Golem |
