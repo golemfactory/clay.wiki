@@ -1,11 +1,3 @@
-# Golem architecture
+Anyone can use Golem to rent their unused computing resources. Simultaneously Golem enables every user to buy computing time from other users to complete virtually any computationally-demanding task. Consequently, Golem creates the first global market for idle computing power. Golem is a decentralized, P2P network utilizing Ethereum and smart contracts as transaction system. 
 
-![Golem architecture](http://golemproject.net/img/golemschem.png)
-
-# Golem use cases
-
-* Rendering
-* Machine learning
-* Optimization
-* Computational chemistry
-    - Chematica
+Useful links: 
