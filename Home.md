@@ -5,8 +5,8 @@ Welcome to the golem wiki!
 * [[Roadmap]]
 * [[Testing]]
     - [[Imunes|Testing-with-IMUNES]]
-* [[Common problems]]
 * [[FAQ]]
+* [[Common problems]]
 
 ### System elements
 
