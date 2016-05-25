@@ -1,9 +1,13 @@
 # Golem Milestones
 
-## [Brass Golem](https://github.com/imapp-pl/golem/milestones/Brass%20Golem) 
+## [Brass Golem](https://github.com/imapp-pl/golem/milestones/Brass%200.3) 
 > ...these are created to fulfill one goal, set at the time of their creation, and wait with absolute patience until activated to perform this task.
 
 Brass Golem is where we are at the moment. The current version of Golem is focused only on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily proof of concept and training ground.
+
+Next versions: 
+ * [0.3] (https://github.com/imapp-pl/golem/milestones/Brass%200.3) 
+ * [0.4] (https://github.com/imapp-pl/golem/milestones/Brass%200.4) 
 
 ## [Clay Golem](https://github.com/imapp-pl/golem/milestones/Clay%20)
 > There is a chance (...) that a Clay Golem will be possessed by a chaotic evil spirit. If this happens control is lost and the Golem attacks the closest living creature.
