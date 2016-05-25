@@ -6,6 +6,9 @@ Welcome to the golem wiki!
 * [[Testing]]
     - [[Imunes|Testing-with-IMUNES]]
 * [[FAQ]]
+* [[Use cases]]
+  - [[Blender]]
+  - [[LuxRender]]
 * [[Common problems]]
 
 ### System elements
