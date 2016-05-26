@@ -1,8 +1,8 @@
 Welcome to the golem wiki!
 
 * [[About]]
-* [[Installation]]
 * [[Roadmap]]
+* [[Installation]]
 * [[Testing]]
     - [[Imunes|Testing-with-IMUNES]]
 * [[FAQ]]
