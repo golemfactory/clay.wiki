@@ -4,7 +4,6 @@ Welcome to the golem wiki!
 * [[Roadmap]]
 * [[Installation]]
 * [[Testing]]
-    - [[Imunes|Testing-with-IMUNES]]
 * [[FAQ]]
 * [[Use cases]]
   - [[Blender]]
