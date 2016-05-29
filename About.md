@@ -3,6 +3,7 @@ Anyone can use Golem to rent their unused computing resources. Simultaneously Go
 Connected repositories:
 * [Ethereum contracts](https://github.com/imapp-pl/ethereum-payments) Here you can find a contracts that are used by Golem payment system.
 * [Ethereum payment](https://github.com/imapp-pl/ethereum-payments) Here you can find payment system used in Golem. 
+* [Micorpayments whitepaper](https://github.com/imapp-pl/golem-micropayments-whitepaper)
 
 Useful links: 
 * [Website](http://golemproject.net/)
