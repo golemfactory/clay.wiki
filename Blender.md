@@ -32,3 +32,9 @@ After receiving all parts of images they are paste together into final image / f
 # Verification
 
 User may choose simple verification, than correctness of computation is not checked (only image size and type is checked) or advance verification when a random small part of the image is rendered locally and compared with received result. This method is more secure but slower. 
+
+# Task specific options guide
+
+* Main scene file: click right button to load your blend file. If scene is using external resources, textures, etc and they are not build into .blend file than you should add them using "Add"  button. Make sure that your scene is using only relative paths, otherwise your task won't compute properly. 
+
+* Frames: if checkbox is not checked than only the first frame will be render. If you want to render specific frame or set of frames, check checkbox and write numbers of frames that should be rendered. You may use short notation, eg.: "1-4, 10-20;2" will render frames 1, 2, 3, 4, 10, 12, 14, 16, 18, 20. 
