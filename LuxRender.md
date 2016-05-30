@@ -12,3 +12,7 @@ Luxrender task in Golem works diffrently then other renderers. Instead of render
 # Collecting results
 
 Luxrender standalone produces .flm files in which current render results are saved and can be continued or merged. Recieved .flm files are merged into final flm file which is used to generate final image. Rendering is indeterministic so the number of samples per pixel in subtasks adds up to the final number of samples per pixel in final image. 
+
+# Verification
+
+It's difficult to verify images from Luxrender because of their not deterministic. Therefore we cannot use metrics that compare pixel colors. `luxmerger` application however should return an error if flm file doesn't fit to others. 
