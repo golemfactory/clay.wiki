@@ -26,7 +26,7 @@ Each task contains a part of one frame.
 # Collecting results
 
 After receiving all parts of images they are paste together into final image / frames. Frames will be saved in the "output file" directory and will be named like output file with added frame numbers, ie. if user define output file to be 
-`/home/golem/img/my_img.EXR" than the first frame will be saved in `/home/golem/img/my_img0001.EXR`, fourth in `/home/golem/img/my_img0004.EXR`, etc.
+`/home/golem/img/my_img.EXR` than the first frame will be saved in `/home/golem/img/my_img0001.EXR`, fourth in `/home/golem/img/my_img0004.EXR`, etc.
 
 
 # Verification
