@@ -84,7 +84,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 **Build taskcollector**
 
 1. Download and install FreeImage:
-  - source code from [[this site|http://freeimage.sourceforge.net/download.html]]
+  - download source code from [[this site|http://freeimage.sourceforge.net/download.html]]
   - `unzip <free_image_archive>`
   - `cd FreeImage`
   - in case of error: `error: invalid character ' ' in raw string delimiter` applay patch `gcc.patch` available on slack server
@@ -151,7 +151,7 @@ Useful links:
 
 ### Windows
 
-Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from http://www.lfd.uci.edu/~gohlke/pythonlibs/. You'll also need to install `OpenSSL` dll's, `pycryptodome` requires them.
+Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from [[this site|http://www.lfd.uci.edu/~gohlke/pythonlibs/]]. You'll also need to install `OpenSSL` dll's, `pycryptodome` requires them.
 
 Install also ethash manually:
 ```
@@ -161,7 +161,7 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
 **Build taskcollector**
 
 1. Open project in VisualStudio:
-  - If you don't have installed VS download it for free from [[this sitehttps://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx]]
+  - If you don't have installed VS download it for free from [[this site|https://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx]]
 2. Open `taskcollector.sln`
 3. Set build type as _Release_
 4. Build the project
