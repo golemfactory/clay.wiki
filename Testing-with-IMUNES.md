@@ -5,7 +5,7 @@
 ### Docker
 
 Nodes simulated by IMUNES are run as docker containers, so you need to install docker. 
-These instructions were tested with version 1.9.1 of docker. Docker installation instructions (for Ubuntu) are here: https://docs.docker.com/engine/installation/ubuntulinux/  
+These instructions were tested with version 1.9.1 of docker. Docker installation instructions (for Ubuntu) are [[here|https://docs.docker.com/engine/installation/ubuntulinux/]]
 
 
 ### Docker images
