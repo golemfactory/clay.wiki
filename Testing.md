@@ -7,7 +7,7 @@ Follow installation instruction from: https://github.com/imapp-pl/golem/wiki/Ins
  Try to render something - add a random Blender or Luxrender tasks with reasonable parameters and see if it's working. To add a new task: 
    1. Click `New Task`
    2. Set path to .blend file in `Main scene file`. You can click `...` to choose file from your machine. 
-   3. Set `Output format` and 'Ouptput file`. You can click `...` to define path to a new file on your machine. 
+   3. Set `Output format` and `Ouptput file`. You can click `...` to define path to a new file on your machine. 
    4. Experiment with other options. Keep in mind that if set too short timeout than the task won't be finish in time. Also if you set `max price` too low people may not want to render it. 
    5. When you're ready click `Test task` and wait until the test is finished. 
    6. If test was successful you can click `Start task`. 
