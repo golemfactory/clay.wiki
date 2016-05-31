@@ -35,6 +35,6 @@ User may choose simple verification, than correctness of computation is not chec
 
 # Task specific options guide
 
-* Main scene file: click right button to load your blend file. If scene is using external resources, textures, etc and they are not build into .blend file than you should add them using "Add"  button. Make sure that your scene is using only relative paths, otherwise your task won't compute properly. 
+* Main scene file: click "..." button on the right to choose .blend file. If scene is using external resources, textures, etc. and they are not built into .blend file than you should add them using "Add"  button. Make sure that your scene is using only relative paths, otherwise your task won't compute properly. 
 
 * Frames: if checkbox is not checked than only the first frame will be render. If you want to render specific frame or set of frames, check checkbox and write numbers of frames that should be rendered. You may use short notation, eg.: "1-4, 10-20;2" will render frames 1, 2, 3, 4, 10, 12, 14, 16, 18, 20. 
