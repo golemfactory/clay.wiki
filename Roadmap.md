@@ -39,7 +39,7 @@ Most important changes: Task API, SaaS support
 | Delivery | Now | 28 II 2017 | 31 IV 2017 | 31 I 2018 |
 | Milestone | Start of the project  | Milestone 1 | Milestone 2 | Milestone 3 |
 | Purpose | Blender rendering | General rendering, <br> crypto mining, <br> scientific & <br> engineering use cases | Basic task API<br> Basic task definition framework | Task API<br> Task defintion framework |
-| Asset sharing & management | IPFS | IPFS <br> Public data link | IPFS <br> Public data link | IPFS <br> Public data link |
+| Asset sharing &  management | IPFS | IPFS <br> Public data link | IPFS <br> Public data link | IPFS <br> Public data link |
 | Computing environment | Docker container | Docker container <br> Virtual Machine <br> Host-direct mode | Docker container <br> Virtual Machine <br> Host-direct mode <br> Environment distribution system | Docker container <br> Virtual Machine <br> Host-direct mode <br> Environment distribution system |
 | Reputation system | Basic gossip protocol <br> Local verification | Gossip protocol <br> + reduntant verification | + software creator reputation <br> + whitelist and blacklist | + Potential integration <br> with Ethereum reputation system  |
 | Client | Integrated, basic GUI |Integrated, basic GUI <br> console | + advance GUI | + task definition UI/GUI |
