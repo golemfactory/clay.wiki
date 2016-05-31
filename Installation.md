@@ -2,9 +2,9 @@
 
 1. Install Docker
 
-   Follow the official Docker installation guide for your operating system: https://docs.docker.com/engine/installation/
+   Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
 
-2. Download the latest Golem package for your operating system from Dropbox (https://www.dropbox.com/sh/b6bhcav47komg59/AAA1Jm80ImmU66XdjVD_Sz3ra?dl=0)
+2. Download the latest Golem package for your operating system from [[Dropbox|https://www.dropbox.com/sh/b6bhcav47komg59/AAA1Jm80ImmU66XdjVD_Sz3ra?dl=0]]
 
 3. Extract golem package.  
 
@@ -28,7 +28,7 @@
 
      `sudo ./golem.sh --gui`
 
-     _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the instruction from: (https://docs.docker.com/engine/installation/linux/ubuntulinux/)._
+     _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
 
 5. To compute tasks from the network you may want to increase limits in provider section. To do so: open `Preferences`, choose `Provider` tab, increase `max resource size` and `max memory usage` and then click `Change`. 
 
@@ -47,13 +47,13 @@ git submodule update --init
 
 ### Docker
 
-Follow the official Docker installation guide for your operating system: https://docs.docker.com/engine/installation/
+Follow the official Docker installation guide for your [[operating system|https://docs.docker.com/engine/installation/]]
 
 If you're not on Linux, you might prefer to run Golem in a Docker Quickstart Terminal.
 
 ### IPFS
 
-Install and run the IPFS daemon as instructed in https://ipfs.io/docs/install/
+Install and run the IPFS daemon as [[instructed|https://ipfs.io/docs/install/]]
 
 Don't forget to keep the daemon up and running while using Golem.
 
@@ -84,7 +84,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 **Build taskcollector**
 
 1. Download and install FreeImage:
-  - source code from this site: http://freeimage.sourceforge.net/download.html
+  - source code from [[this site|http://freeimage.sourceforge.net/download.html]]
   - `unzip <free_image_archive>`
   - `cd FreeImage`
   - in case of error: `error: invalid character ' ' in raw string delimiter` applay patch `gcc.patch` available on slack server
@@ -97,7 +97,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 
 ### Ubuntu: Alternative method using virtualenv
 
-Steps 1 and 2 below are covered in more detail here: http://docs.python-guide.org/en/latest/dev/virtualenvs/.
+Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.org/en/latest/dev/virtualenvs/]]
 
 1. Install `virtualenv` and `virtualenvwrapper`:
 
@@ -161,7 +161,7 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
 **Build taskcollector**
 
 1. Open project in VisualStudio:
-  - If you don't have installed VS download it for free from this site: https://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx
+  - If you don't have installed VS download it for free from [[this sitehttps://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx]]
 2. Open `taskcollector.sln`
 3. Set build type as _Release_
 4. Build the project
@@ -176,7 +176,7 @@ If you want to create a stand-alone Golem executable package, you may do so for 
 
 2. Checked out the `packaging` branch.
 
-3. Have the `cx_Freeze>=5.0` python module installed. If not, download and extract sources from https://bitbucket.org/anthony_tuininga/cx_freeze/downloads and run
+3. Have the `cx_Freeze>=5.0` python module installed. If not, download and extract sources [[from here|https://bitbucket.org/anthony_tuininga/cx_freeze/downloads]] and run
    ```
    sudo python setup.py install
    ```
