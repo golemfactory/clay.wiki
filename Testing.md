@@ -21,11 +21,11 @@ Follow installation instruction from: https://github.com/imapp-pl/golem/wiki/Ins
    - Did any errors occurs?
    - Did application crashes or stop working? 
 2. "[UX]" Opinions about user experience
-   - Are some elements of the interface uninutitive or inconvenient? 
+   - Are some elements of the interface unintuitive or inconvenient? 
    - Is application behaving as you expected? 
 3. "[FUNC]" Suggestions about functionalities
    - Which core functionalities is the app lacking? 
    - What would you add? 
 
 # How can you send us your comments? 
-Add a new issue to the repository or write a comment on slack. Add an annotation"[BUG]", "[UX]" or "[FUNC]" (see description above). If you add information about error, please append as much information as possible, try to add screenshots and put your logs in the directory: https://drive.google.com/folderview?id=0B8jXV0W-_NcWVFM0RU9XWlI4Q2M&usp=drive_web#list. Check directory description, to see how you should name your files. Your log will be created in your golem directory and named `golem_machinename.log`
+Add a new issue to the repository or write a comment on slack. Add an annotation"[BUG]", "[UX]" or "[FUNC]" (see description above). If you add information about error, please append as much information as possible, try to add screenshots and put your logs [[in the directory|https://drive.google.com/folderview?id=0B8jXV0W-_NcWVFM0RU9XWlI4Q2M&usp=drive_web#list]]. Check directory description, to see how you should name your files. Your log will be created in your golem directory and named `golem_machinename.log`
