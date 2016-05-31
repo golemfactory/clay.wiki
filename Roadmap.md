@@ -26,7 +26,7 @@ Most important changes: basic Task API, basic SaaS support
 ## [Iron Golem](https://github.com/imapp-pl/golem/milestones/Iron)
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-Compared to Stone Golem, it will have much more and advanced task API and task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum space, like on-chain reputation systems or extensions of transaction system enhancing it capacity and functionality (at the moment Raiden seems to be a good fit for that). 
+Compared to Stone Golem, it will have much more advanced task API and task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum space, like on-chain reputation systems or extensions of transaction system enhancing it capacity and functionality (at the moment Raiden seems to be a good fit for that). 
 
 Most important changes: Task API, SaaS support
 
