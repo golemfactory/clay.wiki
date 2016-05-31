@@ -1,6 +1,6 @@
 # How to start testing 
 
-Follow installation instruction from: https://github.com/imapp-pl/golem/wiki/Installation#running-from-package
+Follow installation instruction from [[this site|https://github.com/imapp-pl/golem/wiki/Installation#running-from-package]]
 
 # What can you test 
 
