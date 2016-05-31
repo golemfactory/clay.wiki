@@ -19,7 +19,7 @@ Most important changes: improved protocols, more computing environments (VM, hos
 ## [Stone Golem](https://github.com/imapp-pl/golem/milestones/Stone%20)
 > Stone Golems do not revoke their creators control like (...) Clay Golems.
 
-Stone Golem will be the first version close to what we meant Golem to be. Apart from increased security and stability, the most important improvement will be introduction of basic task API and task deployment framework: we do not want to develop use case by use case by ourselves, but our objective is to give the developers means to integrate with Golem. This will also be supplemented with the transaction system features allowing for payments for software use - along with the payments for the use of hardware. 
+Stone Golem will be the first version close to what we meant Golem to be. Apart from increased security and stability, the most important improvement will be introduction of basic task API and task deployment framework: we do not want to develop use case by ourselves, but our objective is to give the developers means to integrate with Golem. This will also be supplemented with the transaction system features allowing for payments for software use - along with the payments for the use of hardware. 
 
 Most important changes: basic Task API, basic SaaS support
 
