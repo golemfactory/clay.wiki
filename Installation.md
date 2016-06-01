@@ -164,6 +164,7 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
   - If you don't have installed VS download it for free from [[this site|https://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx]]
 2. Open `taskcollector.sln`
 3. Set build type as _Release_
+  - In case of errot `Error LNK1181 cannot open input file '\FreeImage.lib` download package from [[this site|https://sourceforge.net/projects/freeimage/files/Binary%20Distribution/3.17.0/FreeImage3170Win32Win64.zip/download?use_mirror=vorboss]] and extrack all files to the `$GOLEM\gnr\taskcollector\FreeImage\Release`
 4. Build the project
 
 # Packaging
