@@ -71,8 +71,10 @@ Don't forget to keep the daemon up and running while using Golem.
   - `sudo pip install openexr`
 
 3. Install additional libraries: 
-  - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool`
+  - `sudo apt-get install libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil`
   - `sudo pip install service-identity`
+  - `sudo pip install zope.interface`
+  - `sudo pip install websocket-client`
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev`
