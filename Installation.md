@@ -87,8 +87,8 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
   - download source code from [[this site|http://freeimage.sourceforge.net/download.html]]
   - `unzip <free_image_archive>`
   - `cd FreeImage`
-  - in case of error: `error: invalid character ' ' in raw string delimiter` applay patch `gcc.patch` available on slack server
   - `make`
+    - in case of error: `error: invalid character ' ' in raw string delimiter` applay patch `gcc.patch` available on slack server
   - `sudo make install`
   - `make clean`
 2. Build taskcollector:
