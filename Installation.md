@@ -197,6 +197,8 @@ A `golem-[platform].zip` package will be created in `$GOLEM/build`.
 
 Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts located there start and configure the package on the first run.
 
+_NOTE_ in case of error `EnvironmentError: Library "OpenEXR.so" not found` use ` sudo cp $HOME/.virtualenvs/golem-env/lib/python2.7/site-packages/OpenEXR.so /usr/lib/`
+
 ## Known seeds: 
    - 94.23.17.170:40102
    - 52.37.205.43:40102
