@@ -64,7 +64,7 @@ Don't forget to keep the daemon up and running while using Golem.
 **Dependencies**
 
 1. Install Qt4 bindings for Python
-  - `sudo apt-get install python-qt4`
+  - `sudo apt-get install python-qt4 pyqt4-dev-tool`
 
 2. Install OpenExr for Python
   - `sudo apt-get install libopenexr-dev`
