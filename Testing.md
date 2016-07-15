@@ -2,7 +2,7 @@
 
 Follow installation instructions from [[this site|https://github.com/imapp-pl/golem/wiki/Installation#running-from-package]]
 
-# What can you test 
+# What can you test aka how does the app work 
 ## First steps
 After you successfully installed the Golem App, you will be prompted to enter your node name. You can change it later so don't worry much about it, but you have to set it to a non-empty string.
 
@@ -43,7 +43,7 @@ Try to render something - add a random Blender or Luxrender tasks (if you are no
    6. Experiment with other options. Keep in mind that if set too short timeout then the task won't be finished in time. Also, if you set `max price` too low people may not want to render it. 
    7. When you're ready click `Test task` and wait until the test is finished. Be patient: it can take a while dependending on the scene's complexity
    8. If the test was successful you can click `Create task`. 
-   9. Click `Tasks` on the right side of the app and click `Start task` there. 
+   9. Click `Tasks` on the left side of the app and click `Start task` there. 
    10. Wait for the results.
 
 Optionally you can save or load a task.
