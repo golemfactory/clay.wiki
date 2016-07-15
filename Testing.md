@@ -8,20 +8,22 @@ After you successfully installed the Golem App, you will be prompted to enter yo
 
 Now you should see something similar to img1.
 
-The icons on the left are the main app menu. Currently you are in a "Task" submenu. White area in the center is where your tasks will appear when you add some, on the right there is a bunch of information about a specific task when you select it.
+The icons on the left are the main app menu. Currently you are in a `Task` submenu. White area in the center is where your tasks will appear when you add some, on the right there is a bunch of information about a specific task when you select it.
 
 ## Settings
-Click "Preferences" on the left. The three tabs in the top of the window are different settings groups. Let's start with the "General" tab:
-   1. "Seed address" and "Seed port" are data you need to provide if you want to connect to a specific computer, i.e. your second PC. By default Golem on start connects to one of our computers to enter the network, so you usually don't need to change anything here.
-   2. "Node name" is the name you were asked to type on the first start, here is where you can change it.
+Click `Preferences` on the left. The three tabs in the top of the window are different settings groups. Let's start with the `General` tab:
+   1. `Seed address` and `Seed port` are data you need to provide if you want to connect to a specific machine, i.e. your second PC. By default Golem on start connects to one of our computers to enter the network, so you usually don't need to change anything here.
+   2. `Node name` is the name you were asked to type on the first start, here is where you can change it.
 
-Click the "Show more" button on the bottom to display more (mostly highly advanced) options. The default values are reasonable and should be OK, so if you don't want to change them there is no need to do so, however we encourage you to experiment with them. Like most of the UI elements, the properties' names have tooltips - they should give you an idea on what are the meanings of them.
+Click the `Show more` button on the bottom to display more (mostly highly advanced) options. The default values are reasonable and should be OK, so if you don't want to change them there is no need to do so, however we encourage you to experiment with them. Like most of the UI elements, the properties' names have tooltips - they should give you an idea on what are the meanings of them.
 
-Now click the "Provider" tab. In general, these are options controlling the proccess of choosing and computing other Golems' tasks. You can set here your financial expectations, maximal resource size, maximal RAM usage, number of processor cores to use and minimal trust level of a requestor. Again, the default values of technical parameters should be fine.
+Now click the `Provider` tab. In general, these are options controlling the proccess of choosing and computing other Golems' tasks. You can set here your financial expectations, maximal resources size, maximal RAM usage, number of processor cores to use and minimal trust level of a requestor. Again, the default values of technical parameters should be fine.
 The estimated performances are measurement of your PC's effectiveness and are dependent on the above settings like RAM and number of cores. You can recount them at any moment if you want to. 
-The "Don't accept any tasks" checkbox seems quite clear: just check it if you don't want to compute other persons' tasks.
+The `Don't accept any tasks` checkbox seems quite clear: just check it if you don't want to compute other persons' tasks.
 
-The "Requestor" tab is simple and consists of only two fields analogical to the ones present in "Provider".
+The `Requestor` tab is simple and consists of only two fields analogical to the ones present in the `Provider`.
+
+Note that settings are saved after clicking the `Change` button. If you forget to accept your changes, they won't take place.
 
 ## Status
 Here you can view the current state of the network and information about tasks you computed or tried to compute. Also, by clicking the button on the bottom, you can manage data stored on your PC.
@@ -30,7 +32,7 @@ Here you can view the current state of the network and information about tasks y
 In this submenu you can check your financial history and account balance. Also Ethereum address, node name and Golem ID (a long HEX number used to identify you in the network) are displayed along with your reputation (how trustworthy other nodes find you).
 
 ## New task
-The main functionality of the Golem app is computing tasks (both as a requestor and a provider). You are automatically accepting others' tasks (if you didn't checked the "Don't accept any tasks" option in settings) - being a provider is that simple. 
+The main functionality of the Golem app is computing tasks (both as a requestor and a provider). You are automatically accepting others' tasks (if you didn't checked the `Don't accept any tasks` option in settings) - being a provider is that simple. 
 
 Try to render something - add a random Blender or Luxrender tasks (if you are not a 3D artist you can find example scene files on the Internet - search for *.lxs for LuxRender files and *.blend for Blender) with reasonable parameters and see if it's working. To add a new task: 
    1. Click `New Task`
