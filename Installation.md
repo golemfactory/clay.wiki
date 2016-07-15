@@ -4,7 +4,7 @@
 
    Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
 
-2. Download the latest Golem package for your operating system from [[Dropbox|https://www.dropbox.com/sh/b6bhcav47komg59/AAA1Jm80ImmU66XdjVD_Sz3ra?dl=0]]
+2. Download the latest Golem package for your operating system from [[Dropbox|https://www.dropbox.com/s/5t6c3qwarddmymc/golem-win32-0.2.X.zip?dl=0]]
 
 3. Extract golem package.  
 
@@ -29,8 +29,6 @@
      `sudo ./golem.sh --gui`
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
-
-5. To compute tasks from the network you may want to increase limits in provider section. To do so: open `Preferences`, choose `Provider` tab, increase `max resource size` and `max memory usage` and then click `Change`. 
 
 # Runing from the source
 
