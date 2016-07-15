@@ -1,8 +1,25 @@
 # How to start testing 
 
-Follow installation instruction from [[this site|https://github.com/imapp-pl/golem/wiki/Installation#running-from-package]]
+Follow installation instructions from [[this site|https://github.com/imapp-pl/golem/wiki/Installation#running-from-package]]
 
 # What can you test 
+## First steps
+After you successfully installed the Golem App, you will be prompted to enter your node name. You can change it later so don't worry much about it, but you have to set it to a non-empty string.
+
+Now you should see something similar to img1.
+
+The icons on the left are the main app menu. White area in the center is where your tasks will appear when you add some, on the right there is a bunch of information about a specific task when you select it.
+
+## Settings
+Click "Preferences" on the left. The three tabs in the top of the window are different settings groups. Let's start with the "General" tab:
+   1. "Seed address" and "Seed port" are data you need to provide if you want to connect to a specific computer, i.e. your second PC. By default Golem on start connects to one of our computers to enter the network, so you usually don't need to change anything here.
+   2. "Node name" is the name you were asked to type on the first start, here is where you can change it.
+
+Click the "Show more" button on the bottom to display more (mostly highly advanced) options. The default values are reasonable and should be OK, so if you don't want to change them there is no need to do so, however we encourage you to experiment with them. Like most of the UI elements, the properties' names have tooltips - they should give you an idea on what are the meanings of them.
+
+Now click the "Provider" tab. In general, these are options controlling the proccess of choosing and computing other Golems' tasks. You can set here your financial expectations, maximal resource size, maximal RAM usage and number of processor cores to use. Again, the default values should be fine.
+
+The main functionality of the Golem app is computing tasks (both as a requestor and provider). 
 
  Try to render something - add a random Blender or Luxrender tasks with reasonable parameters and see if it's working. To add a new task: 
    1. Click `New Task`
