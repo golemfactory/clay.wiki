@@ -46,6 +46,8 @@ Try to render something - add a random Blender or Luxrender tasks (if you are no
    9. Click `Tasks` on the right side of the app and click `Start task` there. 
    10. Wait for the results.
 
+Optionally you can save or load a task.
+
 # What kind of comments do we expect?
 
 1. "[ERR]" Information about errors and bugs
@@ -63,4 +65,4 @@ Try to render something - add a random Blender or Luxrender tasks (if you are no
 Add a new issue to the repository or write a comment on slack. Add an annotation "[ERR]", "[UX]" or "[FUNC]" (see description above). If you add information about error, please append as much information as possible, try to add screenshots and put your logs [[in the directory|https://drive.google.com/folderview?id=0B8jXV0W-_NcWVFM0RU9XWlI4Q2M&usp=drive_web#list]]. Check directory description, to see how you should name your files. Your log will be created in your golem directory and named `golem_machinename.log`
 
 # Logging
-[[Here|Logging]] you can find additional informatio about logs and logging. 
+[[Here|Logging]] you can find additional information about logs and logging. 
