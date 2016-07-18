@@ -34,7 +34,7 @@ In this submenu you can check your financial history and account balance. Also E
 ## New task
 The main functionality of the Golem app is computing tasks (both as a requestor and a provider). You are automatically accepting others' tasks (if you didn't checked the `Don't accept any tasks` option in settings) - being a provider is that simple. 
 
-To become a requestor, try to render something - add a random Blender or Luxrender tasks (if you are not a 3D artist you can find example scene files on the Internet - search for *.lxs for LuxRender files and *.blend for Blender) with reasonable parameters and see if it's working. To add a new task: 
+To become a requestor, try to render something - add a random Blender or Luxrender task (if you are not a 3D artist you can find example scene files on the Internet - search for *.lxs for LuxRender files and *.blend for Blender) with reasonable parameters and see if it's working. To add a new task: 
    1. Click `New Task`
    2. Choose renderer (Blender or LuxRender) 
    3. Set path to .blend or .lxs file in `Main scene file`. You can click `...` to choose file from your machine. 
