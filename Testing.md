@@ -23,7 +23,7 @@ The `Don't accept any tasks` checkbox seems quite clear: just check it if you do
 
 The `Requestor` tab is simple and consists of only two fields analogical to the ones present in the `Provider`.
 
-Note that settings are saved after clicking the `Change` button. If you forget to accept your changes, they won't take place.
+**Important!** Note that settings are saved after clicking the `Change` button. If you forget to accept your changes, they won't take place.
 
 ## Status
 Here you can view the current state of the network and information about tasks you computed or tried to compute. Also, by clicking the `Show disk usage` button, you can manage data stored on your PC. A good idea is to go there from time to time and erase the data since it won't be deleted automatically (but do not do this while computing some tasks/accepting your tasks)
