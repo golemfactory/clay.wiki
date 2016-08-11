@@ -169,26 +169,17 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
 
 ## Building
 
-If you want to create a stand-alone Golem executable package, you may do so for (64-bit) Linux, Windows and OS X. Make sure that you:
+If you want to create a stand-alone Golem executable package, you may do so for (64-bit) Linux and Windows. 
 
-1. Have all the prerequisites and libraries in place.
-
-2. Checked out the `packaging` branch.
-
-3. Have the `cx_Freeze>=5.0` python module installed. If not, download and extract sources [[from here|https://bitbucket.org/anthony_tuininga/cx_freeze/downloads]] and run
+Make sure that you have the `cx_Freeze>=5.0` python module installed. If not, download and extract sources [[from here|https://bitbucket.org/anthony_tuininga/cx_freeze/downloads]] and run
    ```
    sudo python setup.py install
    ```
-4. Copied the `$GOLEM/scripts/packaging/cx_Freeze/initscripts/ConsoleCustom.py` to your `cx_Freeze/initscripts` module directory. To find out where it is located, type the following in terminal:
-
-   ```
-   python -c "import cx_Freeze; print cx_Freeze.__file__"
-   ```
 
 To build the executable, simply run 
-```
-python setup.py pack
-```
+   ```
+   python setup.py pack
+   ```
 A `golem-[platform].zip` package will be created in `$GOLEM/build`.
 
 Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts located there start and configure the package on the first run.
@@ -196,6 +187,5 @@ Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts
 
 ## Known seeds: 
    - 94.23.17.170:40102
-   - 52.37.205.43:40102
-   - 52.40.149.24:40102
    - 52.40.149.71:40102
+   - 52.40.149.24:40102
