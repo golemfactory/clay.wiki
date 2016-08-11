@@ -70,9 +70,7 @@ Don't forget to keep the daemon up and running while using Golem.
 
 3. Install additional libraries: 
   - `sudo apt-get install pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil`
-  - `sudo pip install service-identity`
-  - `sudo pip install zope.interface`
-  - `sudo pip install websocket-client`
+  - `sudo pip install service-identity zope.interface websocket-client`
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev`
