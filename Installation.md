@@ -165,6 +165,18 @@ pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.
   - In case of errot `Error LNK1181 cannot open input file '\FreeImage.lib` download package from [[this site|https://sourceforge.net/projects/freeimage/files/Binary%20Distribution/3.17.0/FreeImage3170Win32Win64.zip/download?use_mirror=vorboss]] and extrack `FreeImage.lib` to the `$GOLEM\gnr\taskcollector\FreeImage\Release` and `FreeImage.dll` to `$GOLEM\gnr\taskcollector\Release`
 4. Build the project
 
+## Running
+To run the project go into `gnr` directory and run
+`python main.py`
+
+To run unittest run:
+
+`python setup.py test`
+
+To run more complicated test with imunes follow instruction from 
+[here](https://github.com/imapp-pl/golem/wiki/Testing-with-IMUNES).
+
+
 # Packaging
 
 ## Building
