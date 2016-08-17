@@ -18,6 +18,7 @@ If for any purpose you need more computing time than you have on your machine - 
 
 And if you are owner of open source or proprietary software (like rendering engine, analytical packages, trading robots, specialised scientific packages, Dapp), you may want to use Golem as a distribution channel and (if you opt to charge for use) as a marketplace. 
 
+
 ### What is the state of the project and the way ahead?
 
 The alpha version was launched in August 2016, with the code available for review in the next few days. The alpha version (codename Brass Golem) will be focused on CGI rendering in Blender (blender.org) and is mainly proof of concept, although we expect it will be useful for blender users and once we move to release version will have a group of dedicated users.
@@ -58,6 +59,8 @@ The Golem Network has a potential to become ‘a computing element’ of a truly
 
 Golem is a p2p network, ie. there is no central server and users are equally privileged. People who want to compute some tasks in the network and people who have computer power to rent broadcast their offers in the network. Golem auction algorithm match providers and requestors taking into account prices, reputation and machine performance. Resources, ie. files needed for computation are sent to providers machine. After computation provider's app sent back results to the requestor app. If result pass verification process, provider is paid. If someone tries to cheat, ie. send bad results or doesn't pay, he/she will lose reputation and won't be chosen again for computation. 
 
+Check our [blog post](https://blog.golemproject.net/golem-architecture-bfd75faa8ecc) to learn more.
+
 ### How are your going to verify computations?
 
 There will be different methods depending on the task type. User which add a new task can implement a new verification method that suits for this new problem. Possible solution may involve: 
@@ -78,6 +81,8 @@ Prices for computation unit in Golem system should be significantly lower than i
 
 Ethereum has been working for a last few months currently in it's stable Homestead version and has been used by many investors. It's not only a breakthrough for the blockchain technology. It also creates a great environment and vibrant community for us, who are very much inside the new P2P Internet.
 
+Check our [blog post](https://blog.golemproject.net/why-ethereum-b398df34df9b) to learn more. 
+
 ### How users will get Ethers?
 
 People can buy ethers using online exchange services, using traditional currencies (USD, EUR, GBP, PLN, etc) or virtual currencies (BTC, Dash, Doge, etc). Additionally users that shares their machines as providers will earn ethers that allows them to finance their potential future requests.
@@ -95,10 +100,14 @@ Yes, we have. But the solution in its current form is still too expensive to ful
 
 Golem is open source software is and will remain free to use. Requestors have to pay providers for the time of their machines. This payment goes from requestor to provider and Golem takes a fee for that to secure further development of the software. Default fee is 5 percent, it is voluntary and it is paid by requestor. In the future the fee level might be changed and/or made it mandatory.
 
+Check our [blog post](https://blog.golemproject.net/golem-economics-101-8336bd63c6d4) to learn more. 
+
 ### What are use cases for Golem?
 
 The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Another possible early application of Golem are cryptocurrency mining pools. We are not going to explore and develop all possible use cases, but we will rather focus on delivering task API and task definition framework to give developers ability to integrate any software with the Golem Network.
 Many use cases will need proprietary software, either existing or design specially for Golem. To facilitate the use of both open and proprietary software, we will introduce Golem Shop to enable any requestor to use Golem-ready software. If the software is proprietary, then requestor will be able to use it in a software-as-a-service model. This way Golem will act not only as a market for computing power, but also as a distribution channel for software creators.  
+
+Check our [blogpost](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more. 
 
 ### Why price of computing will be lower in Golem Network?
 
@@ -108,6 +117,8 @@ the information for both requester and provider is complete,
 all requestors and providers have very small market share and have negligible impact on overall prices,
 barriers to entry and exit are very low
 And on the market with perfect competition the prices are as low as they can be to have producers (providers) still on the market - which means that Golem Network will create situation very different to the today's internet infrastructure - with a few large providers and a market close to the monopolistic competition.
+
+Check our [blog post](https://blog.golemproject.net/why-should-render-farms-be-afraid-of-golem-3dd1b9e70f47) to learn more. 
 
 ### Why Golem is unlikely to be successfully copied?
 
