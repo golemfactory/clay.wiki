@@ -20,15 +20,15 @@ And if you are owner of open source or proprietary software (like rendering engi
 
 ### What is the state of the project and the way ahead?
 
-The alpha version is scheduled for July 2016, with the code available for review since 3rd June 2016. The alpha version (codename Brass Golem) will be focused on CGI rendering in Blender (blender.org) and is mainly proof of concept, although we expect it will be useful for blender users and once we move to release version will have a group of dedicated users.
+The alpha version was launched in August 2016, with the code available for review in the next few days. The alpha version (codename Brass Golem) will be focused on CGI rendering in Blender (blender.org) and is mainly proof of concept, although we expect it will be useful for blender users and once we move to release version will have a group of dedicated users.
 
-In our proposal to the DAO we provide the following plan:
+We provide the following plan:
 
 * [Brass Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#brass-golem) 
 
 > ...these are created to fulfill one goal
 
-Brass Golem is where we are at the moment (in alpha test now, we plan to open the repository on 3 June 2016). The current version of Golem is only focused on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily a proof of concept and training ground. After a full cycle of tests, Brass Golem will be released in Autumn this year. Even though we do not expect that blender CGI rendering will create enough turnover to justify all the work we have put in the project, this will be the first decentralised computing power market and at the same time (most likely) the first thing you will be able to pay for with your Ethers (other than The DAO tokens). 
+Brass Golem is where we are at the moment (in alpha test now). The current version of Golem is only focused on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily a proof of concept and training ground. After a full cycle of tests, Brass Golem will be released in Autumn this year. Even though we do not expect that blender CGI rendering will create enough turnover to justify all the work we have put in the project, this will be the first decentralised computing power market and at the same time (most likely) the first thing you will be able to pay for with your Ethers. 
 
 * [Clay Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#clay-golem) 
 
@@ -46,7 +46,7 @@ Stone Golem will be the first version close to what we want Golem to be. Apart f
 
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-Iron Golem is what we want to deliver with the support of The DAO financing. Compared to Stone Golem, it will have much more features and an advanced task API and a task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum scope, like on-chain reputation systems or extensions of the transaction system to enhance its capacity and functionality (at the moment, Raiden seems to be a good fit for that).
+Iron Golem is what we want to deliver with the GNT financing. Compared to Stone Golem, it will have much more features and an advanced task API and a task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum scope, like on-chain reputation systems or extensions of the transaction system to enhance its capacity and functionality (at the moment, Raiden seems to be a good fit for that).
 
 
 ### How Golem will help to build a new Internet of tomorrow?
@@ -76,7 +76,7 @@ Prices for computation unit in Golem system should be significantly lower than i
 
 ### Aren't you afraid to use Ethereum? It's still an experiment rather than real currency.
 
-Ethereum has been working for a last few months currently in it's stable Homestead version and has been used by many investors. The DAO (one of the decentralized autonomous organizations) which is the highest funded crowdfunding projects in history collected 130 millions dollars which are kept in ethereum blockchain.
+Ethereum has been working for a last few months currently in it's stable Homestead version and has been used by many investors. It's not only a breakthrough for the blockchain technology. It also creates a great environment and vibrant community for us, who are very much inside the new P2P Internet.
 
 ### How users will get Ethers?
 
