@@ -46,7 +46,7 @@ Stone Golem will be the first version close to what we want Golem to be. Apart f
 
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-Iron Golem is what we want to deliver with the GNT financing. Compared to Stone Golem, it will have much more features and an advanced task API and a task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum scope, like on-chain reputation systems or extensions of the transaction system to enhance its capacity and functionality (at the moment, Raiden seems to be a good fit for that).
+Iron Golem is what we want to deliver with the support of GNT financing. Compared to Stone Golem, it will have much more features and an advanced task API and a task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum scope, like on-chain reputation systems or extensions of the transaction system to enhance its capacity and functionality (at the moment, Raiden seems to be a good fit for that).
 
 
 ### How Golem will help to build a new Internet of tomorrow?
