@@ -93,7 +93,7 @@ We're using Ethereum (https://ethereum.org/) as a payment system, IPFS (https://
 
 ### Have you thought about using Lightning Network?
 
-Yes, we have. But the solution in its current form is still too expensive to fulfil Golem's requirements for one-to-many payment scenario. The cost of opening a channel is much bigger than a cost of a single transaction and in Golem Network and routing algorithms for finding shorter paths are still under development. We don't reject the possibility of changing payment system to Raiden (Ethereum based Lightning Network) when it'll be fully mature system. You can learn more about current subaccount solution and potential future lottery solution in Golem nanopayments whitepaper (http://golemproject.net/doc/GolemNanopayments.pdf).
+Yes, we have. But the solution in its current form is still too expensive to fulfil Golem's requirements for one-to-many payment scenario. The cost of opening a channel is much bigger than a cost of a single transaction and in Golem Network and routing algorithms for finding shorter paths are still under development. We don't reject the possibility of changing payment system to Raiden (Ethereum based Lightning Network) when it'll be fully mature system. You can learn more about current subaccount solution and potential future lottery solution in Golem nanopayments [whitepaper](http://golemproject.net/doc/GolemNanopayments.pdf).
 
 # Golem business model
 ### What is the business case behind Golem?
@@ -107,7 +107,7 @@ Check our [blog post](https://blog.golemproject.net/golem-economics-101-8336bd63
 The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Another possible early application of Golem are cryptocurrency mining pools. We are not going to explore and develop all possible use cases, but we will rather focus on delivering task API and task definition framework to give developers ability to integrate any software with the Golem Network.
 Many use cases will need proprietary software, either existing or design specially for Golem. To facilitate the use of both open and proprietary software, we will introduce Golem Shop to enable any requestor to use Golem-ready software. If the software is proprietary, then requestor will be able to use it in a software-as-a-service model. This way Golem will act not only as a market for computing power, but also as a distribution channel for software creators.  
 
-Check our [blogpost](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more. 
+Check our [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more. 
 
 ### Why price of computing will be lower in Golem Network?
 
