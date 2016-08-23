@@ -2,8 +2,12 @@ Golem is open source and distributed under [GPLv3 license](https://www.gnu.org/l
 
 It communicates with external technologies some of them may be downloaded and install with Golem package:
 * [Docker](https://www.docker.com/) (Apache License 2)
-* [IPFS](https://ipfs.io/) (MIT license)
 * [FreeImage](http://freeimage.sourceforge.net/) 
+* [Geth](https://github.com/ethereum/go-ethereum/wiki/geth) (GPLv3)
+* [IPFS](https://ipfs.io/) (MIT license)
 * [PyQt4](https://www.riverbankcomputing.com/software/pyqt/intro) (GPLv3)
-* 
 
+Benchmarks:
+* General: [Minilight] (http://www.hxa.name/minilight) by Harrison Ainsworth / HXA7241 and Juraj Sukop
+* Blender: [scene-Helicopter] (https://www.blender.org/download/demo-files/) (CC0)
+* LuxRender: [SchoolCorridor](http://www.luxrender.net/wiki/Show-off_pack) by Simon Wendsche
