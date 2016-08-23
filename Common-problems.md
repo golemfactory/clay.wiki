@@ -14,4 +14,7 @@
 ` sudo ln -s /usr/lib/python2.7/dist-packages/psutil /usr/local/lib/python2.7/dist-packages/psutil`
 and then
 `sudo ln -s /usr/local/lib/python2.7/dist-packages/psutil/_psutil_linux.x86_64-linux-gnu.so /usr/local/lib/python2.7/dist-packages/psutil/_psutil_posix.so`
+
+## Problems with building (Windows):
 * in case of error `Import error: Twisted requires zope.interface 3.6.0 or later: no module named zope.interface.` Uninstall `zope.interface` and install it with `easy_install zope.interface` without root/admin rights
+* in case of error `ImportError: No system module 'pywintypes' (pywintypes27.dll)`. Download pywin32 [this site](https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/) install and copy $PYTHON/Lib/site-packages/pywin32_system32/pywintypes27.dll into $PYTHON/Lib/site-packages/win32/
