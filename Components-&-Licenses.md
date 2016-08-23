@@ -5,6 +5,8 @@ It communicates with external technologies some of them may be downloaded and in
 * [FreeImage](http://freeimage.sourceforge.net/) (GPLv3)
 * [Geth](https://github.com/ethereum/go-ethereum/wiki/geth) (GPLv3)
 * [IPFS](https://ipfs.io/) (MIT license)
+* [OpenExr](http://www.openexr.com/) (modified BSD)
+* [OpenSSL](https://www.openssl.org/) (OpenSSL License)
 * [PyQt4](https://www.riverbankcomputing.com/software/pyqt/intro) (GPLv3)
 * [SQLite3](https://sqlite.org/index.html) (Public Domain)
 
