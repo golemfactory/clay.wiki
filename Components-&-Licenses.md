@@ -6,6 +6,7 @@ It communicates with external technologies some of them may be downloaded and in
 * [Geth](https://github.com/ethereum/go-ethereum/wiki/geth) (GPLv3)
 * [IPFS](https://ipfs.io/) (MIT license)
 * [PyQt4](https://www.riverbankcomputing.com/software/pyqt/intro) (GPLv3)
+* [SQLite3](https://sqlite.org/index.html) (Public Domain)
 
 Benchmarks:
 * General: [Minilight] (http://www.hxa.name/minilight) by Harrison Ainsworth / HXA7241 and Juraj Sukop
