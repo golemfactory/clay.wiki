@@ -7,6 +7,7 @@ It communicates with external technologies some of them may be downloaded and in
 * [IPFS](https://ipfs.io/) (MIT license)
 * [OpenExr](http://www.openexr.com/) (modified BSD)
 * [OpenSSL](https://www.openssl.org/) (OpenSSL License)
+* [Python2.7](https://www.python.org/) (PSF license)
 * [PyQt4](https://www.riverbankcomputing.com/software/pyqt/intro) (GPLv3)
 * [Qt4](https://www.qt.io/) (GPLv3)
 * [SQLite3](https://sqlite.org/index.html) (Public Domain)
