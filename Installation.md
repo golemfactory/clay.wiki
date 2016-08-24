@@ -61,16 +61,10 @@ Don't forget to keep the daemon up and running while using Golem.
 
 **Dependencies**
 
-1. Install Qt4 bindings for Python
-  - `sudo apt-get install python-qt4 pyqt4-dev-tools`
-
-2. Install OpenExr for Python
-  - `sudo apt-get install libopenexr-dev`
-  - `sudo pip install openexr`
-
-3. Install additional libraries: 
-  - `sudo apt-get install pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil`
+1. Install additional libraries: 
+  - `sudo apt-get install python-qt4 pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil`
   - `sudo pip install service-identity zope.interface websocket-client`
+  - `sudo pip install openexr`
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev`
