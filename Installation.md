@@ -131,7 +131,7 @@ Successfully installed OpenEXR-1.2.0 Pillow-3.0.0 PyOpenSSL-16.1.0 PyYAML-3.12 T
 5. Add `golemPy` to the Python path
 
    ```
-   (golem-env)$ add2virtualenv <path-to-golem-repo>/poc/golemPy
+   (golem-env)$ add2virtualenv <path-to-golem-repo>
    ```
 
 That's it!
