@@ -63,7 +63,7 @@ Don't forget to keep the daemon up and running while using Golem.
 
 1. Install additional libraries: 
   - `sudo apt-get install python-qt4 pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil`
-  - `pip install service-identity zope.interface websocket-client openexr bitcoin`
+  - `pip install service-identity zope.interface websocket-client openexr bitcoin devp2p`
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev`
