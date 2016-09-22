@@ -81,7 +81,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
     - `unzip <free_image_archive>`
     - `cd FreeImage`
     - `make`
-      - in case of error: `error: invalid character ' ' in raw string delimiter` applay patch `gcc.patch` available on slack server
+      - in case of error: `error: invalid character ' ' in raw string delimiter` apply patch `gcc.patch` available [here](https://github.com/imapp-pl/golem/wiki/freeimage/gcc.patch)
     - `sudo make install`
     - `make clean`
 2. Build taskcollector:
