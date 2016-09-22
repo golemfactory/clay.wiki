@@ -76,7 +76,6 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 **Build taskcollector**
 
 1. Install FreeImage (version 3.17.0 or newer):
-  - for Ubuntu 16.04 or newer: `sudo apt-get install libfreeimage3 libfreeimage-dev`
   - from source:
     - download source code from [[this site|http://freeimage.sourceforge.net/download.html]]
     - `unzip <free_image_archive>`
