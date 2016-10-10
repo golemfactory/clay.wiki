@@ -18,4 +18,4 @@ Benchmarks:
 * LuxRender: [SchoolCorridor](http://www.luxrender.net/wiki/Show-off_pack) by Simon Wendsche
 
 Icons: 
-* [Freeline](https://www.iconfinder.com/iconsets/freeline) by Enes Dal (CC BY 3.0)
+* [Freeline](https://www.iconfinder.com/iconsets/freeline) by Enes Dal ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/legalcode))
