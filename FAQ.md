@@ -73,35 +73,15 @@ There will be different methods depending on the task type. User which add a new
 
 We believe that decentralization will be the direction in which future of internet development will be going. With the decentralization of the system it will be possible to achieve full scalability without expanding and maintaining of own network and server infrastructure; the solution will also be free from single points of failure and resistant to attempts to disable and censorship. 
 
-### How will the payments look like? Will user use their credit cards?
-
-Prices for computation unit in Golem system should be significantly lower than in alternative solutions, so payment system in Golem must support a large number of micropayments (or even nanopayments). Therefore, we uses Ethereum system as a payment platform. You can see payments contract in our repository (https://github.com/imapp-pl/ethereum-contracts). Additionally, using decentralized payment system allows Golem to be fully decentralized and independent from external payments providers. 
-
-### Aren't you afraid to use Ethereum? It's still an experiment rather than real currency.
-
-Ethereum has been working for a last few months currently in it's stable Homestead version and has been used by many investors. It's not only a breakthrough for the blockchain technology. It also creates a great environment and vibrant community for us, who are very much inside the new P2P Internet.
+### Why are you using Ethereum?
 
 Check our [blog post](https://blog.golemproject.net/why-ethereum-b398df34df9b) to learn more. 
-
-### How users will get Ethers?
-
-People can buy ethers using online exchange services, using traditional currencies (USD, EUR, GBP, PLN, etc) or virtual currencies (BTC, Dash, Doge, etc). Additionally users that shares their machines as providers will earn ethers that allows them to finance their potential future requests.
 
 ### Are you using some external solutions / libraries?
 
 We're using Ethereum (https://ethereum.org/) as a payment system, IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
-### Have you thought about using Lightning Network?
-
-Yes, we have. But the solution in its current form is still too expensive to fulfil Golem's requirements for one-to-many payment scenario. The cost of opening a channel is much bigger than a cost of a single transaction and in Golem Network and routing algorithms for finding shorter paths are still under development. We don't reject the possibility of changing payment system to Raiden (Ethereum based Lightning Network) when it'll be fully mature system. You can learn more about current subaccount solution and potential future lottery solution in Golem nanopayments [whitepaper](http://golemproject.net/doc/GolemNanopayments.pdf).
-
 # Golem business model
-### What is the business case behind Golem?
-
-Golem is open source software is and will remain free to use. Requestors have to pay providers for the time of their machines. This payment goes from requestor to provider and Golem takes a fee for that to secure further development of the software. Default fee is 5 percent, it is voluntary and it is paid by requestor. In the future the fee level might be changed and/or made it mandatory.
-
-Check our [blog post](https://blog.golemproject.net/golem-economics-101-8336bd63c6d4) to learn more. 
-
 ### What are use cases for Golem?
 
 The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Another possible early application of Golem are cryptocurrency mining pools. We are not going to explore and develop all possible use cases, but we will rather focus on delivering task API and task definition framework to give developers ability to integrate any software with the Golem Network.
@@ -125,9 +105,7 @@ Check our [blog post](https://blog.golemproject.net/why-should-render-farms-be-a
 Golem software is open-source and as such it can be forked by other parties. We are sure that over time many Golem forks will emerge either for specialised or general purposes. We believe that in its core business Golem will not be endangered by this process because:
 * Golem business model strongly favors larger network over the smaller network, so the first and largest network will always be preferable solution over the smaller networks.
 * What Golem Network delivers is an infrastructure, open for any project, software, dapp, community etc. willing to use it. So any individual or organisation interested in building own decentralised solution (or own decentralised market place) will be able to use Golem as a platform, without a need of copying it. Therefore developers of software will not be interested in copying Golem as long as we will be able to provide all features they need.   
-* Requestors choose where to buy compute based on price and functionality. Our real competitors are Amazon Web Services, Google Cloud and other cloud providers. Our aim is to provide similar functionality at much lower prices (link).   
-* The transaction fee is (at the moment) voluntary and prices will be set in a market-driven way, so both for providers and requestor there is no price-driven incentive to set up own network.
-
+* Requestors choose where to buy compute based on price and functionality. Our real competitors are Amazon Web Services, Google Cloud and other cloud providers. Our aim is to provide similar functionality at much lower prices.   
 
 # Other issues
 ### Can you use private data for computation? Can computing users see your data?
