@@ -29,25 +29,25 @@ We provide the following plan:
 
 > ...these are created to fulfill one goal
 
-Brass Golem is where we are at the moment (in alpha test now). The current version of Golem is only focused on rendering in Blender and although it will be useful to CGI artists, we consider CGI rendering to be primarily a proof of concept and training ground. After a full cycle of tests, Brass Golem will be released in Autumn this year. Even though we do not expect that blender CGI rendering will create enough turnover to justify all the work we have put in the project, this will be the first decentralised computing power market and at the same time (most likely) the first thing you will be able to pay for with your Ethers. 
+This version of Golem is only focused on rendering in Blender and LuxRender, and although it will be useful to CGI artists, we consider CGI rendering to be a proof of concept primarily, and also a training ground.
 
 * [Clay Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#clay-golem) 
 
 > There is a chance (...) that a Clay Golem will be possessed by a chaotic evil spirit. 
 
-Clay Golem is meant to be a big leap from where we are now. It may come at the cost of compromised stability and security. So although some features of the Clay Golem (especially improved nat-punching and new use cases) will probably make it to the release phase, Clay Golem, as defined at milestone 1, will remain a laboratory creature, serving as a bridge between the Brass and Stone phase.
+Clay Golem is a big leap from the Brass milestone. Clay milestone introduces the Task API and the Application Registry, which together are going to make Golem a multi-purpose, generalized distributed computation solution. Developers now have the means to integrate with Golem. This advance, however, may come at the cost of compromised stability and security, so this version should be considered an experiment for early adopters and tech enthusiasts. Prototype your new ideas and solutions on Clay.
 
 * [Stone Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#stone-golem) 
 
 > Stone Golems do not revoke their creators control like (...) Clay Golems.
 
-Stone Golem will be the first version close to what we want Golem to be. Apart from an increased security and stability, the most important improvement will be the introduction of a basic task API and a task deployment framework: we do not want to develop the use case by use case by ourselves. Our objective is to give developers means to integrate with Golem. This will also be supplemented with the transaction system features enabling software use payments - along with hardware use payments. 
+Stone Golem will add more security and stability, but also enhance the functionalities implemented in Clay. An advanced version of the Task API will be introduced. The Application Registry will be complemented by the Certification Mechanism that will create a community-driven trust network for applications. Also, the Transaction Framework will create an environment that will allow Golem to be used in a SaaS model.
 
 * [Iron Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#iron-golem)
 
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-Iron Golem is what we want to deliver with the support of GNT financing. Compared to Stone Golem, it will have much more features and an advanced task API and a task definition framework (with task definition UI/GUI). We also plan integrations with other projects within the Ethereum scope, like on-chain reputation systems or extensions of the transaction system to enhance its capacity and functionality (at the moment, Raiden seems to be a good fit for that).
+Iron is a deeply tested Golem that gives more freedom to developers, allowing them to create applications that use an Internet connection or applications that run outside the sandbox. Of course, the decision to accept higher-risk applications will still belong to the providers renting their compute power. Iron Golem should be robust, highly resistant to attacks, stable and scalable. Iron will also introduce various tools for developers that will make application creation far easier. Finally, the Golem Standard Library will be implemented.
 
 
 ### How Golem will help to build a new Internet of tomorrow?
