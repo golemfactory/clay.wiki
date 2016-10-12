@@ -1,4 +1,4 @@
-Welcome to the golem wiki!
+Welcome to the Golem wiki!
 
 * [[About]]
 * [[Roadmap]]
