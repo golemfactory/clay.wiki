@@ -1,6 +1,4 @@
-## Starting application
-* `argparse.ArgumentError: argument --log-format: conflicting option string(s): --log-format `
-Reinstalling py.test and its plugins (.eggs directory should also cleared).
+# Installation and running
 
 ## Problems with building (Ubuntu):
 * in case of error `EnvironmentError: Library "OpenEXR.so" not found` use `sudo cp $HOME/.virtualenvs/golem-env/lib/python2.7/site-packages/OpenEXR.so /usr/lib/`
@@ -16,3 +14,12 @@ and then
 * `ImportError: No system module 'pywintypes' (pywintypes27.dll)`. Download pywin32 [from this site](https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/) install and copy $PYTHON/Lib/site-packages/pywin32_system32/pywintypes27.dll into $PYTHON/Lib/site-packages/win32/
 * `EnvironmentError: Library "libgcc_s_dw2-1.dll" not found` Download the package gcc-core-4.4.0-mingw32-dll.tar.gz [from here](https://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/). Copy required dll from the bin folder into your mingw bin folder.
 * `ImportError: No module named win32api` type `python -m pip install --no-cache pypiwin32`
+
+## Starting application
+* `argparse.ArgumentError: argument --log-format: conflicting option string(s): --log-format `
+Reinstalling py.test and its plugins (.eggs directory should also cleared).
+
+# Rendering 
+
+## Blender results
+* Final image have magenta elements - it's probably a problem with missing textures. Check that you're using relative paths in your scene and that you have added all the required resources during task definition. 
