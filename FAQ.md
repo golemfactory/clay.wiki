@@ -2,9 +2,9 @@
 # How and why Golem will change the world (or at least the Internet)
 ### What is Golem?
 
-Golem can be used by anyone to sell the computer’s computing time over the internet to other users (we call these users **providers**, as they provide computing time of their computers to the network). Consequently, anyone can use Golem to buy other’s computers time and use it to complete own computationally demanding tasks (we call these users **requestors**, as they request computing time from the network). So basicly Golem is a software that enables people to trade theirs computers time, effectively creating market (or more precisely: prosumers market) of computing power. 
+Golem connects computers in a peer-to-peer network, enabling both application owners and individual users ("**requestors**") to rent resources of other users’ ("**providers**") machines. These resources can be used to complete tasks requiring any amount of computation time and capacity. Today, such resources are supplied by centralized cloud providers which, are constrained by closed networks, proprietary payment systems, and hard-coded provisioning operations. Also core to Golem’s built-in feature set is a dedicated Ethereum-based transaction system, which enables direct payments between requestors, providers, and software developers.
 
-What Golem gives to the requestors can be considered as so called infrastructure as a service  (IaaS) and platform as a service (PaaS). Of course to have any use of infrastructure and platform, you need software. And if it happens that you are not willing or able to write that software on your own, than you can use Golem’s **software store** to get it - for free or in a software as a service model (SaaS), depending on the licence and decision of the software creator. 
+The function of Golem as the backbone of a decentralized market for computing power can be considered both Infrastructure-as-a-Service (IaaS), as well as Platform-as-a-Service (PaaS). However, Golem reveals its true potential by adding dedicated software integrations to the equation. Any interested party is free to create and deploy software to the Golem network by publishing it to the Application Registry. Together with the Transaction Framework, developers can also extend and customize the payment mechanism resulting in unique mechanisms for monetizing software.
 
 ### Who and why uses Golem?
 
@@ -108,7 +108,7 @@ Golem software is open-source and as such it can be forked by other parties. We 
 * Requestors choose where to buy compute based on price and functionality. Our real competitors are Amazon Web Services, Google Cloud and other cloud providers. Our aim is to provide similar functionality at much lower prices.   
 
 # Other issues
-### Can you use private data for computation? Can computing users see your data?
+### Can you use private data for computation? Can providers see your data?
 
 Unfortunately, right now Golem cannot support private data. Computing application usually needs direct access to the data and they have to be decrypted at some point. 
 Therefore, curious providers may see what exactly is computed on their machines and see their part of the data. 
