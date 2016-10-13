@@ -26,4 +26,4 @@ Further potential applications:
 * Search for extraterrestrial intelligence
 * Ether mining pools
 
-Additional ideas can be found in the [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a)
+Additional ideas can be found in the [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a).
