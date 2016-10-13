@@ -15,10 +15,11 @@ LuxRender standalone produces files in .flm format in which current render resul
 
 ## Verification
 
-It's difficult to verify images from Luxrender because of their nondeterminism. Therefore we cannot use metrics that compare random pixels colors. `luxmerger` application however should return an error if flm file doesn't fit to others. 
+It's difficult to verify images from Luxrender because of their nondeterminism. Therefore we cannot use metrics that compare random pixels colors. `luxmerger` application, however, should return an error if flm file doesn't fit to others. 
+In the future we may use redundancy method for LuxRender task - set seeds to make subtasks deterministic and send same subtask to more than one node. 
 
 ## Task specific options 
 
-* Main scene file: click "..." button on the right to choose .lxs file. If scene is using external resources, textures, etc. you should add them using "Add"  button. Make sure that your scene is using only relative paths, otherwise your task won't compute properly. If there is an .flm file with proper resolution in additional resources than rendering will be continued from this file. 
+* Main scene file: click "..." button on the right to choose .lxs file. If scene is using external resources, textures, etc. you should add them using "Add"  button. Make sure that in your scene you're using only relative paths, otherwise your task won't compute properly. If there is an .flm file with the proper resolution in additional resources then rendering will be continued from the state saved in this file. 
 
-* Subtask stop condition: halt time means that each subtask will be stopped after specific number of seconds. Halt spp means that each subtask will be stopped after generating specific number of samples per pixel. Images will be added so if you want to generate image with 2000 samples per pixel you may split your task into 100 subtasks with halt spp equal 20 or into 20 subtask with halt spp equal 100. 
+* Subtask stop condition: halt time means that each subtask will be stopped after specific number of seconds. Halt spp means that each subtask will be stopped after generating specific number of samples per pixel. States from subtasks will be added, so if you want to generate image with 2000 samples per pixel, you may split your task into 100 subtasks with halt spp equal to 20 or into 20 subtask with halt spp equal to 100. 
