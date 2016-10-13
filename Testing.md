@@ -41,7 +41,7 @@ The `Requestor` tab is simple and consists of only two fields analogical to the 
 ### Command line interface
 You can manage node's settings with these 2 commands:
 - `settings show` - displays node's settings
-- `settings set <name> <new_value>` - update a setting `<name>` with a `<new_value>`
+- `settings set <name> <new_value>` - updates a setting `<name>` with a `<new_value>`
 
 ## Status
 Here you can view the current state of the network and information about tasks you computed or tried to compute. Also, by clicking the <kbd>Show disk usage</kbd> button, you can manage data stored on your PC. A good idea is to go there from time to time and erase the data since it won't be deleted automatically (but do not do this while computing some tasks/accepting your tasks).
@@ -50,7 +50,8 @@ Here you can view the current state of the network and information about tasks y
 Useful network commands:
 - `network show` - shows connected peers
 - `network status` - displays node's network and computing status
-- `network connect <ip_address> <tcp_port>` - connects to a specific node in the network, f.e. `network connect 10.0.0.2 40102`
+- `network connect <ip_address> <tcp_port>` - connects to a specific node in the network
+
 Disk resource management:
 - `res show` - shows the amount of disk space used by resources
 - `res clear --provider` - clears computing resources
