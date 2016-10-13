@@ -19,7 +19,8 @@ Type `help` to list available commands and their descriptions. For example, to g
 
 `settings -h`
 
-Note that most commands also have sub-commands and optional flags, just like `settings show --provider`. To clear that up, type:
+Note that most commands also have sub-commands and optional flags, just like 
+`settings show --provider`. To clear that up, type:
 
 `settings show -h`
 
@@ -50,7 +51,7 @@ Here you can view the current state of the network and information about tasks y
 Useful network commands:
 - `network show` - shows connected peers
 - `network status` - displays node's network and computing status
-- `network connect <ip_address> <tcp_port>` - connects to a specific node in the network
+- `network connect <ip_address> <tcp_port>` - connects to a specified node in the network
 
 Disk resource management:
 - `res show` - shows the amount of disk space used by resources
