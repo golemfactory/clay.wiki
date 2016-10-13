@@ -77,7 +77,7 @@ We believe that decentralization will be the direction in which future of intern
 
 ### Why are you using Ethereum?
 
-Check our [blog post](https://blog.golemproject.net/why-ethereum-b398df34df9b) to learn more. 
+We are building the transaction framework on top of Ethereum. Ethereum gives us expressive power, which is much-needed when implementing advanced, trustless schemes. Check our [blog post](https://blog.golemproject.net/why-ethereum-b398df34df9b) to learn more. 
 
 ### Are you using some external solutions / libraries?
 
@@ -121,7 +121,7 @@ Therefore, curious providers may see what exactly is computed on their machines 
 
 ### What if someone would like to use Golem for DDoS, Botnet or other illegal activities?
 
-Computations will take place in isolated environment that doesn’t have access to the network, so Golem can’t be used for DDoS or Botnet this way. 
+Computations takes place in an isolated environment that doesn’t have access to the network, so Golem can’t be used for DDoS or Botnet this way. We'll consider preparing special type of tasks that may have access to external data, but they won't be executed on machines if the provider doesn't deliberately agree to this. 
 
 ### Is it safe?
 
