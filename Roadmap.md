@@ -5,6 +5,16 @@
 
 Brass Golem is where we are at the moment with our proof-of-concept, in alpha testing now. This current version of Golem is only focused on rendering in Blender and LuxRender, and although it will be useful to CGI artists, we consider CGI rendering to be a proof of concept primarily, and also a training ground. Brass Golem should be frozen within 6 months after crowdfunding and a full battery of tests. Even though we do not expect that Blender CGI rendering will create enough turnover to justify all the work we have put into the project, this will be the first decentralised compute market.
 
+List of proposed  functionalities:
+* Basic Task Definition Scheme;
+* Basic Application Registry ;
+* IPFS integration;
+* Docker environment with Golem-provided images for sandboxing the computations;
+* A probabilistic verification system based on the calculation of a fraction of the task on the requestor’s machine;
+* Basic UI and CLI;
+* Basic reputation system; 
+* Implementation of Blender and LuxRender tasks;
+
 Next versions: 
  * [0.3] (https://github.com/imapp-pl/golem/milestones/Brass%200.3) 
  * [0.4] (https://github.com/imapp-pl/golem/milestones/Brass%200.4) 
