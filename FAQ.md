@@ -59,7 +59,7 @@ Better data-sharing technologies are necessary, but taking into account the ongo
 # Golem technology
 ### How Golem works?
 
-Golem is a p2p network, ie. there is no central server and users are equally privileged. People who want to compute some tasks in the network and people who have computer power to rent broadcast their offers in the network. Golem auction algorithm match providers and requestors taking into account prices, reputation and machine performance. Resources, ie. files needed for computation are sent to providers machine. After computation provider's app sent back results to the requestor app. If result pass verification process, provider is paid. If someone tries to cheat, ie. send bad results or doesn't pay, he/she will lose reputation and won't be chosen again for computation. 
+Golem is a p2p network, ie. there is no central server and users are equally privileged. People who want to compute some tasks in the network and people who have computer power to rent broadcast their offers in the network. Golem transaction system matches providers and requestors taking into account prices, reputations and machines performance. Resources, ie. files needed for computation are sent to providers machine. After computation provider's app sent back results to the requestor app. If result pass verification process, provider is paid. If someone tries to cheat, ie. sends bad results or doesn't pay, he/she will lose reputation and won't be chosen again for computation.
 
 Check our [blog post](https://blog.golemproject.net/golem-architecture-bfd75faa8ecc) to learn more.
 
@@ -83,13 +83,17 @@ Check our [blog post](https://blog.golemproject.net/why-ethereum-b398df34df9b) t
 
 We're using Ethereum (https://ethereum.org/) as a payment system, IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
+### How does Golem compares to X?
+
+Check Golem and other solution [[comparison]].
+
 # Golem business model
 ### What are use cases for Golem?
 
-The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Another possible early application of Golem are cryptocurrency mining pools. We are not going to explore and develop all possible use cases, but we will rather focus on delivering task API and task definition framework to give developers ability to integrate any software with the Golem Network.
-Many use cases will need proprietary software, either existing or design specially for Golem. To facilitate the use of both open and proprietary software, we will introduce Golem Shop to enable any requestor to use Golem-ready software. If the software is proprietary, then requestor will be able to use it in a software-as-a-service model. This way Golem will act not only as a market for computing power, but also as a distribution channel for software creators.  
+The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Check our [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more about potential ideas.  
+We are not going to explore and develop all possible use cases, but we will rather focus on delivering task API, Golem Standard Library to give developers ability to integrate any software with the Golem Network.
+Many use cases will need proprietary software, either existing or design specially for Golem. To facilitate the use of both open and proprietary software, we will introduce Application Registery to enable any requestor to use Golem-ready software. If the software is proprietary, then requestor will be able to use it in a software-as-a-service model. This way Golem will act not only as a market for computing power, but also as a distribution channel for software creators.  
 
-Check our [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more. 
 
 ### Why price of computing will be lower in Golem Network?
 
