@@ -7,15 +7,15 @@ Golem allows users to compute their .lux scenes using LuxRender standalone.
 
 ## Splitting into subtasks
 
-Luxrender task in Golem works differently than other renderers. Instead of rendering part of the image, whole image is rendered but with a lower quality. User may define subtask quality by specifying number of samples per pixel or defining how long should rendering take.
+LuxRender task in Golem works differently than other renderers. Instead of rendering part of the image, whole image is rendered but with a lower quality. User may define subtask quality by specifying number of samples per pixel or defining how long should rendering take.
 
 ## Collecting results
 
-Luxrender standalone produces .flm files in which current render results are saved and can be continued or merged. Received .flm files are merged into final flm file which is used to generate final image. Rendering is indeterministic so the number of samples per pixel in subtasks adds up to the final number of samples per pixel in final image.
+LuxRender standalone produces files in .flm format in which current render results are saved. Rendering from flm file can be continued. Flm files can also be merged into one flm with higher quality. In Golem received .flm files are merged into  flm file which is used to generate final image. Rendering is indeterministic so the numbers of samples per pixel in subtasks adds up to the final number of samples per pixel in final image.
 
 ## Verification
 
-It's difficult to verify images from Luxrender because of their not deterministic. Therefore we cannot use metrics that compare pixel colors. `luxmerger` application however should return an error if flm file doesn't fit to others. 
+It's difficult to verify images from Luxrender because of their nondeterminism. Therefore we cannot use metrics that compare random pixels colors. `luxmerger` application however should return an error if flm file doesn't fit to others. 
 
 ## Task specific options 
 
