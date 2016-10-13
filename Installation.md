@@ -30,7 +30,7 @@
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
 
-# Runing from the source
+# Running from the source
 
 ## Getting the code
 
