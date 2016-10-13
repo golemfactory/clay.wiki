@@ -83,10 +83,6 @@ We are building the transaction framework on top of Ethereum. Ethereum gives us 
 
 We're using Ethereum (https://ethereum.org/) as a payment system, IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
-### How does Golem compares to X?
-
-Check Golem and other solution [[comparison]].
-
 # Golem business model
 ### What are use cases for Golem?
 
