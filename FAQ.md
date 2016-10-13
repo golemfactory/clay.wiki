@@ -99,10 +99,10 @@ Many use cases will need proprietary software, either existing or design special
 
 The prices are expected to be low because the market will be very close to textbook perfect competition concept:
 the product (compute) is homogenous,
-the information for both requester and provider is complete, 
+the information for both requester and provider is almost complete, 
 all requestors and providers have very small market share and have negligible impact on overall prices,
-barriers to entry and exit are very low
-And on the market with perfect competition the prices are as low as they can be to have producers (providers) still on the market - which means that Golem Network will create situation very different to the today's internet infrastructure - with a few large providers and a market close to the monopolistic competition.
+barriers to entry and exit are very low.
+And on the market with near perfect competition the prices are as low as they can be to have producers (providers) still on the market - which means that Golem Network will create situation very different to the today's internet infrastructure - with a few large providers and a market close to the monopolistic competition.
 
 Check our [blog post](https://blog.golemproject.net/why-should-render-farms-be-afraid-of-golem-3dd1b9e70f47) to learn more. 
 
