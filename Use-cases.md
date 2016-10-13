@@ -1,7 +1,7 @@
 Current use cases:
 
-* Blender rendering
-* Luxrender rendering
+* [[Blender]] rendering
+* [[Luxrender]] rendering
 
 Tested, but removed:
 
