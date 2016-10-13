@@ -125,10 +125,10 @@ Computations takes place in an isolated environment that doesn’t have access t
 
 ### Is it safe?
 
-Every new technology is exposed to attacks, especially, new and unpredicted ones. All components of Golem application have been designed to be robust to the attacks. 
+Every new technology is exposed to attacks, especially, new and unpredicted ones. All components of Golem application will be designed to be robust to the attacks. 
 
-Key security elements are:
+Key security elements will be:
 * isolated environments in which computation take place working with least privilege,
-* well-known safety cryptography based on elliptical curves,
+* well-known safety cryptography based on elliptic curves,
 * reputation system which allows to detect bad behaving users, 
-* possibility to blacklist some users. 
+* certification scheme, which gives user control over the type of application that are executed on their computers.
