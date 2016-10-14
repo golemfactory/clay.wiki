@@ -24,6 +24,10 @@ Note that most commands also have sub-commands and optional flags, just like
 
 `settings show -h`
 
+Set a new node name with a command:
+
+`settings set node_name <new_name>`
+
 ## Settings
 Click `Preferences` on the left. The three tabs on the top of the window are different settings groups. Let's start with the `General` tab:
    1. `Seed address` and `Seed port` are data you need to provide if you want to connect to a specific machine, i.e. your second PC. By default Golem on start connects to one of our computers to enter the network, so you usually don't need to change anything here.
