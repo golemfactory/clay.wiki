@@ -4,7 +4,11 @@
 
    Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
 
-2. Download the latest Golem package for your operating system from [[Dropbox|https://www.dropbox.com/s/5t6c3qwarddmymc/golem-win32-0.2.X.zip?dl=0]]
+2. Download the latest Golem package for your operating system from Dropbox
+    
+    [[windows package|https://www.dropbox.com/s/5t6c3qwarddmymc/golem-win32-0.2.X.zip?dl=0]]
+
+    [[linux package|https://www.dropbox.com/s/rwakk9d2tay3cob/golem-linux.zip?dl=0]]
 
 3. Extract golem package.  
 
