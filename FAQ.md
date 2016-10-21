@@ -29,25 +29,25 @@ We provide the following plan:
 
 > ...these are created to fulfill one goal
 
-This version of Golem is only focused on rendering in Blender and LuxRender, and although it will be useful to CGI artists, we consider CGI rendering to be a proof of concept primarily, and also a training ground.
+Brass Golem is where we are at the moment with our proof-of-concept, in alpha testing now. This current version of Golem is only focused on rendering in Blender and LuxRender, and although it will be useful to CGI artists, we consider CGI rendering to be a proof of concept primarily, and also a training ground. Brass Golem should be frozen within 6 months after end of crowdfunding period and a full battery of tests. Even though we do not expect that Blender CGI rendering will create enough turnover to justify all the work we have put into the project, this will be the first decentralised compute market.
 
 * [Clay Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#clay-golem) 
 
 > There is a chance (...) that a Clay Golem will be possessed by a chaotic evil spirit. 
 
-Clay Golem is a big leap from the Brass milestone. Clay milestone introduces the Task API and the Application Registry, which together are going to make Golem a multi-purpose, generalized distributed computation solution. Developers now have the means to integrate with Golem. This advance, however, may come at the cost of compromised stability and security, so this version should be considered an experiment for early adopters and tech enthusiasts. Prototype your new ideas and solutions on Clay.
+Clay Golem is a big leap from the Brass milestone. Clay milestone introduces the Task API and the Application Registry, which together are going to make Golem a multi-purpose, generalized distributed computation solution. Developers now have the means to integrate with Golem. This advance, however, may come at the cost of compromised stability and security, so this version should be considered an experiment for early adopters and tech enthusiasts. Prototype your new ideas and solutions on Clay. Clay Golem should be delivered within 15 months after end of crowdfunding period.
 
 * [Stone Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#stone-golem) 
 
 > Stone Golems do not revoke their creators control like (...) Clay Golems.
 
-Stone Golem will add more security and stability, but also enhance the functionalities implemented in Clay. An advanced version of the Task API will be introduced. The Application Registry will be complemented by the Certification Mechanism that will create a community-driven trust network for applications. Also, the Transaction Framework will create an environment that will allow Golem to be used in a SaaS model.
+Stone Golem will add more security and stability, but also enhance the functionalities implemented in Clay. An advanced version of the Task API will be introduced. The Application Registry will be complemented by the Certification Mechanism that will create a community-driven trust network for applications. Also, the Transaction Framework will create an environment that will allow Golem to be used in a SaaS model. Clay Golem should be delivered within 24 months after end of crowdfunding period.
 
 * [Iron Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#iron-golem)
 
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-Iron is a deeply tested Golem that gives more freedom to developers, allowing them to create applications that use an Internet connection or applications that run outside the sandbox. Of course, the decision to accept higher-risk applications will still belong to the providers renting their compute power. Iron Golem should be robust, highly resistant to attacks, stable and scalable. Iron will also introduce various tools for developers that will make application creation far easier. Finally, the Golem Standard Library will be implemented.
+Iron is a deeply tested Golem that gives more freedom to developers, allowing them to create applications that use an Internet connection or applications that run outside the sandbox. Of course, the decision to accept higher-risk applications will still belong to the providers renting their compute power. Iron Golem should be robust, highly resistant to attacks, stable and scalable. Iron will also introduce various tools for developers that will make application creation far easier. Finally, the Golem Standard Library will be implemented. Assuming that maximum financing will be reached, Iron Golem should be delivered within 48 months after end of crowdfunding period.
 
 
 ### How Golem will help to build a new Internet of tomorrow?
@@ -59,14 +59,14 @@ Better data-sharing technologies are necessary, but taking into account the ongo
 # Golem technology
 ### How Golem works?
 
-Golem is a p2p network, ie. there is no central server and users are equally privileged. People who want to compute some tasks in the network and people who have computer power to rent broadcast their offers in the network. Golem transaction system matches providers and requestors taking into account prices, reputations and machines performance. Resources, ie. files needed for computation are sent to providers machine. After computation provider's app sent back results to the requestor app. If result pass verification process, provider is paid. If someone tries to cheat, ie. sends bad results or doesn't pay, he/she will lose reputation and won't be chosen again for computation.
+Golem is a p2p network, ie. there is no central server and users are equally privileged. People who want to compute some tasks in the network and people who have computer power to rent broadcast their offers in the network. Golem transaction system matches providers and requestors, taking into account prices, reputations and machines' performances. Resources, ie. files needed for computation are sent to provider's machine. After computation provider's app send back results to the requestor's app. If result passes verification process, provider is paid. If someone tries to cheat, for instance sends bad results or doesn't pay, he/she will lose reputation and won't be chosen again for computation.
 
 Check our [blog post](https://blog.golemproject.net/golem-architecture-bfd75faa8ecc) to learn more.
 
 ### How are your going to verify computations?
 
-There will be different methods depending on the task type. User which add a new task can implement a new verification method that suits for this new problem. Possible solution may involve: 
-* simple checking correctness of the result, eg. proof-of-work,
+There will be different methods depending on the task type. User who adds a new task can implement a new verification method that suits for this new problem. Possible solution may involve: 
+* simple correctness checking of the result, eg. proof-of-work,
 * redundant computation, ie. few providers compute same part of the task and their results are compared, 
 * computing small, random part of the task and comparing this part with result send by provider, ie. comparing color of few random pixels in rendered picture, 
 * analysis of output logs. 
@@ -81,14 +81,14 @@ We are building the transaction framework on top of Ethereum. Ethereum gives us 
 
 ### Are you using some external solutions / libraries?
 
-We're using Ethereum (https://ethereum.org/) as a payment system, IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
+We're using IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
 # Golem business model
 ### What are use cases for Golem?
 
 The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Check our [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more about potential ideas.  
 We are not going to explore and develop all possible use cases, but we will rather focus on delivering task API, Golem Standard Library to give developers ability to integrate any software with the Golem Network.
-Many use cases will need proprietary software, either existing or design specially for Golem. To facilitate the use of both open and proprietary software, we will introduce Application Registery to enable any requestor to use Golem-ready software. If the software is proprietary, then requestor will be able to use it in a software-as-a-service model. This way Golem will act not only as a market for computing power, but also as a distribution channel for software creators.  
+Many use cases will need proprietary software, either existing or designed specially for Golem. To facilitate the use of both open and proprietary software, we will introduce Application Registery to enable any requestor to use Golem-ready software. If the software is proprietary, then requestor will be able to use it in a software-as-a-service model. This way Golem will act not only as a market for computing power, but also as a distribution channel for software creators.  
 
 
 ### Why price of computing will be lower in Golem Network?

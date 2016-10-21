@@ -7,63 +7,65 @@ Brass Golem is where we are at the moment with our proof-of-concept, in alpha te
 
 List of proposed  functionalities:
 * Basic Task Definition Scheme;
-* Basic Application Registry ;
-* IPFS integration;
+* Basic Application Registry - first version of Ethereum-based Application Registry which allows to save tasks defined with basic task definition scheme;
+* IPFS integration for coordinating task data and content delivery, e.g. deliver files needed to compute a task, deliver the results back to the requester;
 * Docker environment with Golem-provided images for sandboxing the computations;
-* A probabilistic verification system based on the calculation of a fraction of the task on the requestor’s machine;
+* 
+* Local verification: a probabilistic verification system based on the calculation of a fraction of the task on the requestor’s machine;
 * Basic UI and CLI;
 * Basic reputation system; 
-* Implementation of Blender and LuxRender tasks;
+* Implementation of Blender and LuxRender tasks.
 
-Next versions: 
- * [0.3] (https://github.com/imapp-pl/golem/milestones/Brass%200.3) 
- * [0.4] (https://github.com/imapp-pl/golem/milestones/Brass%200.4) 
+Next version: [0.4] (https://github.com/imapp-pl/golem/milestones/Brass%200.4) 
 
 ## [Clay Golem](https://github.com/imapp-pl/golem/milestone/8)
 > There is a chance (...) that a Clay Golem will be possessed by a chaotic evil spirit. If this happens control is lost and the Golem attacks the closest living creature.
 
-Clay Golem is a big leap from the Brass milestone. Clay milestone introduces the Task API and the Application Registry, which together are going to make Golem a multi-purpose, generalized distributed computation solution. Developers now have the means to integrate with Golem. This advance, however, may come at the cost of compromised stability and security, so this version should be considered an experiment for early adopters and tech enthusiasts. Prototype your new ideas and solutions on Clay.
+Clay Golem is a big leap from the Brass milestone. Clay milestone introduces the Task API and the Application Registry, which together are going to make Golem a multi-purpose, generalized distributed computation solution. Developers now have the means to integrate with Golem. This advance, however, may come at the cost of compromised stability and security, so this version should be considered an experiment for early adopters and tech enthusiasts. Prototype your new ideas and solutions on Clay. Clay Golem should be delivered within 15 months after end of crowdfunding period.
 
-* Basic Task API;
-* Initial Transaction Framework Model; 
-* Redundant verification;
-* Basic subtask delegation;
+* Basic Task API: an interface that allows a user to define simple tasks;
+* Initial Transaction Framework Model with hard-coded payments schemes;; 
+* Redundant verification: a verification scheme based on the comparison of redundant computation results;
+* Basic subtask delegation: a mechanism for more fine grained subtasks distribution (e.g. can be used to help with creation of an ad-hoc proxy delegating tasks in a more efficient manner);
+* Basic tutorials for software developers;
 * (+) Support for virtual machines as a sandbox for computation;
-* (+) Set of tutorials for developers;
-* (++) Example task implementations, eg. example machine learning and scientific tasks.
+* (+) Set of extended tutorials for developers explaining how to implement their own tasks for Golem network;
+* (+) Example computational chemistry use case implementation;
+* (++) Example machine learning use case implementation.
 
 
 ## [Stone Golem](https://github.com/imapp-pl/golem/milestone/9)
 > Stone Golems do not revoke their creators control like (...) Clay Golems.
 
-Stone Golem will add more security and stability, but also enhance the functionalities implemented in Clay. An advanced version of the Task API will be introduced. The Application Registry will be complemented by the Certification Mechanism that will create a community-driven trust network for applications. Also, the Transaction Framework will create an environment that will allow Golem to be used in a SaaS model.
+Stone Golem will add more security and stability, but also enhance the functionalities implemented in Clay. An advanced version of the Task API will be introduced. The Application Registry will be complemented by the Certification Mechanism that will create a community-driven trust network for applications. Also, the Transaction Framework will create an environment that will allow Golem to be used in a SaaS model. Clay Golem should be delivered within 24 months after end of crowdfunding period.
 
-* Full Task API;
-* Application Registry;
-* Transaction Framework;
-* Basic Certification support for Software;
-* Support for SaaS;
-* (+) SaaS tasks examples 
-* (++) Golem web client;
-* (+++) Provider dashboard; 
-
+* Full Task API: an interface that allows users to define tasks;
+* Application Registry: where developers publish applications ready to run on Golem;
+* Transaction Framework that allows a choice of remuneration models for task templates;
+* Basic Certification support for Software: a mechanism that allows users to whitelist and blacklist applications, building a decentralized trust network;
+* Support for SaaS: the possibility to add support for proprietary software which can be used in tasks. Payments for task creators should also be implemented in the application;
+* Application Registry and Transaction Framework tutorials for developers;
+* (+) SaaS tasks examples - example use cases that shows developers how to create tasks available in SaaS model;
 
 ## [Iron Golem](https://github.com/imapp-pl/golem/milestone/10)
 > Iron Golems are made of iron and are among the strongest type of Golem. They never revoke the control of the wizard that created them.
 
-Iron is a deeply tested Golem that gives more freedom to developers, allowing them to create applications that use an Internet connection or applications that run outside the sandbox. Of course, the decision to accept higher-risk applications will still belong to the providers renting their compute power. Iron Golem should be robust, highly resistant to attacks, stable and scalable. Iron will also introduce various tools for developers that will make application creation far easier. Finally, the Golem Standard Library will be implemented.
+Iron is a deeply tested Golem that gives more freedom to developers, allowing them to create applications that use an Internet connection or applications that run outside the sandbox. Of course, the decision to accept higher-risk applications will still belong to the providers renting their compute power. Iron Golem should be robust, highly resistant to attacks, stable and scalable. Iron will also introduce various tools for developers that will make application creation far easier. Finally, the Golem Standard Library will be implemented. Assuming that maximum financing will be reached, Iron Golem should be delivered within 48 months after end of crowdfunding period.
 
-* External data link;
-* Host-direct mode
-* Certification support for Environments;
-* Network Status Dashboard;
-* (+) Additional security mechanism;
-* (++) Golem Developer Toolkit;
-* (++) Reputation-system; 
-* (++) Advanced transaction system;
-* (+++) devp2p integrations;
-* (+++) MapReduce and topological sorting of tasks;
-* (+++) Golem Standard Library (Golem STD).
-
+* (+) External data link: enables Golem to use resources and interface with software outside of the Golem network;
+* (+) Host-direct mode: a trusted mode for explicitly whitelisted applications or invulnerable environments, where Golem runs computation outside the Docker/VM;
+* (+) Certification support for Environments: 
+* (+) Network Status Dashboard: public website displaying basic stats about Golem network;
+* (+) Additional security mechanism: tasks that uses public data link or host-direct mode are particularly challenging for security. Additional means may be necessary to make running those tasks safer for providers (eg. central audit oracles, agreements contracts or code-execution observers may be implemented);
+* (+) Golem web client: a web interface for Golem nodes as an alternative to the native GUI / console interface;
+* (++) Golem Developer Toolkit: a set of diagnostic and test tools to make creation process of applications for Golem even easier;
+* (++) Reputation system: reputation protocol that allows the node to effectively supervise network behaviour; 
+* (++) Advanced transaction system: a system that automatically tries to match requestors with providers in a way that is most profitable to all participants;
+* (++) Golem Developer Toolkit tutorial
+* (++) Provider dashboard: providing stats, graphs and more advanced settings management for providers;
+* (+++) devp2p integration: changes in p2p and network protocols using new version of devp2p;
+* (+++) MapReduce and topological sorting of tasks: add the next abstraction layer, allowing users to define more generic tasks that are interdependent;
+* (+++) Golem Standard Library (Golem STD): language agnostic functionality providing access to the low level core components required to interact with Golem from within a programming language. Special attention will be paid to I/O functions exposed to tasks and subtasks related functionalities. Each supported programming language will have bindings to Golem STD. These bindings will serve as means of extending the default standard library of the language in question (custom extensions provided by developers of programming languages will also be possible). With Golem STD an automatic task definition, independent from the operating system, will be possible. Golem STD will allow users to create Golem applications using different programming languages, which shall significantly increase the number of potential use cases and simplify task creation process;
+* (+++) Golem STD tutorial for developers.
 
 
