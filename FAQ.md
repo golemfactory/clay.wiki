@@ -124,7 +124,11 @@ Computations takes place in an isolated environment that doesn’t have access t
 Every new technology is exposed to attacks, especially, new and unpredicted ones. All components of Golem application will be designed to be robust to the attacks. 
 
 Key security elements will be:
-* isolated environments in which computation take place working with least privilege,
+* computation taking place in isolated environments with minimal privileges and lack of external network connectivity,
 * well-known safety cryptography based on elliptic curves,
-* reputation system which allows to detect bad behaving users, 
-* certification scheme, which gives user control over the type of application that are executed on their computers.
+* signed and encrypted messages inside the Golem network ensuring authenticity, which protects against man-in-the-middle attacks and passive data collection.
+* reputation system helping to detect malicious nodes and mitigate them and additionally evaluating metrics to assist in secure, efficient and correct task routing.
+* whitelist and blacklist mechanisms allowing providers to build trust networks and run only applications prepared by trusted developers,
+* together, the application registry and transaction framework mitigates Sybil and whitewashing attacks by providing an incentive to participate, introducing an economic and computational cost to participation, and providing a metric for reputation in order to maintain optimal connectivity
+* the Ethereum integration and transaction framework makes possible custom payment-based security mechanisms, eg. escrows, deposits, insurance and audit proofs
+* security audits will be conducted for every release, performed by external contractors
