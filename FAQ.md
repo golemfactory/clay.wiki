@@ -84,6 +84,33 @@ We are building the transaction framework on top of Ethereum. Ethereum gives us 
 We're using IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
 # Golem business model
+### How will payments work in Golem?
+
+When creating something new and exciting, it’s hard if not impossible to predict all the opportunities which the new artifact will suddenly make possible. Golem is a generalized global supercomputer, and as such, it will no doubt find its niche with vastly varied applications. They might need very diverse remuneration models. We are not able to design a one-size-fits-all payment system for Golem, nor will we attempt to force one upon application authors. 
+When a developer integrates her application with Golem, she has the freedom to decide which transaction model she implements, as long as it is compliant with Golem's Transaction Framework. The Transaction Framework will take the form of a set of requirements to follow; basic requirements may include:
+* Entry in the Application Registry;
+* Use of open source and/or deterministic environment, such as EVM;
+* Community approval or rating of transaction model;
+* Use of GNT for remunerating software and resource providers
+We are building the transaction framework on top of Ethereum. Ethereum gives us expressive power, which is much-needed when implementing advanced, trustless schemes.
+Example transaction framework components:
+* Diverse payout schemes such as nanopayments, batching
+* Off-chain payment channels
+* Custom receipts
+* Payment to software developer
+* Per-unit use of software (per-node, per-hour, etc.)
+
+It is also possible to introduce more sophisticated components into the transaction model design, to meet specific goals not related to payments. For example:
+Requestor escrow for tasks where a higher level of commitment is required (high
+price because of specialized hardware or long running subtasks); the requestor may
+create a two-party escrow account and require providers to take part in it.
+* Provider deposit: the requestor may require to be in control of some amount of
+timelocked GNT.
+* Requestor deposit: the provider may accept tasks only from requestors who are in
+control of some amount of timelocked GNT.
+* Registration of a task as an anchor for a TrueBit-style conflict resolution fallback
+mechanism.
+
 ### What are use cases for Golem?
 
 The first and very illustrative use case of Golem is CGI rendering. Other technically similar to implement use cases are scientific, engineering, statistical and financial tasks which need extensive computing and are (technically) feasible to distribute. Check our [blog post](https://blog.golemproject.net/what-can-golem-do-for-you-503b2449767a) to learn more about potential ideas.  
