@@ -20,7 +20,7 @@
 
       If you want to pass additional parameters, open the windows command prompt and type (f.e.):
 
-      `cd <path to the extracted packaged>`
+      `cd <path to the extracted package>`
 
       `golem -p 52.37.205.43:40102`
 
@@ -28,11 +28,42 @@
 
      In terminal write: 
 
-     `cd <path to the extracted packaged>`
+     `cd <path to the extracted package>`
 
      `sudo ./golem.sh --gui`
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
+
+## Command line interface
+
+   - **On Windows**
+
+      Open the windows command prompt and type:
+
+      `cd <path to the extracted package>`
+
+      `golem --nogui`
+
+      And wait for Golem to start. Then type:
+
+      `cli -i`
+
+      to use the command line interface in interactive mode.
+
+
+   - **On Linux**
+
+     In terminal write: 
+
+     `cd <path to the extracted package>`
+
+      `./golem.sh`
+
+      And wait for Golem to start. Then type:
+
+      `./cli.sh -i`
+
+      to use the command line interface in interactive mode.
 
 # Running from the source
 
