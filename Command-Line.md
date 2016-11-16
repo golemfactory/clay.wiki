@@ -1,0 +1,88 @@
+# Command Line Arguments 
+
+    golemcli.py  
+    positional arguments:
+
+        exit                Exit the interactive shell
+        help                Display this help message
+        account             Display account & financial info
+        envs                Manage environments
+        network             Manage network
+        incomes             Display incomes
+        payments            Display payments
+        res                 Manage resources
+        settings            Manage settings
+        tasks               Manage tasks
+        subtasks            Manage subtasks
+
+    optional arguments:
+        -a ADDRESS, --address ADDRESS 
+                              Golem node's address
+        -p PORT, --port PORT  Golem node's port
+        -i, --interactive     Enter interactive mode
+        -h, --help            Display command's help message
+        --json                Return results in JSON format
+
+## Environments
+
+`envs show [--sort {name|supported|active|performance|description}]` - Show environments
+
+`envs enable <name>` - Enable environment
+
+`envs disable <name>` - Disable environment
+
+`recount <name>` - Recount performance for an environment
+
+## Network
+
+`network status` - Show client status
+
+`network connect <ip> <port>` - Connect to a node 
+
+`network show [--sort {ip|port|id|name}]` - Show connected nodes.
+## Incomes
+
+`incomes [--sort {payer|status|value|block}]` - Show incomes
+
+## Payments
+
+`payments [--sort {subtask|payee|status|value|fee}]` - Show payments
+
+## Resources
+
+`res show` - Show information on used resources
+`res clear {--provider|--requester}` - Clear provider or requestor resources
+
+## Settings
+
+`settings set <key> <value>` - Change setting
+
+`settings show {--basic|--requester|--provider}` - Show current settings
+
+## Tasks
+
+`tasks load <file_name>` - Load a task from file
+
+`tasks pause <task_id>` - Pause a task
+
+`tasks stats` - Show statistics for tasks
+
+`tasks resume <task_id>` - Resume a task
+
+`tasks show [--sort {id|remaining|subtasks|statsus|completion}]` - Show task details
+
+`tasks abort <task_id>` - Abort a task
+
+`tasks subtasks <task_id> [--sort {node|id|remaining|status|completion}]` - Show subtasks
+
+`tasks restart <task_id>` - Restart a task
+
+`tasks delete <task_id>` - Delete a task
+
+## Subtasks
+
+`subtasks restart <subtask_id>`  - Restart a subtask
+
+`subtasks show <subtask_id>` - Show subtask details
+
+
