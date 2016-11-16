@@ -4,6 +4,7 @@ Welcome to the Golem wiki!
 * [[Roadmap]]
 * [[Installation]]
 * [[Testing]]
+* [[Command Line Interface]]
 * [[FAQ]]
 * [[Use cases]]
   - [[Blender]]
