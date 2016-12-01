@@ -72,7 +72,7 @@
 Clone the repo and fetch the git submodules (currently one at `golem/ethereum/contracts`).
 
 ```
-git clone git@github.com:imapp-pl/golem.git
+git clone git@github.com:golemfactory/golem.git
 git submodule update --init
 ```
 
@@ -116,7 +116,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
     - `unzip <free_image_archive>`
     - `cd FreeImage`
     - `make`
-      - in case of error: `error: invalid character ' ' in raw string delimiter` apply patch `gcc.patch` available [here](https://github.com/imapp-pl/golem/wiki/freeimage/gcc.patch)
+      - in case of error: `error: invalid character ' ' in raw string delimiter` apply patch `gcc.patch` available [here](https://github.com/golemfactory/golem/wiki/freeimage/gcc.patch)
     - `sudo make install`
     - `make clean`
 2. Build taskcollector:
@@ -206,7 +206,7 @@ To run unittest run:
 `python setup.py test`
 
 To run more complicated test with imunes follow instruction from 
-[here](https://github.com/imapp-pl/golem/wiki/Testing-with-IMUNES).
+[here](https://github.com/golemfactory/golem/wiki/Testing-with-IMUNES).
 
 
 # Packaging
