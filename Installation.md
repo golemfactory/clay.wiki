@@ -72,7 +72,7 @@
 Clone the repo and fetch the git submodules (currently one at `golem/ethereum/contracts`).
 
 ```
-git clone git@github.com:golemfactory/golem.git
+git clone https://github.com/golemfactory/golem.git
 git submodule update --init
 ```
 
