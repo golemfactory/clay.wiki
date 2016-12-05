@@ -90,6 +90,10 @@ Install and run the IPFS daemon as [[instructed|https://ipfs.io/docs/install/]]
 
 Don't forget to keep the daemon up and running while using Golem.
 
+### Geth
+
+[Geth](https://github.com/ethereum/go-ethereum/releases) binary needs to be in your $PATH. Alpha version of Golem uses private network with custom genesis block, so you don't need yet to synchronize mainnet to run Golem.
+
 ## System setup
 
 ### Ubuntu
