@@ -8,7 +8,7 @@
     
     [[windows package|https://www.dropbox.com/s/5t6c3qwarddmymc/golem-win32-0.2.X.zip?dl=0]]
 
-    [[linux package|https://www.dropbox.com/s/rwakk9d2tay3cob/golem-linux.zip?dl=0]]
+    [[linux package|https://www.dropbox.com/s/2nn5lg7x0c3q23z/golem-linux.zip?dl=0]]
 
 3. Extract golem package.  
 
