@@ -3,7 +3,7 @@
 1. Install Docker
 
    Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
-   Install [docker-machine](https://docs.docker.com/machine/) and within it (`eval "$(docker-machine env default)"`) [build docker images](https://github.com/golemfactory/golem/wiki/Computing-Tasks-in-Docker#how-to-build-required-docker-images).
+   Install [docker-machine](https://docs.docker.com/machine/)
 
 2. Download the latest Golem package for your operating system from Dropbox
     
@@ -170,6 +170,7 @@ Successfully installed OpenEXR-1.2.0 Pillow-3.0.0 PyOpenSSL-16.1.0 PyYAML-3.12 T
    ```
 
 5. Run `setup.py`
+    setup docker-machine (`eval "$(docker-machine env default)"`)
 
    ```
    (golem-env)$ python setup.py develop
