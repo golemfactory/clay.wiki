@@ -3,7 +3,6 @@
 1. Install Docker
 
    Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
-   Install [docker-machine](https://docs.docker.com/machine/)
 
 2. Download the latest Golem package for your operating system from Dropbox
     
