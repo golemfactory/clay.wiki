@@ -19,18 +19,19 @@
       **Double-click the `golem.cmd` file.**
 
       If you want to pass additional parameters, open the windows command prompt and type (f.e.):
-
-      `cd <path to the extracted package>`
-
-      `golem -p 52.37.205.43:40102`
+      ```
+      cd <path to the extracted package>
+      golem -p 52.37.205.43:40102
+      ```
 
    - **On Linux**
 
      In terminal write: 
 
-     `cd <path to the extracted package>`
-
-     `sudo ./golem.sh --gui`
+     ```
+     cd <path to the extracted package>
+     sudo ./golem.sh --gui
+     ```
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
 
@@ -39,14 +40,16 @@
    - **On Windows**
 
       Open the windows command prompt and type:
-
-      `cd <path to the extracted package>`
-
-      `golem --nogui`
+      ```
+      cd <path to the extracted package>
+      golem --nogui
+      ```
 
       And wait for Golem to start. Then type:
 
-      `cli -i`
+      ```
+      cli -i
+      ```
 
       to use the command line interface in interactive mode.
 
@@ -55,13 +58,16 @@
 
      In terminal write: 
 
-     `cd <path to the extracted package>`
-
-      `./golem.sh`
+      ```
+      cd <path to the extracted package>
+      ./golem.sh
+      ```
 
       And wait for Golem to start. Then type:
 
-      `./cli.sh -i`
+      ```
+      ./cli.sh -i
+      ```
 
       to use the command line interface in interactive mode.
 
@@ -106,7 +112,7 @@ Don't forget to keep the daemon up and running while using Golem.
   - `pip install certifi devp2p cbor2 dill base58 multihash ovh weakreflist`
 
 4. To run tests install additional libraries:
-  - `sudo apt-get install libyaml-dev`
+  - `sudo apt-get install libyaml-dev pytest mock`
 
 If you run into import problems, e.g. `ImportError: cannot import name keccak`, run:
   - `sudo apt-get remove python-crypto`
@@ -189,17 +195,32 @@ Useful links:
 
 ### Windows
 
-Some precompiled Python packages (for example PyQt4, OpenEXR) can be downloaded from [[this site|http://www.lfd.uci.edu/~gohlke/pythonlibs/]]. You'll also need to install `OpenSSL` dll's, `pycryptodome` requires them.
+Please note that these instructions are for the **32-bit** version of [Python 2.7](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi).
 
-Install also ethash manually:
-```
-pip install https://github.com/chfast/ethash/releases/download/v23.1/pyethash-0.1.28-cp27-none-win32.whl
+1. OpenSSL libraries (32-bit)
+
+  - Download and extract [OpenSSL libraries](https://indy.fulgan.com/SSL/openssl-1.0.2j-i386-win32.zip) to a known location, e.g. `C:\OpenSSL`.
+  - Prepend `C:\OpenSSL` to your `PATH` environment variable. You will have to restart your running command line windows for this change to take effect.
+
+
+2. Python packages
+
+  - Download and execute the installer for [pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/pywin32-220.win32-py2.7.exe/download).
+  - Using command line, go to Golem's project directory and type:
+
+  ```
+pip install https://github.com/golemfactory/golem/wiki/wheels/PyQt4-4.11.4-cp27-none-win32.whl
+pip install https://github.com/golemfactory/golem/wiki/wheels/OpenEXR-1.2.0-cp27-none-win32.whl
+pip install https://github.com/golemfactory/golem/wiki/wheels/pyethash-0.1.23-cp27-cp27m-win32.whl
+pip install https://github.com/golemfactory/golem/wiki/wheels/secp256k1-0.13.2-cp27-cp27m-win32.whl
+
+pip install -r requirements.txt
 ```
 
 **Build taskcollector**
 
 1. Open project in VisualStudio:
-  - If you don't have installed VS download it for free from [[this site|https://www.visualstudio.com/pl-pl/products/visual-studio-express-vs.aspx]]
+  - If you don't have installed VS download it for free from [[this site|https://www.visualstudio.com/vs/visual-studio-express/]]
 2. Open `taskcollector.sln`
 3. Set build type as _Release_
   - In case of error `Error MSB8020 The build tools for v120 (Platform Toolset = 'v120') cannot be found. To build using the v120 build tools, please install v120 build tools.` right click on solution and in _General_ change _Platform Toolset_ to **Visual Studio 2015 (v140)**
@@ -208,12 +229,32 @@ __NOTE__ use 32bit libraries
 4. Build the project
 
 ## Running
-To run the project go into `gnr` directory and run
-`python main.py`
 
-To run unittest run:
+1. Setup:
 
-`python setup.py test`
+  On **Windows**, run the command line as Administrator and type:
+
+  `python setup.py develop`
+
+  On **Linux**, type in terminal:
+
+  `sudo python setup.py develop`
+
+2. Executing Golem does not require elevated privileges and can be simply done by typing:
+
+  `golemapp`
+
+  or:
+
+  `python golemapp.py`
+
+3. Unit tests require additional packages:
+
+  `pip install pytest mock`
+
+  To run the tests:
+
+  `python setup.py test`
 
 To run more complicated test with imunes follow instruction from 
 [here](https://github.com/golemfactory/golem/wiki/Testing-with-IMUNES).
