@@ -8,7 +8,7 @@
 
    Please use the [Docker Toolbox](https://docs.docker.com/toolbox/overview/) installer to install Docker.
 
-   If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line as Administrator and run the following command:
+   If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line **as Administrator** and run the following command:
 
    `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
 
@@ -92,29 +92,27 @@ git submodule update --init
 
 ## Prerequisites
 
-### Docker
+1. **Docker**
 
-Follow the official Docker installation guide for your [[operating system|https://docs.docker.com/engine/installation/]]
+  Follow the official Docker installation guide for your [[operating system|https://docs.docker.com/engine/installation/]]
 
-If you're not on Linux, you might prefer to run Golem in a Docker Quickstart Terminal.
-
-- **Note for Windows users**
+  **Note for Windows users**
 
   Please use the [Docker Toolbox](https://docs.docker.com/toolbox/overview/) installer to install Docker.
 
-  If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line as Administrator and run the following command:
+  If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line **as Administrator** and run the following command:
 
   `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
 
-### IPFS
+2. **IPFS**
 
-Install and run the IPFS daemon as [[instructed|https://ipfs.io/docs/install/]]
+  Install and run the IPFS daemon as [[instructed|https://ipfs.io/docs/install/]]
 
-Don't forget to keep the daemon up and running while using Golem.
+  Don't forget to keep the daemon up and running while using Golem.
 
-### Geth
+3. **Geth**
 
-[Geth](https://github.com/ethereum/go-ethereum/releases) binary needs to be in your $PATH. Alpha version of Golem uses private network with custom genesis block, so you don't need yet to synchronize mainnet to run Golem.
+  [Geth](https://github.com/ethereum/go-ethereum/releases) binary needs to be in your $PATH. Alpha version of Golem uses private network with custom genesis block, so you don't need yet to synchronize mainnet to run Golem.
 
 ## System setup
 
@@ -264,6 +262,8 @@ __NOTE__ use 32bit libraries
   or:
 
   `python golemapp.py`
+
+  On **Windows**, run the foregoing commands in **Docker Quickstart Terminal**.
 
 3. Unit tests require additional packages:
 
