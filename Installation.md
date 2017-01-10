@@ -4,15 +4,23 @@
 
    Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
 
+   **Note for Windows users**
+
+   Please use the [Docker Toolbox](https://docs.docker.com/toolbox/overview/) installer to install Docker.
+
+   If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line as Administrator and run the following command:
+
+   `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
+
 2. Download the latest Golem package for your operating system from Dropbox
     
     [[windows package|https://www.dropbox.com/s/5t6c3qwarddmymc/golem-win32-0.2.X.zip?dl=0]]
 
     [[linux package|https://www.dropbox.com/s/2nn5lg7x0c3q23z/golem-linux.zip?dl=0]]
 
-3. Extract golem package.  
+3. Extract the golem package.  
 
-4. In terminal, go to the package directory and run application. The runner script may do some additional work on the first run. This process should take up to few minutes.
+4. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
 
    - **On Windows**
 
@@ -45,7 +53,7 @@
       golem --nogui
       ```
 
-      And wait for Golem to start. Then type:
+      And wait for Golem to start. Then type (in another console window):
 
       ```
       cli -i
@@ -63,7 +71,7 @@
       ./golem.sh
       ```
 
-      And wait for Golem to start. Then type:
+      And wait for Golem to start. Then type (in another terminal):
 
       ```
       ./cli.sh -i
@@ -89,6 +97,14 @@ git submodule update --init
 Follow the official Docker installation guide for your [[operating system|https://docs.docker.com/engine/installation/]]
 
 If you're not on Linux, you might prefer to run Golem in a Docker Quickstart Terminal.
+
+- **Note for Windows users**
+
+  Please use the [Docker Toolbox](https://docs.docker.com/toolbox/overview/) installer to install Docker.
+
+  If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line as Administrator and run the following command:
+
+  `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
 
 ### IPFS
 
