@@ -136,11 +136,10 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 
 1. Install FreeImage (version 3.17.0 or newer):
   - from source:
-    - download source code from [[this site|http://freeimage.sourceforge.net/download.html]]
+    - download source code from [[this site|http://golem.network/FreeImage.zip]]
     - `unzip <free_image_archive>`
     - `cd FreeImage`
     - `make`
-      - in case of error: `error: invalid character ' ' in raw string delimiter` apply patch `gcc.patch` available [here](https://github.com/golemfactory/golem/wiki/freeimage/gcc.patch)
     - `sudo make install`
     - `make clean`
 2. Build taskcollector:
