@@ -143,7 +143,7 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
     - `sudo make install`
     - `make clean`
 2. Build taskcollector:
-  - `cd $GOLEM/gnr/taskcollector`
+  - `cd $GOLEM/apps/rendering/resources/taskcollector`
   - `make`
 
 ### Ubuntu: Alternative method using virtualenv
@@ -238,7 +238,7 @@ pip install -r requirements.txt
 2. Open `taskcollector.sln`
 3. Set build type as _Release_
   - In case of error `Error MSB8020 The build tools for v120 (Platform Toolset = 'v120') cannot be found. To build using the v120 build tools, please install v120 build tools.` right click on solution and in _General_ change _Platform Toolset_ to **Visual Studio 2015 (v140)**
-  - In case of error `Error LNK1181 cannot open input file '\FreeImage.lib` download package from [[this site|https://sourceforge.net/projects/freeimage/files/Binary%20Distribution/3.17.0/FreeImage3170Win32Win64.zip/download?use_mirror=vorboss]] and extract `FreeImage.lib` to `$GOLEM\gnr\taskcollector\FreeImage\Release` and `FreeImage.dll` to the `$GOLEM\gnr\taskcollector\Release` folder.
+  - In case of error `Error LNK1181 cannot open input file '\FreeImage.lib` download package from [[this site|https://sourceforge.net/projects/freeimage/files/Binary%20Distribution/3.17.0/FreeImage3170Win32Win64.zip/download?use_mirror=vorboss]] and extract `FreeImage.lib` to `$GOLEM\apps\rendering\resources\taskcollector\FreeImage\Release` and `FreeImage.dll` to the `$GOLEM\apps\rendering\resources\taskcollector\Release` folder.
 __NOTE__ use 32bit libraries
 4. Build the project
 
