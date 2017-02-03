@@ -121,9 +121,8 @@ git submodule update --init
 **Dependencies**
 
 1. Install additional libraries: 
-  - `sudo apt-get install python-dev python-qt4 pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil`
-  - `pip install service-identity zope.interface websocket-client openexr`
-  - `pip install certifi devp2p cbor2 dill base58 multihash ovh weakreflist`
+  - `sudo apt-get install openssl python-dev python-qt4 pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil build-essential`
+  - `pip install service-identity zope.interface websocket-client openexr certifi devp2p cbor2 dill base58 multihash ovh weakreflist`
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev pytest mock`
