@@ -83,11 +83,10 @@
 
 ## Getting the code
 
-Clone the repo and fetch the git submodules (currently one at `golem/ethereum/contracts`).
+Clone the repo
 
 ```
 git clone https://github.com/golemfactory/golem.git
-git submodule update --init
 ```
 
 ## Prerequisites
