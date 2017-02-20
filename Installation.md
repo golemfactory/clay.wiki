@@ -43,6 +43,10 @@
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
 
+## Application usage
+
+You can read short application description and testing instruction [here](https://github.com/golemfactory/golem/wiki/Testing).
+
 ## Command line interface
 
    - **On Windows**
