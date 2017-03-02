@@ -124,7 +124,7 @@ git clone https://github.com/golemfactory/golem.git
 **Dependencies**
 
 1. Install additional libraries: 
-  - `sudo apt-get install openssl python-dev python-qt4 pyqt4-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil build-essential python-pip`
+  - `sudo apt-get install openssl python-dev python-pyqt5 qt5-default libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil build-essential python-pip`
   - `pip install service-identity zope.interface websocket-client openexr certifi devp2p cbor2 dill base58 multihash ovh weakreflist`
 
 4. To run tests install additional libraries:
@@ -177,21 +177,19 @@ Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.o
    ```
 Successfully installed OpenEXR-1.2.0 Pillow-3.0.0 PyOpenSSL-16.1.0 PyYAML-3.12 Twisted-16.4.0 appdirs-1.4.0 autobahn-0.16.0 base58-0.2.3 bitcoin-1.1.42 cbor2-3.0.1 certifi-2016.8.31 cffi-1.8.2 click-6.6 coverage-4.2 cryptography-1.5 devp2p-0.8.0 dill-0.2.5 docker-py-1.7.2 enum34-1.1.6 ethereum-1.5.2 ethereum-client-utils-0.3.2 ethereum-rpc-client-0.4.4 gevent-1.1.2 greenlet-0.4.10 idna-2.1 ipaddress-1.0.16 ipfs-api-0.2.3 jsonpickle-0.9.3 multihash-0.1.1 ndg-httpsclient-0.4.2 netifaces-0.10.4 ovh-0.4.5 pbkdf2-1.3 peewee-2.8.3 pluggy-0.3.1 psutil-4.3.1 py-1.4.31 pyasn1-0.1.9 pycparser-2.14 pycryptodome-3.4 pyelliptic-1.5.7 pyethash-0.1.27 pysha3-0.3 pystun-0.1.0 pyvbox-1.0.0 qt4reactor-1.6 repoze.lru-0.6 requests-2.8.1 rlp-0.4.6 scrypt-0.7.1 secp256k1-0.12.1 six-1.10.0 tinyrpc-0.5 tox-2.3.1 txaio-2.5.1 virtualenv-15.0.3 weakreflist-0.3.1 websocket-client-0.37.0 zope.interface-4.3.2
    ```
-4. Install Qt4 bindings for Python
+4. Install Qt5 bindings for Python
 
-   `PyQt4` cannot be installed with `pip`. What we can do is to install the bindings (and `sip`) 
+   `PyQt5` cannot be installed with `pip`. What we can do is to install the bindings (and `sip`) 
    system-wide and create links from the virtual env:
 
    ```
-   sudo apt-get install python-qt4
-   ln -s /usr/lib/python2.7/dist-packages/PyQt4/ ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
+   sudo apt-get install python-pyqt5
+   ln -s /usr/lib/python2.7/dist-packages/PyQt5/ ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
    ln -s /usr/lib/python2.7/dist-packages/sip.so ~/.virtualenvs/golem-env/lib/python2.7/site-packages/ 
    ln -s /usr/lib/python2.7/dist-packages/sip.x86_64-linux-gnu.so ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
    ```
 
 5. Run `setup.py`
-    setup docker-machine (`eval "$(docker-machine env default)"`)
-
    ```
    (golem-env)$ python setup.py develop
    ```
@@ -224,7 +222,8 @@ Please note that these instructions are for the **32-bit** version of [Python 2.
   - Using command line, go to Golem's project directory and type:
 
   ```
-pip install https://github.com/golemfactory/golem/wiki/wheels/PyQt4-4.11.4-cp27-none-win32.whl
+pip install https://github.com/golemfactory/golem/wiki/wheels/sip-4.19-cp27-cp27m-win32.whl
+pip install https://github.com/golemfactory/golem/wiki/wheels/PyQt5-5.7.1-cp27-cp27m-win32.whl
 pip install https://github.com/golemfactory/golem/wiki/wheels/OpenEXR-1.2.0-cp27-none-win32.whl
 pip install https://github.com/golemfactory/golem/wiki/wheels/pyethash-0.1.23-cp27-cp27m-win32.whl
 pip install https://github.com/golemfactory/golem/wiki/wheels/secp256k1-0.13.2-cp27-cp27m-win32.whl
