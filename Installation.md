@@ -124,7 +124,7 @@ git clone https://github.com/golemfactory/golem.git
 **Dependencies**
 
 1. Install additional libraries: 
-  - `sudo apt-get install openssl python-dev python-pyqt5 qt5-default libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil build-essential python-pip`
+  - `sudo apt-get install openssl python-dev python-pyqt5 qt5-default pyqt5-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil build-essential python-pip`
   - `pip install service-identity zope.interface websocket-client openexr certifi devp2p cbor2 dill base58 multihash ovh weakreflist`
 
 4. To run tests install additional libraries:
