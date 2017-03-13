@@ -183,9 +183,8 @@ Successfully installed OpenEXR-1.2.0 Pillow-3.0.0 PyOpenSSL-16.1.0 PyYAML-3.12 T
    system-wide and create links from the virtual env:
 
    ```
-   sudo apt-get install python-pyqt5
+   sudo apt-get install python-pyqt5 qt5-default pyqt5-dev-tools
    ln -s /usr/lib/python2.7/dist-packages/PyQt5/ ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
-   ln -s /usr/lib/python2.7/dist-packages/sip.so ~/.virtualenvs/golem-env/lib/python2.7/site-packages/ 
    ln -s /usr/lib/python2.7/dist-packages/sip.x86_64-linux-gnu.so ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
    ```
 
