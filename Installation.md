@@ -297,6 +297,8 @@ Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts
 
 
 ## Known seeds: 
+     181.88.176.28:40102
+
    - 94.23.17.170:40102
    - 52.40.149.71:40102
    - 52.40.149.24:40102
