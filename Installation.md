@@ -40,6 +40,8 @@
      cd <path to the extracted package>
      sudo ./golem.sh --gui
      ```
+    
+     * put in the seed address from bottom of the page and please wait a while that it syncs and connects to other golem nodes *
 
      _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
 
