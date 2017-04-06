@@ -1,5 +1,8 @@
 # WorkInProgress
 
+It helps to put extracted contents of this dir to shared folder of your virtual machine.
+https://drive.google.com/drive/folders/0B0YJ4lLHU6wWX3lnQk1UMER3ME0?usp=sharing
+
 1. Install python2.7 32bit (remember to check "Add python.exe to Path")
 1. Install VirtualBox with python bindings
 1. Install innosetup
