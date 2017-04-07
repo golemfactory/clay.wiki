@@ -14,14 +14,14 @@ In VM settings/BIOS enable VT-X/AMD-v. It's required by docker. In `vmplayer` `E
 1. Install `VCforPython27`
 1. Install `DockerToolbox`
 1. Install `vc_redist86.exe` (**v2013** :bangbang:)
-1. Restart OS
+1. ~~Restart OS~~
 1. Run `cd %VBOX_MSI_INSTALL_PATH%\sdk\install` and `python vboxapisetup.py install` in administrator CMD (Start > "CMD" Ctr-Shift-Enter)
 1. Verify that everything worked well by running (in CMD or PowerShell) `python -c "import vboxapi"`
 1. Clone golem to `C:\golem`
 1. `    cd C:\golem`
     `pip install -r requirements-winpackager.txt`
-1. Add `C:\Python27\Lib\site-packages\PyQt5` to system PATH
-1. Restart OS
+1. ~~Add `C:\Python27\Lib\site-packages\PyQt5` to system PATH~~
+1. ~~Restart OS~~
 1. Populate `golem\Installer\Installer_Win\deps` from `deps` archive mentioned in the beginning
 1. As a temporary fix for conflicting rlp versions run `pip install web3==3.8.0`
 1. ~~Start `Docker`. Running `docker-machine env` might help. It should suggest how to setup your env~~
