@@ -1,9 +1,12 @@
-# WorkInProgress
+# Preparation
 
 It helps to put extracted contents of this dir to shared folder of your virtual machine.
-https://drive.google.com/drive/folders/0B0YJ4lLHU6wWX3lnQk1UMER3ME0?usp=sharing
+https://drive.google.com/open?id=0B0YJ4lLHU6wWLW9uN3p6NzQzRGs
+It contains all installers and populated deps directory.
 
 In VM settings/BIOS enable VT-X/AMD-v. It's required by docker. In `vmplayer` `Edit virtual machine settings > Processors > Virtualize VT-x/EPT or AMD-V/RVI`
+
+# Packaging steps
 
 1. Install `python2.7` **32bit** (remember to check "Add python.exe to Path")
 1. Install `VirtualBox` **with** python bindings
