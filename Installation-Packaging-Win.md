@@ -24,3 +24,4 @@ In VM settings/BIOS enable VT-X/AMD-v. It's required by docker. In `vmplayer` `E
 1. ~~Start `Docker`. Running `docker-machine env` might help. It should suggest how to setup your env~~
 1. Run `golem\Installer\Installer_Win\install_script.iss` in innosetup
 1. `Build > Compile`. If you get `No files found matching "C:\golem\dist\"` try running `python setup.py pyinstaller` in golem dir.
+1. Your `setup.exe` should be ready in `golem\Installer\Installer_Win\`
