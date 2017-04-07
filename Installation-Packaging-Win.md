@@ -1,6 +1,6 @@
 # Preparation
 
-It helps to put extracted contents of this dir to shared folder of your virtual machine.
+It helps to put extracted contents of this dir to shared folder of your virtual machine/MS Windows OS.
 https://drive.google.com/open?id=0B0YJ4lLHU6wWLW9uN3p6NzQzRGs
 It contains all installers and populated deps directory.
 
