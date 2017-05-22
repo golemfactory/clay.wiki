@@ -248,6 +248,10 @@ __NOTE__ use 32bit libraries
 
   `sudo python setup.py develop`
 
+  In case of **macOS**, run:
+  
+  `python setup.py develop`
+
 2. Executing Golem does not require elevated privileges and can be simply done by typing:
 
   `golemapp`
@@ -260,7 +264,7 @@ __NOTE__ use 32bit libraries
 
 3. Unit tests require additional packages:
 
-  `pip install pytest mock`
+  `pip install -r requirements-test.txt`
 
   To run the tests:
 
@@ -274,25 +278,20 @@ To run more complicated test with imunes follow instruction from
 
 ## Building
 
-If you want to create a stand-alone Golem executable package, you may do so for (64-bit) Linux and Windows. 
+If you want to create a stand-alone executable package, you may do so for (64-bit) Linux, Windows and macOS. 
 
-Make sure that you have the `cx_Freeze>=5.0` python module installed. If not, download and extract sources [[from here|https://bitbucket.org/anthony_tuininga/cx_freeze/downloads]] and run
+For windows, install the requirements using `pip install -r requirements-winpackager.txt`. For other systems, make sure you have installed the `pyinstaller` python module.
+
+To build the package, run:
+
    ```
-   sudo python setup.py install
+   python setup.py pyinstaller
    ```
 
-To build the executable, simply run 
-   ```
-   python setup.py pack
-   ```
-A `golem-[platform].zip` package will be created in `$GOLEM/build`.
-
-Take a look at the contents of `$GOLEM/scripts/packaging/runner`. Helper scripts located there start and configure the package on the first run.
-
+The output file and executables will be located in `$GOLEM/dist`.
 
 ## Known seeds: 
-     181.88.176.28:40102
-
-   - 94.23.17.170:40102
-   - 52.40.149.71:40102
-   - 52.40.149.24:40102
+   - 188.165.227.180:40102
+   - 188.165.227.180:40104
+   - 94.23.196.166:40102
+   - 94.23.196.166:40104
