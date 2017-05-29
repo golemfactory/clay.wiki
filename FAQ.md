@@ -12,7 +12,7 @@ The short answer is that Golem can be used (and should be used) by everyone who 
 
 The long answer is that how you use Golem depends on what you use your computer for.
 
-If you are an average user, you are probably a provider only. Golem gives yours computer work to do when it is not used and you earn money this way. The money comes from requestors, paying providers for using their machines.
+If you are an average user, you are probably a provider only. Golem gives your computer work to do when it is not used and you earn money this way. The money comes from requestors, paying providers for using their machines.
 
 If for any purpose you need more computing time than you have on your machine - because you are CGI professional, scientist, financial market tycoon, cryptocurrency miner or anyone else fitting in the wide range of Golem’s use cases - then you use Golem as the requestor. You submit your task to the network, you get it done and you pay the providers for theirs machines time. Additionally, if the task you want to perform needs proprietary software - you can get it through the store.
 
