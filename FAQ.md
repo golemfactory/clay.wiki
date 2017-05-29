@@ -14,9 +14,9 @@ The long answer is that how you use Golem depends on what you use your computer 
 
 If you are an average user, you are probably a provider only. Golem gives your computer work to do when it is not used and you earn money this way. The money comes from requestors, paying providers for using their machines.
 
-If for any purpose you need more computing time than you have on your machine - because you are CGI professional, scientist, financial market tycoon, cryptocurrency miner or anyone else fitting in the wide range of Golem’s use cases - then you use Golem as the requestor. You submit your task to the network, you get it done and you pay the providers for theirs machines time. Additionally, if the task you want to perform needs proprietary software - you can get it through the store.
+If for any purpose you need more computing time than you have on your machine - because you are CGI professional, scientist, financial market tycoon, cryptocurrency miner or anyone else fitting in the wide range of Golem’s use cases - then you use Golem as the requestor. You submit your task to the network, you get it done and you pay the providers for their machines' time. Additionally, if the task you want to perform needs proprietary software - you can get it through the store.
 
-And if you are owner of open source or proprietary software (like rendering engine, analytical packages, trading robots, specialised scientific packages, Dapp), you may want to use Golem as a distribution channel and (if you opt to charge for use) as a marketplace. 
+And if you are an owner of open source or proprietary software (like rendering engine, analytical packages, trading robots, specialised scientific packages, Dapp), you may want to use Golem as a distribution channel and (if you opt to charge for use) as a marketplace. 
 
 
 ### What is the state of the project and the way ahead?
