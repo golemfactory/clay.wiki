@@ -108,7 +108,12 @@ git clone https://github.com/golemfactory/golem.git
 
 2. **Geth**
 
-  [Geth](https://github.com/ethereum/go-ethereum/releases) binary needs to be in your $PATH. Alpha version of Golem uses private network with custom genesis block, so you don't need yet to synchronize mainnet to run Golem.
+  [Geth](https://github.com/ethereum/go-ethereum/releases) binary needs to be in your $PATH. Alpha version of Golem uses Rinkeby test network.
+
+3. **HyperG**
+
+[HyperG](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases) is a tool we are currently using to send large files. Download version for your platform and place it into your $PATH.
+
 
 ## System setup
 
