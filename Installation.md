@@ -35,7 +35,7 @@
 
      ```
      cd <path to the extracted package>
-     sudo ./golem.sh --gui
+     sudo ./golemapp
      ```
     
      * put in the seed address from bottom of the page and please wait a while that it syncs and connects to other golem nodes *
@@ -71,13 +71,13 @@ You can read short application description and testing instruction [here](https:
 
       ```
       cd <path to the extracted package>
-      ./golem.sh
+      ./golemapp --nogui
       ```
 
       And wait for Golem to start. Then type (in another terminal):
 
       ```
-      ./cli.sh -i
+      ./golemcli -i
       ```
 
       to use the command line interface in interactive mode.
