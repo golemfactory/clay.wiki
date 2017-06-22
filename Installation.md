@@ -26,7 +26,7 @@
       If you want to pass additional parameters, open the windows command prompt and type (f.e.):
       ```
       cd <path to the extracted package>
-      golem -p 52.37.205.43:40102
+      golemapp -p 52.37.205.43:40102
       ```
 
    - **On Linux**
@@ -53,13 +53,13 @@ You can read short application description and testing instruction [here](https:
       Open the windows command prompt and type:
       ```
       cd <path to the extracted package>
-      golem --nogui
+      golemapp --nogui
       ```
 
       And wait for Golem to start. Then type (in another console window):
 
       ```
-      cli -i
+      golemcli -i
       ```
 
       to use the command line interface in interactive mode.
