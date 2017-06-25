@@ -40,6 +40,9 @@
 `network connect <ip> <port>` - Connect to a node 
 
 `network show [--sort {ip|port|id|name}]` - Show connected nodes.
+
+`network dht [--sort {ip|port|id|name}]` - Show known nodes.
+
 ## Incomes
 
 `incomes [--sort {payer|status|value|block}]` - Show incomes
@@ -51,6 +54,7 @@
 ## Resources
 
 `res show` - Show information on used resources
+
 `res clear {--provider|--requester}` - Clear provider or requestor resources
 
 ## Settings
