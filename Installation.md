@@ -1,6 +1,6 @@
 # Running from package
 
-1. Install Docker
+1. **Docker**
 
    Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
 
@@ -12,11 +12,11 @@
 
    `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
 
-2. Install `geth`. 
+2. **Geth**. 
 
     Follow the official [[installation instructions|https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum]].
 
-3. Install `hyperg`.
+3. **HyperG**.
 
    - download the [latest pre-release](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases),
    - extract the downloaded archive
