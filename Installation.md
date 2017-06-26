@@ -12,12 +12,16 @@
 
    `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
 
-2. Download the latest Golem package for your operating system:
+2. Install `geth`. 
+
+    Follow the official [[installation instructions|https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum]].
+
+3. Download the latest Golem package for your operating system:
     [[Releases|https://github.com/golemfactory/golem/releases]]
 
-3. Extract the golem package.  
+4. Extract the golem package.  
 
-4. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
+5. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
 
    - **On Windows**
 
