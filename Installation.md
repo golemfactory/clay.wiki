@@ -16,12 +16,20 @@
 
     Follow the official [[installation instructions|https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum]].
 
-3. Download the latest Golem package for your operating system:
+3. Install `hyperg`.
+
+   - download the [latest pre-release](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases),
+   - extract the downloaded archive
+   - put the extracted archive's location on system `PATH` ([guide](https://www.java.com/en/download/help/path.xml))
+
+   For the `PATH` changes to take effect, you may need to open a new terminal / command line window.
+
+4. Download the latest Golem package for your operating system:
     [[Releases|https://github.com/golemfactory/golem/releases]]
 
-4. Extract the golem package.  
+5. Extract the golem package.  
 
-5. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
+6. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
 
    - **On Windows**
 
