@@ -1,4 +1,4 @@
-# Running from package
+# Dependencies
 
 1. **Docker**
 
@@ -14,22 +14,26 @@
 
 2. **Geth**. 
 
-    Follow the official [[installation instructions|https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum]].
+    To install the Ethereum client, follow the official [[installation instructions|https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum]].
 
 3. **HyperG**.
+
+   HyperG is a tool we are currently using to send large files.
 
    - download the [latest pre-release](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases),
    - extract the downloaded archive
    - put the extracted archive's location on system `PATH` ([guide](https://www.java.com/en/download/help/path.xml))
 
-   For the `PATH` changes to take effect, you may need to open a new terminal / command line window.
+   For `PATH` changes to take effect, you may need to open a new terminal / command line window.
 
-4. Download the latest Golem package for your operating system:
+# Running from package
+
+1. Download the latest Golem package for your operating system:
     [[Releases|https://github.com/golemfactory/golem/releases]]
 
-5. Extract the golem package.  
+2. Extract the golem package.  
 
-6. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
+3. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
 
    - **On Windows**
 
@@ -103,29 +107,6 @@ Clone the repo
 ```
 git clone https://github.com/golemfactory/golem.git
 ```
-
-## Prerequisites
-
-1. **Docker**
-
-  Follow the official Docker installation guide for your [[operating system|https://docs.docker.com/engine/installation/]]
-
-  **Note for Windows users**
-
-  Please use the [Docker Toolbox](https://docs.docker.com/toolbox/overview/) installer to install Docker.
-
-  If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line **as Administrator** and run the following command:
-
-  `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
-
-2. **Geth**
-
-  [Geth](https://github.com/ethereum/go-ethereum/releases) binary needs to be in your $PATH. Alpha version of Golem uses Rinkeby test network.
-
-3. **HyperG**
-
-[HyperG](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases) is a tool we are currently using to send large files. Download version for your platform and place it into your $PATH.
-
 
 ## System setup
 
