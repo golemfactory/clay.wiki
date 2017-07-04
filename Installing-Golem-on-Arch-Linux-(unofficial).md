@@ -8,10 +8,12 @@ You have been warned. Proceed on your own risk.
 # Installing through virtualenv
 
 ## Prerequisites
-I assume that you have installed the `base-devel` group. 
+I assume that you have installed the `base-devel` group. We'll use a system-wide PyQt5 version. We need both `python2-pyqt5` and `python-pyqt5` since the install scripts have `pyrcc5` hardcoded (see issue #1201).
 ```
-pacman -S python2-virtualenv openexr openssl-1.0
+pacman -S python2-virtualenv openexr openssl-1.0 freeimage python2-pyqt5 python-pyqt5
 ```
+Besides, setup Docker: https://wiki.archlinux.org/index.php/Docker
+
 ## Setup the environment
 Create a virtualenv. We'll use `--system-site-packages` for PyQt5.
 ```
@@ -37,6 +39,12 @@ pip install -r requirements.txt
 Then, we run `pip` with additional options to build those packages, which have failed due to the OpenSSL version mismatch
 ```
 pip install --global-option=build_ext --global-option="-I/usr/include/openssl-1.0" --global-option="-L/usr/lib/openssl-1.0" -r requirements.txt
+```
+
+## Compile golem
+
+```
+python setup.py develop
 ```
 
 # Installing through PKGBUILD
