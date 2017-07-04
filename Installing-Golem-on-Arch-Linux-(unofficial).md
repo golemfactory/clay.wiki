@@ -42,9 +42,14 @@ pip install --global-option=build_ext --global-option="-I/usr/include/openssl-1.
 ```
 
 ## Compile golem
-
 ```
 python setup.py develop
+```
+
+## Final patches
+We'll need to patch pyelliptic to use OpenSSL 1.0
+```
+sed "s%ctypes.util.find_library('crypto')%'/usr/lib/openssl-1.0/libcrypto.so'%" -i "$VIRTUAL_ENV/lib/python2.7/site-packages/pyelliptic/openssl.py"
 ```
 
 # Installing through PKGBUILD
