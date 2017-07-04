@@ -196,6 +196,8 @@ Useful links:
 * http://docs.python-guide.org/en/latest/dev/virtualenvs/
 * http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
 
+### Arch Linux (unofficial)
+See: https://github.com/golemfactory/golem/wiki/Installation-ArchLinux
 
 ### Windows
 
