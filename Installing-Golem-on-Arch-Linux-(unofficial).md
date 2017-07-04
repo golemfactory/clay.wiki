@@ -31,7 +31,9 @@ cd golem
 ## Install the dependencies
 We have OpenSSL in Arch Linux but the version of python-cryptography (and some other libs) golem uses requires OpenSSL 1.0 (they are not compatible). Thus, we need to pass extra flags to pip but it's not so easy as it seems at the first sight.
 First, we issue the usual `pip install`. **This will fail, and we expect this**. 
-```pip install -r requirements.txt```
+```
+pip install -r requirements.txt
+```
 Then, we run `pip` with additional options to build those packages, which have failed due to the OpenSSL version mismatch
 ```
 pip install --global-option=build_ext --global-option="-I/usr/include/openssl-1.0" --global-option="-L/usr/lib/openssl-1.0" -r requirements.txt
