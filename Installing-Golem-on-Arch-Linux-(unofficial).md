@@ -13,9 +13,9 @@ I assume that you have installed the `base-devel` group.
 pacman -S python2-virtualenv openexr openssl-1.0
 ```
 ## Setup the environment
-Create a virtualenv 
+Create a virtualenv. We'll use `--system-site-packages` for PyQt5.
 ```
-virtualenv2 golem
+virtualenv2 --system-site-packages golem
 ```
 and download the sources
 ```
