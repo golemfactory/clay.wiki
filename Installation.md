@@ -49,6 +49,14 @@
 
 12. Golem with all dependencies has been installed, click finish
 
+
+### macOS
+Type in terminal
+1. `brew tap caskroom/cask`
+2. `brew upgrade golem`
+3. `brew cask install golem`
+For more details and troubleshooting, please visit the official [[github repository|https://github.com/golemfactory/homebrew-golem]].
+
 ## Graphical interface
 
 See [[this instruction|https://docs.golem.network]]
@@ -67,7 +75,7 @@ See [[this instruction|https://docs.golem.network]]
 
       to use the command line interface in interactive mode.
 
-   - **On Linux/OsX**
+   - **On Linux/macOS**
 
       In terminal write:
 
