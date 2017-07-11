@@ -60,7 +60,21 @@ For more details and troubleshooting, please visit the official [[github reposit
 
 ## Graphical interface
 
-See [[this instruction|https://docs.golem.network]]
+   - **Windows**
+
+      You can launch golem golem from shortcut on your desktop or search it in the _Start_ menu
+
+      [[https://golem.network/img/screens/Untitled.png|alt=gui]]
+
+   - **Linux**
+
+      Launch `golem` command
+
+   - **macOS**
+
+      Type `golem` into Spotlight or select `golem` from _Applications_.
+
+For more info see [[this instruction|https://docs.golem.network]]
 
 ## Command line interface
 
