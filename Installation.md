@@ -1,102 +1,84 @@
-# Dependencies
+## Installation
 
-1. **Docker**
+### Linux
+1. Download and run installation script:
+`wget https://raw.githubusercontent.com/golemfactory/golem/develop/Installer/Installer_Linux/install.sh`
+2. Make sure that script can be executed
+`chmod +x install.sh`
+3. Launch script
+`./install.sh`
+4. You might be asked for root password
+5. If any dependencies needs to be installed, you will be asked if you want to install them. We strongly recommend to agree.
+6. When the script terminates, the program, along with dependencies, will be installed. All you need to do is to restart your PC.
 
-   Follow the official Docker installation guide for your operating system: [[instruction|https://docs.docker.com/engine/installation/]]
+### Windows
+1. Download latest installer from this site: `https://github.com/golemfactory/golem/releases`
+2. Launch installer
+3. Accept License Agreement
 
-   **Note for Windows users**
+[[https://golem.network/img/screens/1.png|alt=1.png]]
 
-   Please use the [Docker Toolbox](https://docs.docker.com/toolbox/overview/) installer to install Docker.
+4. Select location
 
-   If you are running Windows 10 (Pro, Enterprise or Education) or Windows Server 2016, please disable the Microsoft Hyper-V feature. To do so, open up command line **as Administrator** and run the following command:
+[[https://golem.network/img/screens/2.png|alt=2.png]]
 
-   `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V-All`
+5. You can create a desktop shortcut
 
-2. **Geth**. 
+[[https://golem.network/img/screens/3.png|alt=3.png]]
 
-    To install the Ethereum client, follow the official [[installation instructions|https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum]].
+6. Click `Install`
+7. Accept License Agreement for Microsoft Visual C++2013 and click `Install`
 
-3. **HyperG**.
+[[https://golem.network/img/screens/4.png|alt=4.png]]
 
-   HyperG is a tool we are currently using to send large files.
+8. Next Docker Toolbox will be installed. You need to allow to install additional device software
 
-   - download the [latest pre-release](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases),
-   - extract the downloaded archive
-   - put the extracted archive's location on system `PATH` ([guide](https://www.java.com/en/download/help/path.xml))
+[[https://golem.network/img/screens/5.png|alt=5.png]]
 
-   For `PATH` changes to take effect, you may need to open a new terminal / command line window.
+9. Accept Geth's License Agreement
 
-# Running from package
+[[https://golem.network/img/screens/6.png|alt=6.png]]
 
-1. Download the latest Golem package for your operating system:
-    [[Releases|https://github.com/golemfactory/golem/releases]]
+10. Click Next (you can also install Development tools, but it isn’t required)
 
-2. Extract the golem package.  
+[[https://golem.network/img/screens/7.png|alt=7.png]]
 
-3. In terminal, go to the package directory and run the application. The runner script may do some additional work on the first run. This process should take up to few minutes.
+11. Select Destination Folder for Geth, click Install and, when finished, click Close
 
-   - **On Windows**
+[[https://golem.network/img/screens/8.png|alt=8.png]]
 
-      **Double-click the `golem.cmd` file.**
+12. Golem with all dependencies has been installed, click finish
 
-      If you want to pass additional parameters, open the windows command prompt and type (f.e.):
-      ```
-      cd <path to the extracted package>
-      golemapp -p 52.37.205.43:40102
-      ```
+## Graphical interface
 
-   - **On Linux**
-
-     In terminal write: 
-
-     ```
-     cd <path to the extracted package>
-     sudo ./golemapp
-     ```
-    
-     * put in the seed address from bottom of the page and please wait a while that it syncs and connects to other golem nodes *
-
-     _Optional: if you don't want to use `sudo` then create Docker group and add your user to this group. Follow the [[instruction|https://docs.docker.com/engine/installation/linux/ubuntulinux/]]._
-
-## Application usage
-
-You can read short application description and testing instruction [here](https://github.com/golemfactory/golem/wiki/Testing).
+See [[this instruction|https://docs.golem.network]]
 
 ## Command line interface
 
    - **On Windows**
 
-      Open the windows command prompt and type:
-      ```
-      cd <path to the extracted package>
-      golemapp --nogui
-      ```
+      Open the windows command prompt and type: 
+
+      `golemapp --nogui`
 
       And wait for Golem to start. Then type (in another console window):
 
-      ```
-      golemcli -i
-      ```
+      `golemcli -i`
 
       to use the command line interface in interactive mode.
 
+   - **On Linux/OsX**
 
-   - **On Linux**
+      In terminal write:
 
-     In terminal write: 
-
-      ```
-      cd <path to the extracted package>
-      ./golemapp --nogui
-      ```
+      `golemapp --nogui`
 
       And wait for Golem to start. Then type (in another terminal):
 
-      ```
-      ./golemcli -i
-      ```
+      `golemcli -i`
 
       to use the command line interface in interactive mode.
+
 
 # Running from the source
 
