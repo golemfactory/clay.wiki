@@ -4,6 +4,8 @@ Welcome to the Golem wiki!
 * [[Roadmap]]
 * [[Installation]]
 * [[Testing]]
+* [[Testing - new GUI]]
+* [[Testing - old GUI]]
 * [[Command Line]]
 * [[FAQ]]
 * [[Use cases]]
