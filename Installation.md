@@ -53,7 +53,7 @@
 ### macOS
 Type in terminal
 1. `brew tap caskroom/cask`
-2. `brew upgrade golem`
+2. `brew tap golemfactory/golem`
 3. `brew cask install golem`
 
 For more details and troubleshooting, please visit the official [[github repository|https://github.com/golemfactory/homebrew-golem]].
