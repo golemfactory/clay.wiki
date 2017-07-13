@@ -58,6 +58,12 @@ Type in terminal
 
 For more details and troubleshooting, please visit the official [[github repository|https://github.com/golemfactory/homebrew-golem]].
 
+##Post Setup
+
+If using a router, you need to forward ports 40102,40103 and 3282 to your machine for golem to accept tasks.
+Refer 
+https://bitcoin.org/en/full-node#enabling-connections for port forwarding instructions but use above ports instead.
+
 ## Graphical interface
 
    - **Windows**
