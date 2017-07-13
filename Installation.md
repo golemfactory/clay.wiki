@@ -60,9 +60,10 @@ For more details and troubleshooting, please visit the official [[github reposit
 
 ##Post Setup
 
-If using a router, you need to forward ports 40102,40103 and 3282 to your machine for golem to accept tasks.
+If you dont have a public ip, you need to forward ports 40102,40103 and 3282 to your machine from your router for golem to accept tasks.
 Refer 
 https://bitcoin.org/en/full-node#enabling-connections for port forwarding instructions but use above ports instead.
+You may also need to open the ports through your firewall.
 
 ## Graphical interface
 
