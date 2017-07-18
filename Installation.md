@@ -12,7 +12,7 @@
 6. When the script terminates, the program, along with dependencies, will be installed. All you need to do is to restart your PC.
 
 ### Windows
-1. Download latest installer from this site: `https://github.com/golemfactory/golem/releases`
+1. Download latest installer from [[this site|https://github.com/golemfactory/golem/releases]]
 2. Launch installer
 3. Accept License Agreement
 
