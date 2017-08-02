@@ -58,7 +58,7 @@ Type in terminal
 
 For more details and troubleshooting, please visit the official [[github repository|https://github.com/golemfactory/homebrew-golem]].
 
-##Post Setup
+## Post Setup
 
 If you dont have a public ip, you need to forward ports 40102,40103 and 3282 to your machine from your router for golem to accept tasks.
 Refer 
