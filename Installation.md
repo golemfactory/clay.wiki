@@ -127,7 +127,7 @@ git clone https://github.com/golemfactory/golem.git
 **Dependencies**
 
 1. Install additional libraries: 
-  - `sudo apt-get install openssl python-dev python-pyqt5 qt5-default pyqt5-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python-netifaces python-psutil build-essential python-pip`
+  - `sudo apt-get install openssl python3-dev python3-pyqt5 qt5-default pyqt5-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python3-netifaces python3-psutil build-essential python3-pip`
   - `pip install -r requirements.txt`
 
 4. To run tests install additional libraries:
@@ -187,7 +187,7 @@ Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.o
    system-wide and create links from the virtual env:
 
    ```
-   sudo apt-get install python-pyqt5 qt5-default pyqt5-dev-tools
+   sudo apt-get install python3-pyqt5 qt5-default pyqt5-dev-tools
    ln -s /usr/lib/python2.7/dist-packages/PyQt5/ ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
    ln -s /usr/lib/python2.7/dist-packages/sip.x86_64-linux-gnu.so ~/.virtualenvs/golem-env/lib/python2.7/site-packages/
    ```
