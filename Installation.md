@@ -185,8 +185,9 @@ Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.o
    ```
    (golem-env)$ python setup.py develop
    ```
+5. install HyperG: https://github.com/mfranciszkiewicz/golem-hyperdrive/releases
 
-5. Run `golemapp`
+6. Run `golemapp`
    ```
    (golem-env)$ golemapp
    ```
