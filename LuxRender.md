@@ -15,8 +15,20 @@ LuxRender standalone produces files in .flm format in which current render resul
 
 ## Verification
 
-It's difficult to verify images from Luxrender because of their nondeterminism. Therefore we cannot use metrics that compare random pixels colors. `luxmerger` application, however, should return an error if flm file doesn't fit to others. 
-In the future we may use redundancy method for LuxRender task - set seeds to make subtasks deterministic and send same subtask to more than one node. 
+It's difficult to verify images from Luxrender because of their non-determinism.
+To validate the results, one have to calculate a metric against a reference image. 
+No matter which metric we use, there will always be some mismatch because of non-determinism.
+To overcome this issue, requestor's machine renders two sample images and calculates the metric between them. 
+Since the result depends on image resolution and quality (sampling rate), we have to formulate a self-adjustable validation mechanism:
+
+```python
+
+    if Metric(sample1, providers_results) < relaxation_coeff * Metric(sample1, sample2)
+       validation success
+    else 
+       validation false
+
+```
 
 ## Task specific options 
 
