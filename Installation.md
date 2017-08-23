@@ -170,6 +170,10 @@ Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.o
    ```
    This creates `~/.virtualenvs/golem-env`.
    At this point `(golem-env)` should appear at the beginning of your prompt. Cool!
+   If you need to enable the virtual env, just type:
+   ```
+   $ workon golem-env
+   ```
 
 3. Install dependencies in the virtual env using `pip`
 
