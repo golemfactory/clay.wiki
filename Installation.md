@@ -12,7 +12,7 @@
 6. When the script terminates, the program, along with dependencies, will be installed. All you need to do is to restart your PC.
 
 ### Windows
-https://github.com/golemfactory/golem/wiki/Installation-on-Windows
+See the instructions here: https://github.com/golemfactory/golem/wiki/Installation-on-Windows
 
 ### macOS
 Type in terminal
