@@ -13,8 +13,10 @@ git clone https://github.com/golemfactory/golem.git
 **Dependencies**
 
 1. Install additional libraries:  
-  - `sudo apt install openssl python3-dev python3-pyqt5 qt5-default pyqt5-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python3-netifaces python3-psutil build-essential python3-pip docker.io`
-  - `pip install -r requirements.txt`
+```
+sudo apt install openssl python3-dev python3-pyqt5 qt5-default pyqt5-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python3-netifaces python3-psutil build-essential python3-pip docker.io
+pip install -r requirements.txt
+```
 
 4. To run tests install additional libraries:
   - `sudo apt-get install libyaml-dev pytest mock`
