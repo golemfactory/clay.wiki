@@ -14,7 +14,9 @@ git clone https://github.com/golemfactory/golem.git
 
 1. Install additional libraries:  
 ```
-sudo apt install openssl python3-dev python3-pyqt5 qt5-default pyqt5-dev-tools libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev libtool python3-netifaces python3-psutil build-essential python3-pip docker.io
+sudo apt install openssl python3-dev python3-pyqt5 qt5-default pyqt5-dev-tools \
+    libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev \
+    libtool python3-netifaces python3-psutil build-essential python3-pip docker.io
 pip install -r requirements.txt
 ```
 
