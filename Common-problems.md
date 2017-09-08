@@ -14,6 +14,8 @@ and then
 * `ImportError: No system module 'pywintypes' (pywintypes27.dll)`. Download pywin32 [from this site](https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/) install and copy $PYTHON/Lib/site-packages/pywin32_system32/pywintypes27.dll into $PYTHON/Lib/site-packages/win32/
 * `EnvironmentError: Library "libgcc_s_dw2-1.dll" not found` Download the package gcc-core-4.4.0-mingw32-dll.tar.gz [from here](https://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/). Copy required dll from the bin folder into your mingw bin folder.
 * `ImportError: No module named win32api` type `python -m pip install --no-cache pypiwin32`
+* `Bad magic number in` <- remove all the .pyc files `find . -name '*.pyc' -delete`
+* `Enum has Int field` or something like that. Remove module `enum34`.
 
 ## Starting application
 * `argparse.ArgumentError: argument --log-format: conflicting option string(s): --log-format `
