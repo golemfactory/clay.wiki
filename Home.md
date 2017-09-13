@@ -12,3 +12,4 @@ Welcome to the Golem wiki!
   - [[LuxRender]]
 * [[Components & Licenses]]
 * [[Common problems]]
+* [[Development]]
