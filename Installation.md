@@ -133,3 +133,8 @@ The output file and executables will be located in `$GOLEM/dist`.
    - 188.165.227.180:40104
    - 94.23.196.166:40102
    - 94.23.196.166:40104
+
+# Advanced topics
+The topics listed below may require a deeper understanding of the operating system, Golem or the underlying components or extra tweaking. They don't usually work out of the box and you are responsible for properly configuring and maintaining topics described. No warranty here!
+## systemd integration
+See: https://github.com/golemfactory/golem/wiki/systemd-service-template
