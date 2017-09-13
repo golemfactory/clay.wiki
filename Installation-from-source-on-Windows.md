@@ -1,5 +1,3 @@
-**Probably outdated**
-
 Please note that these instructions are for the **64-bit** version of [Python 3.6](https://www.python.org/ftp/python/3.6.2/python-3.6.2-amd64.exe).
 
 1. OpenSSL libraries (64-bit)
