@@ -1,13 +1,13 @@
 ## Installation
 
 ### Ubuntu
-https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu
+See: https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu
 
 ### Windows
-https://github.com/golemfactory/golem/wiki/Installation-on-Windows
+See: https://github.com/golemfactory/golem/wiki/Installation-on-Windows
 
 ### macOS
-https://github.com/golemfactory/golem/wiki/Installation-on-Mac
+See: https://github.com/golemfactory/golem/wiki/Installation-on-Mac
 
 
 For more details and troubleshooting, please visit the official [[github repository|https://github.com/golemfactory/homebrew-golem]].
