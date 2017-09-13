@@ -6,4 +6,6 @@ Then do
 ```
 ./lint.sh <reference-branch>
 ```
+If you want to disable some linters, just comment out the relevant entries in the `commands` and `names` arrays.
+
 Report all bugs here: https://github.com/marmistrz/lintdiff
