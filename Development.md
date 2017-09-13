@@ -1,6 +1,6 @@
 # FAQ for developers
 ## How do I run the linters locally
-Get `lint.sh` from here: https://github.com/marmistrz/lintdiff (the version from the repo may be older and missing bugfixes)
+Get `lint.sh` from here: https://github.com/marmistrz/lintdiff (the version from golemfactory/golem may be older and missing bugfixes)
 
 Then do
 ```
