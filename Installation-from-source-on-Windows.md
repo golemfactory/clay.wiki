@@ -1,6 +1,6 @@
 **Probably outdated**
 
-Please note that these instructions are for the **32-bit** version of [Python 2.7](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi).
+Please note that these instructions are for the **64-bit** version of [Python 3.6](https://www.python.org/ftp/python/3.6.2/python-3.6.2-amd64.exe).
 
 1. OpenSSL libraries (32-bit)
 
