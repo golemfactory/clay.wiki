@@ -1,3 +1,5 @@
+The officially supported release is 16.04 at the moment.
+
 1. Download and run installation script:
 `wget https://raw.githubusercontent.com/golemfactory/golem/develop/Installer/Installer_Linux/install.sh`
 2. Make sure that script can be executed
