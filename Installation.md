@@ -80,15 +80,15 @@ See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Wind
 
   On **Windows**, run the command line as Administrator and type:
 
-  `python setup.py develop`
+  `python3 setup.py develop`
 
   On **Linux**, type in terminal:
 
-  `sudo python setup.py develop`
+  `sudo python3 setup.py develop`
 
   In case of **macOS**, run:
   
-  `python setup.py develop`
+  `python3 setup.py develop`
 
 2. Executing Golem does not require elevated privileges and can be simply done by typing:
 
@@ -96,17 +96,17 @@ See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Wind
 
   or:
 
-  `python golemapp.py`
+  `python3 golemapp.py`
 
   On **Windows**, run the foregoing commands in **Docker Quickstart Terminal**.
 
 3. Unit tests require additional packages:
 
-  `pip install -r requirements-test.txt`
+  `pip3 install -r requirements-test.txt`
 
   To run the tests:
 
-  `python setup.py test`
+  `python3 setup.py test`
 
 To run more complicated test with imunes follow instruction from 
 [here](https://github.com/golemfactory/golem/wiki/Testing-with-IMUNES).
@@ -123,7 +123,7 @@ For windows, install the requirements using `pip install -r requirements-winpack
 To build the package, run:
 
    ```
-   python setup.py pyinstaller
+   python3 setup.py pyinstaller
    ```
 
 The output file and executables will be located in `$GOLEM/dist`.
