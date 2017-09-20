@@ -5,6 +5,8 @@ Content:
   * [Post Setup](#post-Setup)
   * [Command line interface](#command-line-interface)
   * [Running from the source](#running-from-the-source)
+  * [Packaging](#packaging)
+  * [Advanced topics](#advanced-topics)
 
 
 ## Installers
