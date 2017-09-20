@@ -1,4 +1,4 @@
-## Installation
+## Installers
 
 ### Ubuntu
 See: https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu
