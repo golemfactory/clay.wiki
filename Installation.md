@@ -2,15 +2,18 @@ Content:
 ================
 
   * [Installers](#installers)
-  * [Post Setup](#post-Setup)
-  * [Graphical interface](#graphical-interface)
-  * [Command line interface](#command-line-interface)
+    * [Post Setup](#post-setup)
+  * [Interface](#interface)
+    * [Graphical interface](#graphical-interface)
+    * [Command line interface](#command-line-interface)
   * [Running from the source](#running-from-the-source)
   * [Packaging](#packaging)
+    * [Building](#building)
+    * [Known seeds](#known-seeds)
   * [Advanced topics](#advanced-topics)
 
 
-## Installers
+# Installers
 
 ### Ubuntu
 See: https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu
@@ -30,6 +33,8 @@ If you dont have a public ip, you need to forward ports 40102,40103 and 3282 to 
 Refer 
 https://bitcoin.org/en/full-node#enabling-connections for port forwarding instructions but use above ports instead.
 You may also need to open the ports through your firewall.
+
+# Interface
 
 ## Graphical interface
 
