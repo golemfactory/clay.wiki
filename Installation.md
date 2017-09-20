@@ -118,7 +118,7 @@ To run more complicated test with imunes follow instruction from
 
 If you want to create a stand-alone executable package, you may do so for (64-bit) Linux, Windows and macOS. 
 
-For windows, install the requirements using `pip install -r requirements-winpackager.txt`. For other systems, make sure you have installed the `pyinstaller` python module.
+For windows, install the requirements using `pip3 install -r requirements-winpackager.txt`. For other systems, make sure you have installed the `pyinstaller` python module.
 
 To build the package, run:
 
