@@ -3,6 +3,7 @@ Content:
 
   * [Installers](#installers)
   * [Post Setup](#post-Setup)
+  * [Graphical interface](#graphical-interface)
   * [Command line interface](#command-line-interface)
   * [Running from the source](#running-from-the-source)
   * [Packaging](#packaging)
