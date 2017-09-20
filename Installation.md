@@ -1,9 +1,10 @@
+Content:
 ================
 
-  * [Installers](##Installers)
-  * [Post Setup](##Post-Setup)
-  * [Command line interface](##Command-line-interface)
-
+  * [Installers](#installers)
+  * [Post Setup](#post-Setup)
+  * [Command line interface](#command-line-interface)
+  * [Running from the source](#running-from-the-source)
 
 
 ## Installers
