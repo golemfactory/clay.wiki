@@ -120,7 +120,11 @@ If you want to create a stand-alone executable package, you may do so for (64-bi
 
 For windows, install the requirements using `pip3 install -r requirements-winpackager.txt`. For other systems, make sure you have installed the `pyinstaller` python module.
 
-To build the package, run:
+To build the package:
+1) install requirements, as explained in 'Running from the source' section.
+2) install pyinstaller `pip3 install git+https://github.com/pyinstaller/pyinstaller.git`
+
+ run:
 
    ```
    python3 setup.py pyinstaller
