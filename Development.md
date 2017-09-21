@@ -27,3 +27,11 @@ It's really minimal!
 
 Another way is to click out your way through the GUI and then `golemcli tasks dump` or `golemcli tasks dump foo.json`. The semantics of the last argument are the same as in case of `template`.
 This will probably have too much information that is needed, on the other hand.
+
+## How do I handle an error as an RPC caller?
+You should catch an `autobahn.wamp.ApplicationError` in `sync_wait`:
+
+    try:
+        sync_wait(deferred)
+    except ApplicationError as err:
+        print("Error: {}".format(err))
