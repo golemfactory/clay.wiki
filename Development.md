@@ -14,3 +14,16 @@ Report all bugs here: https://github.com/marmistrz/lintdiff
 1. choose a target function in `golem.client.Client`, say: `foo`
 2. give a name for it in `golem.rpc.mapping.aliases`. This can be anything
 3. create a property in `golem.rpc.mapping.core.CORE_METHOD_MAP`, which matches the name of the functions, so here: `foo`.
+
+## How do I load a task from CLI?
+If you have a task preset in `preset.json`, just execute `golemcli tasks create preset.json`. 
+
+## How do I create a JSON task preset?
+There are two ways of doing that. 
+
+Firstly, `golemcli tasks template` will dump a minimal template for you. 
+If you add another argument, `golemcli tasks template foo.json` will dump it to a file named `foo.json`.
+It's really minimal!
+
+Another way is to click out your way through the GUI and then `golemcli tasks dump` or `golemcli tasks dump foo.json`. The semantics of the last argument are the same as in case of `template`.
+This will probably have too much information that is needed, on the other hand.
