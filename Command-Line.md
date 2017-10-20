@@ -78,6 +78,7 @@ You can now execute the command line interface client in interactive mode:
 `res clear {--provider|--requestor}` - Clear provider or requestor resources
 
 ## Settings
+Currently only subset of showed settings can be modified, check which with `settings set` without arguments 
 
 `settings set <key> <value>` - Change setting
 
