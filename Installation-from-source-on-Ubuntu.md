@@ -26,7 +26,7 @@ Install via
 python3 setup.py develop --prefix=$HOME/.local
 ```
 
-4. To run tests install additional libraries:
+2. To run tests install additional libraries:
 ```
 sudo apt-get install libyaml-dev mock
 pip3 install pytest
