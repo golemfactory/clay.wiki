@@ -81,7 +81,7 @@ You can now execute the command line interface client in interactive mode:
 
 `settings set <key> <value>` - Change setting
 
-`settings show {--basic|--requester|--provider}` - Show current settings
+`settings show {--basic|--requestor|--provider}` - Show current settings
 
 ## Tasks
 
