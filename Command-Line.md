@@ -59,9 +59,9 @@ You can now execute the command line interface client in interactive mode:
 
 `network connect <ip> <port>` - Connect to a node 
 
-`network show [--sort {ip|port|id|name}]` - Show connected nodes.
+`network show [--sort {ip|port|id|name|version}]` - Show connected nodes.
 
-`network dht [--sort {ip|port|id|name}]` - Show known nodes.
+`network dht [--sort {ip|port|id|name|version}]` - Show known nodes.
 
 ## Incomes
 
