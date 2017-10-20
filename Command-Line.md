@@ -65,7 +65,7 @@ You can now execute the command line interface client in interactive mode:
 
 ## Incomes
 
-`incomes [--sort {payer|status|value|block}]` - Show incomes
+`incomes [--sort {subtask|payee|status|value|fee}]` - Show incomes
 
 ## Payments
 
@@ -75,7 +75,7 @@ You can now execute the command line interface client in interactive mode:
 
 `res show` - Show information on used resources
 
-`res clear {--provider|--requester}` - Clear provider or requestor resources
+`res clear {--provider|--requestor}` - Clear provider or requestor resources
 
 ## Settings
 
