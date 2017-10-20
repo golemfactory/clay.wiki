@@ -87,7 +87,8 @@ Currently only subset of showed settings can be modified, check which with `sett
 ## Tasks
 
 `tasks create <file_name>` - Create a task from file, this is a json file, example file:
-```{
+```
+{
     "duration": 36000,
     "id": "awesome-id",
     "name": "Golem Task",
