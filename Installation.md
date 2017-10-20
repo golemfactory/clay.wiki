@@ -25,7 +25,7 @@ See: https://github.com/golemfactory/golem/wiki/Installation-on-Windows
 See: https://github.com/golemfactory/golem/wiki/Installation-on-Mac
 
 
-For more detailed information including troubleshooting, please visit the official [[GitHub repository|https://github.com/golemfactory/homebrew-golem]].
+For more detailed information including troubleshooting, please visit the official `golem` [[homebrew formula repository|https://github.com/golemfactory/homebrew-golem]].
 
 ## Post Setup
 
