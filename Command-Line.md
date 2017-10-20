@@ -86,7 +86,36 @@ Currently only subset of showed settings can be modified, check which with `sett
 
 ## Tasks
 
-`tasks load <file_name>` - Load a task from file
+`tasks create <file_name>` - Create a task from file, this is a json file, example file:
+```{
+    "duration": 36000,
+    "id": "awesome-id",
+    "name": "Golem Task",
+    "type": "Blender",
+    "subtasks": 1,
+    "progress": 0.0,
+    "options": {
+        "frame_count": 1,
+        "output_path": "/home/any/Documents",
+        "format": "PNG",
+        "resolution": [
+            1000,
+            600
+        ],
+        "frames": "1",
+        "compositing": false
+    },
+    "time_started": 1504695406.465682,
+    "time_remaining": 0,
+    "status": "Waiting",
+    "timeout": "10:00:00",
+    "subtask_timeout": "10:00:00",
+    "bid": 10.0,
+    "resources": [
+        "/home/any/blender/benchmark/test_task/cube.blend"
+    ],
+    "legacy": false
+}```
 
 `tasks pause <task_id>` - Pause a task
 
