@@ -119,11 +119,7 @@ Currently only subset of showed settings can be modified, check which with `sett
 }
 ```
 
-`tasks pause <task_id>` - Pause a task
-
 `tasks stats` - Show statistics for tasks
-
-`tasks resume <task_id>` - Resume a task
 
 `tasks show [--sort {id|remaining|subtasks|statsus|completion}]` - Show task details
 
