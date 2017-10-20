@@ -115,7 +115,8 @@ Currently only subset of showed settings can be modified, check which with `sett
         "/home/any/blender/benchmark/test_task/cube.blend"
     ],
     "legacy": false
-}```
+}
+```
 
 `tasks pause <task_id>` - Pause a task
 
