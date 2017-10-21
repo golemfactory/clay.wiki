@@ -15,17 +15,16 @@ Content:
 
 # Installers
 
+### macOS
+See: https://github.com/golemfactory/golem/wiki/Installation-on-Mac
+
+For more detailed information including troubleshooting, please visit the official `golem` [[Homebrew formula repository|https://github.com/golemfactory/homebrew-golem]].
+
 ### Ubuntu
 See: https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu
 
 ### Windows
 See: https://github.com/golemfactory/golem/wiki/Installation-on-Windows
-
-### macOS
-See: https://github.com/golemfactory/golem/wiki/Installation-on-Mac
-
-
-For more detailed information including troubleshooting, please visit the official `golem` [[Homebrew formula repository|https://github.com/golemfactory/homebrew-golem]].
 
 ## Post Setup
 
@@ -82,6 +81,9 @@ For more info see [[this instruction|https://docs.golem.network]]
 
 
 # Running from the source
+### macOS
+See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-macOS
+
 ### Ubuntu
 See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Ubuntu
 
