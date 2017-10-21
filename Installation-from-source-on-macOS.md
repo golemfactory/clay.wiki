@@ -119,13 +119,13 @@ enable, execute:
 1. First, `setup.py`
 
 ```
-python setup.py develop
+  python setup.py develop
 ```
 
 2. Second, `golemapp.py`
 
 ```
-python golemapp.py
+  python golemapp.py
 ```
 
 **That's it!**
