@@ -3,7 +3,7 @@
 Clone the repo
 
 ```
-git clone https://github.com/golemfactory/golem.git
+  git clone https://github.com/golemfactory/golem.git
 ```
 
 Command line developer tools are required and may be proposed by macOS.
