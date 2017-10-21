@@ -37,6 +37,7 @@ When required, just follow the instructions.
   brew install docker-machine
   brew install openexr
   brew install freeimage
+  brew install gmp
   brew install golemfactory/hyperg/hyperg
   brew install ethereum/ethereum/ethereum
   brew install xhyve
