@@ -32,7 +32,6 @@ When required, just follow the instructions.
 
 4. Install software, drivers and libraries with `brew`:  
 ```
-  brew install qt
   brew install docker
   brew install docker-machine
   brew install openexr
@@ -93,7 +92,6 @@ enable, execute:
 ```
   docker-machine create  --driver xhyve --xhyve-virtio-9p --xhyve-cpu-count 1 --xhyve-memory-size 2596 golem
   docker-machine start golem  
-  docker-machine env golem
   eval $(docker-machine env golem)
 ```
 
