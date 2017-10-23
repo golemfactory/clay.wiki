@@ -91,7 +91,7 @@ enable, execute:
 1. Create docker machine using xhyve driver
 
 ```
-  docker-machine create --driver xhyve golem
+  docker-machine create  --driver xhyve --xhyve-virtio-9p --xhyve-cpu-count 1 --xhyve-memory-size 2596 golem
   docker-machine env golem
   eval $(docker-machine env golem)
 ```
