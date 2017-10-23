@@ -22,7 +22,7 @@ When required, just follow the instructions.
 
 2. Install the latest Python 3 with `brew`:
 ```
-  brew install python
+  brew install python3
 ```
 
 3. Update pip, setuptools, and wheel:
