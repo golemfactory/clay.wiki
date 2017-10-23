@@ -92,23 +92,30 @@ enable, execute:
 
 ```
   docker-machine create  --driver xhyve --xhyve-virtio-9p --xhyve-cpu-count 1 --xhyve-memory-size 2596 golem
+  docker-machine start golem  
   docker-machine env golem
   eval $(docker-machine env golem)
 ```
 
-2. Check whether machine is active (`*` active, `-` inactive)
+2. Start docker machine, if required (when your macOS was restarted)
+
+```
+  docker-machine start golem
+```
+
+3. Check whether machine is active (`*` active, `-` inactive)
 
 ```
   docker-machine ls
 ```
 
-3. Make machine active
+4. Make machine active
 
 ```
-  eval $(docker-machine env)
+  eval $(docker-machine env golem)
 ```
 
-4. Considering there is a problem, restart docker machine
+5. Considering there is a problem, restart docker machine
 
 ```
   docker-machine restart golem
