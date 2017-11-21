@@ -57,7 +57,7 @@ Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.o
 1. Install `virtualenv` and `virtualenvwrapper`:
 
    ```
-   $ pip install virtualenv virtualenvwrapper
+   $ pip3 install virtualenv virtualenvwrapper
    $ source /usr/local/bin/virtualenvwrapper.sh
    ```
    The script `virtualenvwrapper.sh` provides additional commands that we'll use below.
