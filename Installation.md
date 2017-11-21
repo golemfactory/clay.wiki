@@ -81,6 +81,9 @@ For more info see [[this instruction|https://docs.golem.network]]
 
 
 # Running from the source
+
+## Installation
+
 ### macOS
 See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-macOS
 
