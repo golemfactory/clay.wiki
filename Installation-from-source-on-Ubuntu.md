@@ -12,16 +12,21 @@ git clone https://github.com/golemfactory/golem.git
 
 **Dependencies**
 
-1. Install additional libraries:  
+1a. Install additional libraries:  
 ```
-sudo apt install openssl python3-dev python3-pyqt5 qt5-default pyqt5-dev-tools \
-    libffi-dev pkg-config libjpeg-dev libopenexr-dev libssl-dev autoconf libgmp-dev \
+sudo apt install openssl python3-dev libffi-dev pkg-config libjpeg-dev \
+    libopenexr-dev libssl-dev autoconf libgmp-dev \
     libfreeimage-dev libtool python3-netifaces python3-psutil build-essential \
     python3-pip docker.io
+```
+
+1b. Install additional python libraries:  
+
+```
 pip3 install -r requirements.txt
 ```
 
-Install via
+1c. Run setup via
 ```
 python3 setup.py develop --prefix=$HOME/.local
 ```
@@ -52,7 +57,9 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 
 ### Ubuntu: Alternative method using virtualenv
 
-Steps 1 and 2 below are covered in [[more detail here|http://docs.python-guide.org/en/latest/dev/virtualenvs/]]
+The alternative method replaces original step - 1b.
+
+Details regarding virtualenv and virtualenvwrapper are  covered in [[here|http://docs.python-guide.org/en/latest/dev/virtualenvs/]]
 
 1. Install `virtualenv` and `virtualenvwrapper`:
 
