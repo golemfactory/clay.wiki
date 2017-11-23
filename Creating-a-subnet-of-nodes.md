@@ -1,14 +1,15 @@
 # Creating a subnet of nodes
 
 For compability, Golems' nodes can connect if they have the same the 'protocol_id'.
+
 During tests, it is useful to apply a 'mask' which will create a subnet of nodes.
-To do so, the node_A and node_B needs to be run im a following manner:
+To do so, the node_A and node_B need to be run im a following manner:
 
 1) Since the 'protocol_id' is restricted, nodes cannot connect to default (hardcoded) seed.
 Edit the config files 
 
 
-app_cfg.ini of node_A (run it first)
+app_cfg.ini of node_A 
 ```
 ...
 start port = 40102
@@ -28,8 +29,10 @@ seed host = <ip of node_A>
 
 
 Note: 
-When launching 2 instances of golem running on the same local machine replace  the <ip of node_A> with 127.0.0.1
+When launching 2 instances of golem on the same local machine replace the <ip of node_A> with 127.0.0.1
+
 Then, you shall observe in logs on node_A:
+
 ```
 INFO     [twisted                            ] ProtocolFactory starting on 40102 
 INFO     [twisted                            ] Starting factory <golem.network.transport.network.ProtocolFactory object at 0x7fbf5594efd0> 
@@ -41,4 +44,4 @@ INFO     [twisted                            ] ProtocolFactory starting on 40104
 INFO     [twisted                            ] Starting factory <golem.network.transport.network.ProtocolFactory object at 0x7fb19a8b34a8> 
 INFO     [twisted                            ] ProtocolFactory starting on 40105 
 ```
-Thus, it is important to launch nodes in order: node_A, node_B - according to the config file.
+Thus, it is important to launch nodes in order: node_A then node_B - according to the config file.
