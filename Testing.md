@@ -2,8 +2,6 @@
 
 Follow installation instructions from [[this site|https://github.com/golemfactory/golem/wiki/Installation#running-from-package]]
 
-**Check instruction for the old QT-based Gui [here](https://github.com/golemfactory/golem/wiki/Testing---old-GUI)**
-
 **Check instruction for the new Electron-based Gui [here](https://docs.golem.network/)**
 
 For Alpha tests we really need users with open ports and public IP or forwarded ports. Golem instance uses by default three ports 3282, 40102 and 40103.
@@ -23,5 +21,13 @@ If you don't have public IP then please follow the instruction from [Bitcoin ena
    - Which core functionalities is the app lacking? 
    - What would you add? 
 
+# Miscellaneous
+**Testing tweaks**
+
+Creating a subnet of nodes [here](https://github.com/golemfactory/golem/wiki/Creating-a-subnet-of-nodes)
+
+
 # How can you send us your comments? 
 Add a new issue to the repository or write a comment on slack. Add an annotation "[ERR]", "[UX]" or "[FUNC]" (see description above). If you add information about error, please append as much information as possible, try to add screenshots and put your logs [[in the directory|https://drive.google.com/folderview?id=0B8jXV0W-_NcWVFM0RU9XWlI4Q2M&usp=drive_web#list]]. Check directory description, to see how you should name your files. Your log will be created in your golem directory and named `golem_machinename.log`, 'golem_client.log` and `golem_gui.log`. 
+
+
