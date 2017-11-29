@@ -5,6 +5,8 @@ For compability, Golems' nodes can connect if they have the same the 'protocol_i
 During tests, it is useful to apply a 'mask' which will create a subnet of nodes.
 To do so, the node_A and node_B need to be run im a following manner:
 
+## Way No 1
+
 1) Since the 'protocol_id' is restricted, nodes cannot connect to default (hardcoded) seed.
 Edit the config files 
 
@@ -24,8 +26,8 @@ seed host = <ip of node_A>
 ...
 ```
 
-2) run the golem's node_A with command line argumend --protocol_id=12345
-3) run the golem's node_A with command line argumend --protocol_id=12345
+2) run the golem's node_A with command line argumend `--protocol_id=12345`
+3) run the golem's node_B with command line argumend `--protocol_id=12345`
 
 
 Note: 
@@ -45,3 +47,13 @@ INFO     [twisted                            ] Starting factory <golem.network.t
 INFO     [twisted                            ] ProtocolFactory starting on 40105 
 ```
 Thus, it is important to launch nodes in order: node_A then node_B - according to the config file.
+
+## Alternative, Way No2
+
+1) run the golem's node_A with command line argumend:
+
+ `--protocol_id=12345`
+
+2) run the golem's node_B with command line argumend:
+
+ `--protocol_id=12345 --peer=127.0.0.1:40102 --rpc-address=127.0.0.1:61011`
