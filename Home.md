@@ -9,6 +9,6 @@ Welcome to the Golem wiki!
 * [[Use cases]]
   - [[Blender]]
   - [[LuxRender]]
-* [[Components & Licenses]]
+* [[Components and Licenses]]
 * [[Common problems]]
 * [[Development]]
