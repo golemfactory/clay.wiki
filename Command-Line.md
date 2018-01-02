@@ -3,10 +3,10 @@
 `golemcli` requires a running Golem instance to work. To start Golem in headless mode, type:
 - for the packaged version:
   
-  `golemapp --nogui`
+  `golemapp`
 - when running from source:
   
-  `python golemapp.py --nogui`
+  `python golemapp.py`
 
 You can now execute the command line interface client in interactive mode:
 - for the packaged version:
