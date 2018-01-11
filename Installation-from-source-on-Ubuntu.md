@@ -19,6 +19,14 @@ sudo apt install openssl python3-dev libffi-dev pkg-config libjpeg-dev \
     libfreeimage-dev libtool python3-netifaces python3-psutil build-essential \
     python3-pip docker.io
 ```
+To enable docker usage add yourself to `docker` group
+
+```
+sudo usermod -a -G docker $USER
+```
+
+and restart the system for changes to take effect.
+
 
 1b. Install additional python libraries:  
 
