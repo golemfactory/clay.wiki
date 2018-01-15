@@ -34,6 +34,8 @@ and restart the system for changes to take effect.
 pip3 install -r requirements.txt
 ```
 
+In case the installation fails with a `403 Client Error: SSL is required` error, you need to re-install pip with `pip3 install --upgrade pip`.
+
 1c. Run setup via
 ```
 python3 setup.py develop --prefix=$HOME/.local
