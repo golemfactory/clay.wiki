@@ -9,6 +9,8 @@ Alternatively: copy OpenEXR.so from Golem package.
 and then
 `sudo ln -s /usr/local/lib/python2.7/dist-packages/psutil/_psutil_linux.x86_64-linux-gnu.so /usr/local/lib/python2.7/dist-packages/psutil/_psutil_posix.so`
 
+* in case a compilation problem while running `setup.py develop`: `Building TaskCollector failed b'make: g++-5: Command not found\nmake: *** [Release/taskcollector] Error 127\n'`, you may consider creating a symlink to the non-suffixed binary: `sudo ln -s /usr/bin/g\+\+ /usr/bin/g\+\+-5`
+
 ## Problems with building (Windows):
 * `Import error: Twisted requires zope.interface 3.6.0 or later: no module named zope.interface.` Uninstall `zope.interface` and install it with `easy_install zope.interface` without root/admin rights
 * `ImportError: No system module 'pywintypes' (pywintypes27.dll)`. Download pywin32 [from this site](https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/) install and copy $PYTHON/Lib/site-packages/pywin32_system32/pywintypes27.dll into $PYTHON/Lib/site-packages/win32/
