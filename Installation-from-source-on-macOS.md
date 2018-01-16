@@ -33,6 +33,7 @@ When required, just follow the instructions.
 4. Install software, drivers and libraries with `brew`:  
 ```
   brew install docker
+  brew cask install docker
   brew install docker-machine
   brew install openexr
   brew install freeimage
@@ -48,6 +49,12 @@ enable, execute:
 ```
   sudo chown root:wheel /usr/local/opt/docker-machine-driver-xhyve/bin/docker-machine-driver-xhyve
   sudo chmod u+s /usr/local/opt/docker-machine-driver-xhyve/bin/docker-machine-driver-xhyve
+```
+
+6. pull docker images
+```
+docker image pull golemfactory/base:1.2
+docker image pull golemfactory/blender:1.3
 ```
 
 ## Prepare stuff for development
