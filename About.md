@@ -10,7 +10,7 @@ With Golem, anyone will be able to rent their unused computing resources. Simult
 
 ## Useful Links 
 * [Website](http://golemproject.net/)
-* [Slack](https://golemproject.slack.com/) (Get a slack invitation [here](http://golemproject.org:3000/))
+* [Rocket chat](https://chat.golem.network/)
 * [Blog](https://blog.golemproject.net/)
 * [Twitter](https://twitter.com/golemproject)
 
