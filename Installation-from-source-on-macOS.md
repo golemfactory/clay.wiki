@@ -52,6 +52,11 @@ enable, execute:
 ```
 
 6. pull docker images
+
+source: https://stackoverflow.com/a/44719239/3805131
+
+Launch the **Docker** app. Click next. It will ask for privileged access. Confirm. A whale icon should appear in the top bar. Click it and wait for "Docker is running" to appear and after that:
+
 ```
 docker image pull golemfactory/base:1.2
 docker image pull golemfactory/blender:1.3
