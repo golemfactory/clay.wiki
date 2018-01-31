@@ -1,6 +1,6 @@
-
+[Security](#is-it-safe?)
 # How and why Golem will change the world (or at least the Internet)
-### What-is-Golem?
+### What is Golem?
 
 Golem connects computers in a peer-to-peer network, enabling both application owners and individual users ("**requestors**") to rent resources of other users’ ("**providers**") machines. These resources can be used to complete tasks requiring any amount of computation time and capacity. Today, such resources are supplied by centralized cloud providers which, are constrained by closed networks, proprietary payment systems, and hard-coded provisioning operations. Also core to Golem’s built-in feature set is a dedicated Ethereum-based transaction system, which enables direct payments between requestors, providers, and software developers.
 
