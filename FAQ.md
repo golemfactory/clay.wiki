@@ -1,4 +1,4 @@
-[Security](#is-it-safe?)
+[Security](###is-it-safe?)
 # How and why Golem will change the world (or at least the Internet)
 ### What is Golem?
 
