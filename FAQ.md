@@ -1,4 +1,4 @@
-[Security](.#who-can-use-golem-and-why?)
+[Security](./FAQ#who-can-use-golem-and-why?)
 # How and why Golem will change the world (or at least the Internet)
 ### What is Golem?
 
