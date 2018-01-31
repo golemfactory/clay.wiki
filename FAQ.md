@@ -1,7 +1,7 @@
-[create an anchor](#anchors-in-markdown)
+
 # How and why Golem will change the world (or at least the Internet)
-### What is Golem?
-anchor is markdown
+[create an anchor](### What-is-Golem?)
+
 Golem connects computers in a peer-to-peer network, enabling both application owners and individual users ("**requestors**") to rent resources of other users’ ("**providers**") machines. These resources can be used to complete tasks requiring any amount of computation time and capacity. Today, such resources are supplied by centralized cloud providers which, are constrained by closed networks, proprietary payment systems, and hard-coded provisioning operations. Also core to Golem’s built-in feature set is a dedicated Ethereum-based transaction system, which enables direct payments between requestors, providers, and software developers.
 
 The function of Golem as the backbone of a decentralized market for computing power can be considered both Infrastructure-as-a-Service (IaaS), as well as Platform-as-a-Service (PaaS). However, Golem reveals its true potential by adding dedicated software integrations to the equation. Any interested party is free to create and deploy software to the Golem network by publishing it to the Application Registry. Together with the Transaction Framework, developers can also extend and customize the payment mechanism resulting in unique mechanisms for monetizing software.
