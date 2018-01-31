@@ -1,4 +1,4 @@
-[Security](./FAQ#who-can-use-golem-and-why?)
+[Security](https://github.com/golemfactory/golem/wiki/FAQ#how-golem-will-help-to-build-a-new-internet-of-tomorrow)
 # How and why Golem will change the world (or at least the Internet)
 ### What is Golem?
 
