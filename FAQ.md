@@ -204,6 +204,8 @@ The first things to do if you have any error while running Golem are:
 
 * [Check your logs](https://github.com/golemfactory/golem/wiki/Testing#where-are-the-logs), copy any Error or Critical message you find and search for them on our Github. This will help you find any related issues, open bugs, or troubleshooting tips
 
+* [Check our troubleshooting doc](https://docs.golem.network/10-troubleshooting.html) for related errors and fixes
+
 * Reach out to us on [Rocket Chat](chat.golem.network) with a detailed description of the issue
 
 * Send a detailed description of the issues along with attached log files to contact@golem.network
