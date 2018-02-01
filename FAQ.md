@@ -202,5 +202,11 @@ The first things to do if you have any error while running Golem are:
 
 * Make sure your ports are forwarded properly or have a router that supports uPNP
 
-* [Check your logs](https://github.com/golemfactory/golem/wiki/Testing#where-are-the-logs), copy any Error or Critical message you find and search for them on our Github. This will help you find any related issues, open bugs, or troubleshooting tips.
+* [Check your logs](https://github.com/golemfactory/golem/wiki/Testing#where-are-the-logs), copy any Error or Critical message you find and search for them on our Github. This will help you find any related issues, open bugs, or troubleshooting tips
+
+* Reach out to us on [Rocket Chat](chat.golem.network) with a detailed description of the issue
+
+* Send a detailed description of the issues along with attached log files to contact@golem.network
+
+* If you feel confident you discovered a bug in the system or a missing critical feature, you can [create an issue on GitHub](https://github.com/golemfactory/golem/issues). Please provide relevant log entries, screenshots, and detailed descriptions of expected vs. actual app behavior
 
