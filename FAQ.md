@@ -160,3 +160,14 @@ Key security elements will be:
 * Together, the application registry and transaction framework mitigates Sybil and whitewashing attacks by providing an disincentive to participate, introducing an economic and computational cost to participation, and providing a metric for reputation in order to maintain optimal connectivity.
 * The Ethereum integration and transaction framework makes custom payment-based security mechanisms possible, eg. escrows, deposits, insurance and audit proofs.
 * Security audits will be conducted for every release, performed by external contractors.
+
+# Using Golem
+
+### Getting Started
+
+[Installation on Mac](https://github.com/golemfactory/golem/wiki/Installation-on-Mac)
+
+[Installation on Windows 10](https://github.com/golemfactory/golem/wiki/Installation-on-Windows)
+
+[Installation on Ubuntu](https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu)
+
