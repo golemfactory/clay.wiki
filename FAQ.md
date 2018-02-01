@@ -58,6 +58,24 @@ We believe, that in the future, the Internet will be a truly decentralized netwo
 
 Better data-sharing technologies are necessary, but taking into account the ongoing development of IPFS/Filecoin and Swarm, the appropriate solutions seem to be within reach. Eventually, the Ethereum network will become more scalable, more efficient, and include a fully functional network of micropayment channels. Once these technologies become available, it is easy to imagine Golem primarily as a platform for microservices, allowing users to run both small (e.g. a note-taking app) and large (e.g. a streaming service) applications in a completely decentralized way. Although ambitious, this vision seems to be the ultimate argument for Golem’s long-term potential.
 
+### When will the latest version be released?
+
+Right now we cannot set a specific date for our next release. The best I can say is "as soon as its ready". While this answer in not particularly exciting, our technology certainly is.
+
+We are working on brand-new, uniquely complex, and highly disruptive technology every day. This requires careful research, execution, and testing. We want to release the most secure and user friendly versions of the Golem App. This is not only important for Golem and our users, it is integral to the health of the blockchain ecosystem.
+
+If you want to stay up to date on our progress, please follow our Rocket Chat. We post announcements and dev updates there. You can also connect with our team and fellow users to learn more about Golem. Our Github is also a good source if you want to take a look at our code.
+
+https://chat.golem.network
+
+https://github.com/golemfactory/golem
+
+For specific updates on Brass progress, check our KanBan: 
+
+https://trello.com/b/YL1qZ2pZ/brass-kanban
+
+Thanks for your support and patience while we deliver our product!
+
 # Golem technology
 ### How Golem works?
 
