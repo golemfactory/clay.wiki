@@ -182,4 +182,4 @@ To check if your ports are forwarded correctly you can use www.canyouseeme.org
 
 ### App Overview
 
-[Getting Started](https://docs.golem.network/01-getting-started.html){:target="_blank"}
+[Getting Started](https://docs.golem.network/01-getting-started.html {:target="_blank"})
