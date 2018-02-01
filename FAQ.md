@@ -2,6 +2,7 @@
 
 * [How Golem Works](https://github.com/golemfactory/golem/wiki/FAQ#golem-technology)
 * [Business Model](https://github.com/golemfactory/golem/wiki/FAQ#golem-business-model)
+* [Safety and Security](https://github.com/golemfactory/golem/wiki/FAQ#safety-and-security)
 * [Using Golem](https://github.com/golemfactory/golem/wiki/FAQ#using-golem)
 
 # How and why Golem will change the world (or at least the Internet)
