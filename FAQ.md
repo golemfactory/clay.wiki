@@ -182,4 +182,25 @@ To check if your ports are forwarded correctly you can use www.canyouseeme.org
 
 ### App Overview
 
-[Getting Started](https://docs.golem.network/01-getting-started.html {:target="_blank"})
+Here are some direct links designed to give you a top to bottom overview of the Golem App. Included in these docs are some troubleshooting tips for common issues. 
+
+* [Getting Started](https://docs.golem.network/01-getting-started.html)
+
+* [Running Golem](https://docs.golem.network/02-running-golem.html)
+
+* [Adding Tasks](https://docs.golem.network/03-adding-tasks.html)
+
+* [Task Settings](https://docs.golem.network/04-task-settings.html)
+
+* [Troubleshooting](https://docs.golem.network/10-troubleshooting.html)
+
+### What to do if something goes wrong?
+
+The first things to do if you have any error while running Golem are:
+
+* Make sure you have the [latest version](https://github.com/golemfactory/golem/releases) installed
+
+* Make sure your ports are forwarded properly or have a router that supports uPNP
+
+* [Check your logs](https://github.com/golemfactory/golem/wiki/Testing#where-are-the-logs), copy any Error or Critical message you find and search for them on our Github. This will help you find any related issues, open bugs, or troubleshooting tips.
+
