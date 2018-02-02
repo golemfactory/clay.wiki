@@ -233,5 +233,5 @@ The first things to do if you have any error while running Golem are:
 
 * If you feel confident you discovered a bug in the system or a missing critical feature, you can [create an issue on GitHub](https://github.com/golemfactory/golem/issues). Please provide relevant log entries, screenshots, and detailed descriptions of expected vs. actual app behavior
 
-[back to top](
+[back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
