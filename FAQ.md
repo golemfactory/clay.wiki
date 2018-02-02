@@ -6,6 +6,7 @@
 * [Using Golem](https://github.com/golemfactory/golem/wiki/FAQ#using-golem)
 * [Golem vs. Others](https://github.com/golemfactory/golem/wiki/FAQ#comparing-golem-to-other-services)
 * [Golem Token](https://github.com/golemfactory/golem/wiki/FAQ#golem-token)
+* [Read our Whitepaper](https://golem.network/doc/Golemwhitepaper.pdf)
 
 # How and why Golem will change the world (or at least the Internet)
 ### What is Golem?
