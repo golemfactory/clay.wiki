@@ -165,6 +165,25 @@ Golem software is open-source and as such it can be forked by other parties. We 
 * What Golem Network delivers is an infrastructure, open for any project, software, dapp, community etc. willing to use it. So any individual or organisation interested in building a decentralized solution (or a decentralized marketplace) will be able to use Golem as a platform, without a need of copying it. Therefore, developers will not be interested in copying Golem as long as we will be able to provide all the features they need.   
 * Requestors choose where to buy computing power based on price and functionality. Our real competitors are Amazon Web Services, Google Cloud and other cloud providers. Our aim is to provide similar functionality at much lower prices.   
 
+### How do you ensure fairness of task assignment in the network?
+
+Right now it's mostly random. The most important is facilitating a direct connection and a quick network which will allow nodes to get tasks assigned to them as quickly as possible. It's a FIFO system. 
+
+Later we'll add competition where the nodes with the best price / benchmark / reputation will be chosen. The Requestor should be able to choose which of this three options is the most important to them.
+
+As the network grows we will be testing and implementing these methods to put the power in the user’s hands and ensure a healthy network.
+
+### How does Golem compare to current/real supercomputers?
+
+Supercomputers use fast low latency links between processors to exchange information about states of computation really (really) fast. Golem is being created to function in a different environment - medium to high latency connections. Golem is solving different sets of tasks at a fraction of the price.
+
+### When will you support GPUs and How?
+
+When we find or create suitable virtualization solution that supports virtual GPU on all our platforms. We’ve done some tests for Nvidia Docker, so there is a chance that Nvidia users may have support for GPU activated earlier. Also, Linux users may expect GPU support sooner than users of another OS. We plan to focus on that after the Brass release and we hope to have it ready with Clay or a little bit earlier.
+
+In the future, as the network evolves and more developers build on top of Golem, we may explore other avenues beyond virtualization for computation environments, like host-direct modes. This is not a priority focus at this time though.
+
+
 ### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
 # Safety and Security
@@ -289,6 +308,16 @@ iEXEC’s idea sounds very similar to Golem, but it is not exactly so, as iEXEC 
 SONM’s goal is similar to what we are trying to achieve. According to SONM’s team, it is a "secure and cost-effective fog supercomputer, designed for general-purpose computing, from mobile app hosting to video rendering to DNA analysis. Miners all over the world can leverage their idle computer power to become part of the SONM network." But, although we have tried really hard to comprehend their development process, it's really hard to tell where are they heading at the moment. We have yet to see how they have solved fundamental problems for such a design to work. 
 
 For now it is safe to say that the main difference between us is license (Golem: GPLv3, SONM: Apache Licence 2.0) - they announced that their main framework or a platform is called COCAINE (Configurable Omnipotent Custom Applications Integrated Network Engine) https://tech.yandex.com/cocaine/. In addition, we are not using any third party frameworks.
+
+### Golem vs. BOINC
+
+* BOINC is not a marketplace
+* It is a centralized solution (you cannot just join as requestor)
+* BOINC verification is based on excessive redundancy (everything is computed 3 times)
+* trust comes from centralization (because providers get tasks only from whitelisted requestors, requestors are trusted)
+
+Also, because there is no market and BOINC is based on computing time donations, you have to jump through many hoops to be able to become a requestor. 
+
 
 ### Does Golem Factory invest in other businesses? ICOs?
 
