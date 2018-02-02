@@ -219,7 +219,7 @@ Here are some direct links designed to give you a top to bottom overview of the 
 
 The first things to do if you have any error while running Golem are:
 
-* Make sure you have the [latest version](https://github.com/golemfactory/golem/releases) installed
+* Make sure you have the [latest version](https://github.com/golemfactory/golem#installing-and-testing) installed
 
 * Make sure your ports are forwarded properly or have a router that supports uPNP
 
