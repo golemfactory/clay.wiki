@@ -110,6 +110,8 @@ We are building the transaction framework on top of Ethereum. Ethereum gives us 
 
 We're using IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
+### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
+
 # Golem business model
 ### How will payments work in Golem?
 
@@ -162,6 +164,8 @@ Golem software is open-source and as such it can be forked by other parties. We 
 * Golem business model strongly a favors larger network over a smaller network, so the first and largest network will always be preferable over the smaller networks.
 * What Golem Network delivers is an infrastructure, open for any project, software, dapp, community etc. willing to use it. So any individual or organisation interested in building a decentralized solution (or a decentralized marketplace) will be able to use Golem as a platform, without a need of copying it. Therefore, developers will not be interested in copying Golem as long as we will be able to provide all the features they need.   
 * Requestors choose where to buy computing power based on price and functionality. Our real competitors are Amazon Web Services, Google Cloud and other cloud providers. Our aim is to provide similar functionality at much lower prices.   
+
+### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
 # Safety and Security
 ### Can you use private data for computation? Can providers see your data?
@@ -291,6 +295,8 @@ For now it is safe to say that the main difference between us is license (Golem:
 We do not invest in ICOs. We should not speculate with ETH and nowadays ICOs have enough traction to fund themselves without our help. We want to support other projects where our technology overlaps or which would make good use cases for Golem. In such a case we might invest time and resources in cooperation with in another business for our mutual benefit.
 
 Golem would prefer to work together to achieve mutual goals than to speculate and invest capital.
+
+### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
 
 # Golem Token
