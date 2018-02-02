@@ -82,6 +82,8 @@ https://trello.com/b/YL1qZ2pZ/brass-kanban
 
 Thanks for your support and patience while we deliver our product!
 
+### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
+
 # Golem technology
 ### How Golem works?
 
