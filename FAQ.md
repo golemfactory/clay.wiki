@@ -187,6 +187,8 @@ Key security elements will be:
 * The Ethereum integration and transaction framework makes custom payment-based security mechanisms possible, eg. escrows, deposits, insurance and audit proofs.
 * Security audits will be conducted for every release, performed by external contractors.
 
+### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
+
 # Using Golem
 
 ### Installing Golem
@@ -217,6 +219,41 @@ Here are some direct links designed to give you a top to bottom overview of the 
 
 * [Troubleshooting](https://docs.golem.network/10-troubleshooting.html)
 
+### What are the optimal settings for my machine to run Golem?
+
+In general we recommend a processor with multiple cores and lots of RAM. At minimum, you can run Golem with:
+
+* 2 GB RAM
+* 2 cores
+* 20 GB HDD
+* public IP or ability to forward ports
+
+For more demanding renders like the Production Benchmark (https://www.blender.org/download/demo-files/) you will need at least:
+
+* 16 GB RAM
+* 6 cores
+
+After initial tests we do not have a standard for the "optimal" machine. As the network grows there could be a way to determine which configurations perform better than others. Right now, our main focus it building a strong network. Over time computing standards will become more refined. The best rule of thumb right now is "the more power you are willing to spare, the more tasks you will receive".
+
+### How much money can I expect to make with Golem?
+
+
+It is too early to give estimates like this, but you can refer to our [blog post](https://blog.golemproject.net/why-should-render-farms-be-afraid-of-golem-3dd1b9e70f47) to understand better how we fit in the market and what financial and technical advantages we offer.
+
+As we grow, your earning potential will also grow.
+
+### Feature Requests
+
+To help get more visibility for your request feel free to send me more details to contact@golem.network. We are always looking to improve our app and your feedback is appreciated.
+
+Be sure to include:
+* Screenshots
+* Use Case
+* Pain points of existing system
+
+If this issue is more severe and disrupting your workflow within the Golem App, you can report it here as well: https://github.com/golemfactory/golem/issues
+
+
 ### What to do if something goes wrong?
 
 The first things to do if you have any error while running Golem are:
@@ -239,6 +276,23 @@ The first things to do if you have any error while running Golem are:
 
 # Comparing Golem to Other Services
 
+### Golem vs iExec
+
+iEXEC’s idea sounds very similar to Golem, but it is not exactly so, as iEXEC focuses on requestors, defined as dApps creators, that want to run off-chain computations. At least over the course of the next year we will be addressing non-overlapping use cases and users. At some point our technologies may come closer and we can learn from each other, which would likely be beneficial for both projects, as iEXEC the team seems to be competent & delivering.
+
+### Golem vs SONM
+
+SONM’s goal is similar to what we are trying to achieve. According to SONM’s team, it is a "secure and cost-effective fog supercomputer, designed for general-purpose computing, from mobile app hosting to video rendering to DNA analysis. Miners all over the world can leverage their idle computer power to become part of the SONM network." But, although we have tried really hard to comprehend their development process, it's really hard to tell where are they heading at the moment. We have yet to see how they have solved fundamental problems for such a design to work. 
+
+For now it is safe to say that the main difference between us is license (Golem: GPLv3, SONM: Apache Licence 2.0) - they announced that their main framework or a platform is called COCAINE (Configurable Omnipotent Custom Applications Integrated Network Engine) https://tech.yandex.com/cocaine/. In addition, we are not using any third party frameworks.
+
+### Does Golem Factory invest in other businesses? ICOs?
+
+We do not invest in ICOs. We should not speculate with ETH and nowadays ICOs have enough traction to fund themselves without our help. We want to support other projects where our technology overlaps or which would make good use cases for Golem. In such a case we might invest time and resources in cooperation with in another business for our mutual benefit.
+
+Golem would prefer to work together to achieve mutual goals than to speculate and invest capital.
+
+
 # Golem Token
 
 ### What is the purpose of Golem Network Token?
@@ -258,6 +312,19 @@ While we do not endorse or work with any exchanges directly, you can find a list
 
 https://coinmarketcap.com/currencies/golem-network-tokens/#markets
 
+### What wallet should I use to store GNT?
+
+The two most popular wallets used to store Golem are:
+
+https://www.myetherwallet.com
+https://github.com/ethereum/mist/releases
+
+
+Be sure to read and follow all of their safety instructions before sending your GNT to your new wallet. There are a lot of phishing scams out there, and if you are not careful, you can easily compromise your wallet security. If you follow their instructions carefully you should have no problem.
+
+For more wallet suggestions from our users [go to our chat and pose your question in the #wallets room](chat.golem.network)
+
+
 
 ### "I sent my tokens to the wrong address and my GNT is gone"
 
@@ -273,3 +340,5 @@ The best thing you can do going forward is:
 * If the support team is unresponsive, sometimes posting on the exchanges subreddit can get exposure for your issue
 
 At Golem we are only working on the App. The GNT token is an important part of our ecosystem but we are powerless to help with transactions between independent investors and 3rd party exchanges.
+
+### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
