@@ -237,3 +237,38 @@ The first things to do if you have any error while running Golem are:
 ### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
 # Comparing Golem to Other Services
+
+# Golem Token
+
+### What is the purpose of Golem Network Token?
+
+GNT is used to pay for rented computing power on the network. For more information about how GNT fits into the network, see our blog post on the [Economics of the Golem Network Token](https://blog.golemproject.net/the-economics-of-the-golem-network-token-d64c1a50b1d5)
+
+### Can I deposit and withdraw real GNT during the Alpha test?
+
+Since we are in the Alpha stage our first POC, all GNT on the app is test GNT (tGNT) and has no value outside of the app. We have purposely removed deposit and withdrawal options from the Alpha test because they are not necessary. Do not under any circumstances attempt to send real GNT to your node ID, you will lose your tokens permanently and we cannot get them back for you.
+
+When we launch the mainnet version of the app, we will have deposit and withdrawal options for real GNT.
+
+### Where to Purchase GNT
+
+While we do not endorse or work with any exchanges directly, you can find a list of exchanges that offer GNT here:
+
+
+https://coinmarketcap.com/currencies/golem-network-tokens/#markets
+
+
+### "I sent my tokens to the wrong address and my GNT is gone"
+
+At Golem we do not work directly with any exchanges or facilitate transactions of GNT from Wallets to Exchanges or vice versa. For that reason we cannot help you get your tokens back or reverse the transaction. Transactions on the blockchain are irreversible.
+
+But we can still offer some help.
+
+The best thing you can do going forward is:
+
+* Search for the transaction on etherscan.io
+* You can use your public key
+* Gather information from etherscan and send to your exchanges support team
+* If the support team is unresponsive, sometimes posting on the exchanges subreddit can get exposure for your issue
+
+At Golem we are only working on the App. The GNT token is an important part of our ecosystem but we are powerless to help with transactions between independent investors and 3rd party exchanges.
