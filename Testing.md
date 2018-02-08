@@ -28,7 +28,7 @@ Creating a subnet of nodes [here](https://github.com/golemfactory/golem/wiki/Cre
 
 
 # How can you send us your comments? 
-Add a new issue to the repository or write a comment on [Rocket Chat](chat.golem.network). Add an annotation "[ERR]", "[UX]" or "[FUNC]" (see description above). If you add information about an error, please append as much information as possible, try to add screenshots and put your logs [[in the directory|https://drive.google.com/folderview?id=0B8jXV0W-_NcWVFM0RU9XWlI4Q2M&usp=drive_web#list]]. Check directory description, to see how you should name your files. Your log will be created in your golem directory and named `golem_machinename.log`, 'golem_client.log` and `golem_gui.log`. 
+Add a new issue to the repository or write a comment on [Rocket Chat](chat.golem.network). Add an annotation "[ERR]", "[UX]" or "[FUNC]" (see description above). If you add information about an error, please append as much information as possible, try to add screenshots and attach your logs to the issue. You can send your detailed comments to [contact@golem.network](mailto:contact@golem.network) with all the above information and attachments.
 
 # Where are the logs?
 _From version 0.10.0 and up_
