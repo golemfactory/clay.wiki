@@ -4,7 +4,7 @@
 * [Business Model](https://github.com/golemfactory/golem/wiki/FAQ#golem-business-model)
 * [Safety and Security](https://github.com/golemfactory/golem/wiki/FAQ#safety-and-security)
 * [Using Golem (Troubleshooting)](https://github.com/golemfactory/golem/wiki/FAQ#using-golem)
-   - [What to do if something goes wrong](https://github.com/golemfactory/golem/wiki/FAQ#what-do-i-do-if-something-goes-wrong)
+   - [What to do if Something Goes Wrong](https://github.com/golemfactory/golem/wiki/FAQ#what-do-i-do-if-something-goes-wrong)
 * [Golem vs. Others](https://github.com/golemfactory/golem/wiki/FAQ#comparing-golem-to-other-services)
 * [Golem Token](https://github.com/golemfactory/golem/wiki/FAQ#golem-token)
 * [Read our Whitepaper (ctrl + click to open in new tab)](https://golem.network/doc/Golemwhitepaper.pdf)
