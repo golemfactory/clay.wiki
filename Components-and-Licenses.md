@@ -1,6 +1,6 @@
 Golem is open source and distributed under [GPLv3 license](https://www.gnu.org/licenses/gpl-3.0.html).
 
-It communicates with external technologies some of them may be downloaded and install with Golem package:
+It communicates with external technologies some of them may be downloaded and installed with the Golem package:
 * [Docker](https://www.docker.com/) (Apache License 2)
 * [FreeImage](http://freeimage.sourceforge.net/) (GPLv3)
 * [Geth](https://github.com/ethereum/go-ethereum/wiki/geth) (GPLv3)
