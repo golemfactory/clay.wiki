@@ -299,6 +299,19 @@ The first things to do if you have any error while running Golem are:
 
 * If you feel confident you discovered a bug in the system or a missing critical feature, you can [create an issue on GitHub](https://github.com/golemfactory/golem/issues). Please provide relevant log entries, screenshots, and detailed descriptions of expected vs. actual app behavior. Fore more instruction on reporting issues [check here](https://github.com/golemfactory/golem/wiki/Testing#what-kind-of-comments-do-we-expect)
 
+### My task is stuck and not rendering
+
+* Check if you can see your node on https://stats.golem.network/show
+* Test for open ports 3282, 40102 and 40103 with an external tool like canyouseeme.org ( app must be running )
+* Adjust your Network Trust settings to accept more incoming nodes
+* Check your task settings to see if you set high enough task and subtask timeouts, if not, retest with higher timeout thresholds
+* Test a smaller blender file to see if it renders: [Golem Logo Demo](http://golem.timjones.id.au/)
+* Check for errors in your logs [found here](https://github.com/golemfactory/golem/wiki/Testing#where-are-the-logs)
+* If you still cannot render a task send the following to contact@golem.network:
+    - A screenshot or description of your task settings and network trust settings
+    - Your Golem.log and Hyperg.log files
+    - The name and size of the blender file you were attempting to render
+
 ### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
 # Comparing Golem to Other Services
