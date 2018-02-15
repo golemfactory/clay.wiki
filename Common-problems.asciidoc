@@ -1,0 +1,301 @@
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+# Table of Contents
+toc::[]
+
+# Installing
+These are the common problems while installing the released versions
+
+## Common
+
+## Windows
+
+## Mac
+
+## Linux
+
+# Running
+These are the common problems while running the released versions
+
+## Common
+
+### Final image has magenta elements
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+On completion of a blender task on the network the image shows magenta elements where it should not.
+
+#### Description:
+When the textures for rendering are missing it replaces them with these magenta elements. Please include all required texture files in the golem-task.
+
+#### Resolution:
+Check that you're using relative paths in your scene and that you have added all the required resources during task definition.
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+## Windows
+
+## Mac
+
+## Linux
+
+# Builds and tests
+These are the common problems while running tests and building packages.
+
+## Common
+### Enum has Int field
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`python setup.py develop` shows `Enum has Int field`
+
+#### Description:
+A dependency upgraded enum34 to a wrong version, please uninstall it.
+
+#### Resolution:
+Run with virtualenv enabled:
+```
+pip uninstall enum34
+```
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+## Windows
+### Import error: Twisted requires zope.interface
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`pip install -r requirements.txt` shows `Import error: Twisted requires zope.interface 3.6.0 or later: no module named zope.interface.`
+
+#### Description:
+`zope.interface` was installed incorrectly. please re-install it with easy_install as non-admin user
+
+#### Resolution:
+Run in non-admin cmd with venv enabled:
+```
+easy_install zope.interface
+```
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+### ImportError: No system module 'pywintypes'
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`pip install -r requirements.txt` shows `ImportError: No system module 'pywintypes' (pywintypes27.dll)`
+
+#### Description:
+`pywin32` was installed incorrectly, it is missing a dll. please install the dll by downloading the correct version and adding it to the package or somewhere in the PATH
+
+#### Resolution:
+Download pywin32 https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/[from this site] install and copy $PYTHON/Lib/site-packages/pywin32_system32/pywintypes36.dll into $PYTHON/Lib/site-packages/win32/
+
+or
+
+Add `$PYTHON/Lib/site-packages/pypiwin32_system32` to the system PATH and restart your cmd
+
+#### Found
+- 23-nov-2017 by @maaktweluit during development of #1400
+- Before 0.7.1 by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+external dependency
+
+### EnvironmentError: Library "libgcc_s_dw2-1.dll" not found
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+When building in the mingw32 terminal `python setup.py develop` shows `EnvironmentError: Library "libgcc_s_dw2-1.dll" not found`
+
+#### Description:
+Your mingw32 installation is missing a required library, please download and add it manually.
+
+#### Resolution:
+Download the package gcc-core-4.4.0-mingw32-dll.tar.gz https://sourceforge.net/projects/mingw/files/MinGW/Base/gcc/Version4/Previous%20Release%20gcc-4.4.0/[from here]. Copy required dll from the bin folder into your mingw bin folder.
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+### ImportError: No module named win32api
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+When running `python setup.py develop` it shows `ImportError: No module named win32api`
+
+#### Description:
+pypiwin32 failed to install, try installing it without cache
+
+#### Resolution:
+Run this while your venv is loaded.
+`python -m pip install --no-cache pypiwin32`
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+### Bad magic number in ...
+
+#### Symptoms:
+When running `python setup.py develop` it shows `Bad magic number in ...`
+
+#### Description:
+There is an error with your pyc files, please delete the and run again.
+
+#### Resolution:
+Run this in your golem source folder.
+`find . -name '*.pyc' -delete`
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+## Mac
+
+## Linux
+### Building TaskCollector failed make: g++-5: Command not found
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`setup.py develop` shows `Building TaskCollector failed b'make: g++-5: Command not found\nmake: *** [Release/taskcollector] Error 127\n'`
+
+#### Description:
+You are missing the `g\++-5` shortcut on your system library folder, you can link it to `g++`
+
+#### Resolution:
+```
+sudo ln -s /usr/bin/g\+\+ /usr/bin/g\+\+-5
+```
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+# Running source
+These are the common problems when setting up and running from source
+
+## Common
+
+### argument --log-format: conflicting option
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`pytest` shows `argparse.ArgumentError: argument --log-format: conflicting option string(s): --log-format`
+
+#### Description:
+Pytest and plugins are installed as an incorrect version, please re-install them from requirements-tst.txt
+
+#### Resolution:
+Clear your virtualenv and re install requirements.
+```
+python3 -m venv .venv --clear
+pip install -r requirements.txt -r requirements-test.txt
+```
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+unknown
+
+## Windows
+
+## Mac
+
+## Linux
+
+### EnvironmentError: Library "OpenEXR.so" not found
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`golem.log` shows `Library "OpenEXR.so" not found`
+
+#### Description:
+You are missing the OpenEXR library in your system library folder, you can copy it from the installed python package to resolve this
+
+#### Resolution:
+`sudo cp $HOME/.virtualenvs/golem-env/lib/python2.7/site-packages/OpenEXR.so /usr/lib/`
+or
+Copy the OpenEXR.so from the Golem package
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+Pre python3, latest version 0.7.1
+
+### EnvironmentError: Library "_psutil_linux.so" not found
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`golem.log` shows `EnvironmentError: Library "('_psutil_linux.x86_64-linux-gnu.so', '_psutil_linux.so', '/usr/local/lib/python2.7/dist-packages/psutil/_psutil_linux.so')" not found`
+
+#### Description:
+You are missing the Process and system library in your system library folder.
+
+#### Resolution:
+Simplest way to fix this is to create a symlink:
+` sudo ln -s /usr/lib/python2.7/dist-packages/psutil /usr/local/lib/python2.7/dist-packages/psutil`
+and then
+`sudo ln -s /usr/local/lib/python2.7/dist-packages/psutil/_psutil_linux.x86_64-linux-gnu.so /usr/local/lib/python2.7/dist-packages/psutil/_psutil_posix.so`
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
+
+#### Affected version:
+Pre python3, latest version 0.7.1
