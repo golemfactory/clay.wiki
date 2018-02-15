@@ -1,6 +1,5 @@
-:toc: macro
-:toc-title:
-:toclevels: 9
+:toc:
+:toclevels: 2
 
 # Table of Contents
 toc::[]
