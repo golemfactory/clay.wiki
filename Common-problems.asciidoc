@@ -212,35 +212,6 @@ No issue reported
 #### Affected version:
 unknown
 
-## Mac
-
-## Linux
-### Building TaskCollector failed make: g++-5: Command not found
-_TODO: reproduce and copy full errors_
-
-#### Symptoms:
-`setup.py develop` shows 
-```
-Building TaskCollector failed b'make: g++-5: Command not found\nmake: *** [Release/taskcollector] Error 127\n'
-```
-
-#### Description:
-You are missing the `g\++-5` shortcut on your system library folder, you can link it to `g++`
-
-#### Resolution:
-```
-sudo ln -s /usr/bin/g\+\+ /usr/bin/g\+\+-5
-```
-
-#### Found
-unknown date by unknown
-
-#### Relates to:
-No issue reported
-
-#### Affected version:
-unknown
-
 ### UnicodeDecodeError: 'utf-8' codec can't decode
 
 #### Symptoms:
@@ -302,6 +273,35 @@ def console_to_str(s):
 
 #### Relates to:
 https://github.com/golemfactory/golem/issues/1707
+
+#### Affected version:
+unknown
+
+## Mac
+
+## Linux
+### Building TaskCollector failed make: g++-5: Command not found
+_TODO: reproduce and copy full errors_
+
+#### Symptoms:
+`setup.py develop` shows 
+```
+Building TaskCollector failed b'make: g++-5: Command not found\nmake: *** [Release/taskcollector] Error 127\n'
+```
+
+#### Description:
+You are missing the `g\++-5` shortcut on your system library folder, you can link it to `g++`
+
+#### Resolution:
+```
+sudo ln -s /usr/bin/g\+\+ /usr/bin/g\+\+-5
+```
+
+#### Found
+unknown date by unknown
+
+#### Relates to:
+No issue reported
 
 #### Affected version:
 unknown
