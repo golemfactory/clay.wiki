@@ -35,3 +35,15 @@ You should catch an `autobahn.wamp.ApplicationError` in `sync_wait`:
         sync_wait(deferred)
     except ApplicationError as err:
         print("Error: {}".format(err))
+
+
+## How do I create a database migration script?
+After you update your models and bump the schema version, simply run 
+
+```
+python setup.py migration [--force/-f]
+```
+
+That command will generate a new script in `golem.database.schemas`. Please review that file before committing. 
+
+**NOTE: if you rename a property / model, `peewee_migrate` will generate a series of `remove_fields` + `add_fields` / `remove_model` + `create_model` calls. Please replace those with `rename_table` and `rename_field` accordingly.** Otherwise, the migration script will cause unnecessary data loss.
