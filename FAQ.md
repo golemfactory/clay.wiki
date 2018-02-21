@@ -31,7 +31,7 @@ If you are an owner of an open source or proprietary software (like a rendering 
 
 ### What is the current state of the project and the way ahead?
 
-The alpha version was launched in August 2016, with the code available for review. The alpha version (codename Brass Golem) will be focused on CGI rendering in Blender (blender.org) and is mainly a proof of concept, although we expect it will be useful for blender users and once we move to release version will have a group of dedicated users.
+The alpha version was launched in August 2016, with the code available for review. The alpha version (codename Brass Golem) will be focused on CGI rendering in Blender (blender.org) and will be our MVP, although we expect it will be useful for blender users and once we move to release version will have a group of dedicated users.
 
 You can follow our Brass Golem KanBan here: https://trello.com/b/YL1qZ2pZ/brass-kanban
 
@@ -39,7 +39,7 @@ You can follow our Brass Golem KanBan here: https://trello.com/b/YL1qZ2pZ/brass-
 
 > ...these are created to fulfill one goal
 
-Brass Golem is where we are at the moment with our proof-of-concept, in alpha testing now. This current version of Golem is only focused on rendering in Blender and LuxRender, and although it will be useful to CGI artists, we consider CGI rendering to be a proof of concept primarily, and also a training ground. Brass Golem should be frozen within 6 months after the end of our crowdfunding period and a full battery of tests. Even though we do not expect that Blender CGI rendering will create enough turnover to justify all the work we have put into the project, this will be the first decentralized computation market.
+Brass Golem is where we are at the moment with our MVP, in alpha testing now. This current version of Golem is only focused on rendering in Blender and LuxRender, and although it will be useful to CGI artists, we consider CGI rendering to be one use case among many, and also a training ground. Brass Golem should be frozen within 6 months after the end of our crowdfunding period and a full battery of tests. Even though we do not expect that Blender CGI rendering will create enough turnover to justify all the work we have put into the project, this will be the first decentralized computation market.
 
 * [Clay Golem](https://github.com/imapp-pl/golem/wiki/Roadmap#clay-golem) 
 
