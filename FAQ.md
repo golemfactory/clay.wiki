@@ -260,6 +260,8 @@ For more demanding renders like the Production Benchmark (https://www.blender.or
 * 16 GB RAM
 * 6 cores
 
+In the future we plan to support GPUs for use within Golem. Docker currently only supports virtualization for Nvidia GPUs, so those cards are likely to be supported by Golem before other models. GPU support is planned for the Clay release.
+
 After initial tests we do not have a standard for the "optimal" machine. As the network grows there could be a way to determine which configurations perform better than others. Right now, our main focus it building a strong network. Over time computing standards will become more refined. The best rule of thumb right now is "the more power you are willing to spare, the more tasks you will receive".
 
 ### How much money can I expect to make with Golem?
