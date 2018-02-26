@@ -280,6 +280,58 @@ unknown
 ## Mac
 
 ## Linux
+
+
+### ModuleNotFoundError: No module named 'setuptools'
+
+#### Symptoms:
+`python setup.py develop` shows 
+```
+Traceback (most recent call last):
+  File "setup.py", line 5, in <module>
+    from setuptools import setup
+ModuleNotFoundError: No module named 'setuptools'
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 63, in apport_excepthook
+    from apport.fileutils import likely_packaged, get_recent_crashes
+  File "/usr/lib/python3/dist-packages/apport/__init__.py", line 5, in <module>
+    from apport.report import Report
+  File "/usr/lib/python3/dist-packages/apport/report.py", line 30, in <module>
+    import apport.fileutils
+  File "/usr/lib/python3/dist-packages/apport/fileutils.py", line 23, in <module>
+    from apport.packaging_impl import impl as packaging
+  File "/usr/lib/python3/dist-packages/apport/packaging_impl.py", line 23, in <module>
+    import apt
+  File "/usr/lib/python3/dist-packages/apt/__init__.py", line 23, in <module>
+    import apt_pkg
+ModuleNotFoundError: No module named 'apt_pkg'
+
+Original exception was:
+Traceback (most recent call last):
+  File "setup.py", line 5, in <module>
+    from setuptools import setup
+ModuleNotFoundError: No module named 'setuptools'
+```
+
+#### Description:
+You are missing the python-dev package, it is required to run golem from source
+
+#### Resolution:
+Install python3.6-dev
+```
+sudo apt-get install python3.6-dev -y
+```
+
+#### Found
+23 feb 2018 by @kascheri12
+
+#### Relates to:
+https://github.com/golemfactory/golem/issues/2184
+
+#### Affected version:
+All golem versions, commands are applicable from `0.12.0` ( python version upgrade )
+
 ### Building TaskCollector failed make: g++-5: Command not found
 _TODO: reproduce and copy full errors_
 
@@ -397,56 +449,6 @@ https://github.com/golemfactory/golem/pull/2012
 
 #### Affected version:
 Last working version on 3.5 is 0.11.0, from 0.12.0 python3.6 is required
-
-### ModuleNotFoundError: No module named 'setuptools'
-
-#### Symptoms:
-`python setup.py develop` shows 
-```
-Traceback (most recent call last):
-  File "setup.py", line 5, in <module>
-    from setuptools import setup
-ModuleNotFoundError: No module named 'setuptools'
-Error in sys.excepthook:
-Traceback (most recent call last):
-  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 63, in apport_excepthook
-    from apport.fileutils import likely_packaged, get_recent_crashes
-  File "/usr/lib/python3/dist-packages/apport/__init__.py", line 5, in <module>
-    from apport.report import Report
-  File "/usr/lib/python3/dist-packages/apport/report.py", line 30, in <module>
-    import apport.fileutils
-  File "/usr/lib/python3/dist-packages/apport/fileutils.py", line 23, in <module>
-    from apport.packaging_impl import impl as packaging
-  File "/usr/lib/python3/dist-packages/apport/packaging_impl.py", line 23, in <module>
-    import apt
-  File "/usr/lib/python3/dist-packages/apt/__init__.py", line 23, in <module>
-    import apt_pkg
-ModuleNotFoundError: No module named 'apt_pkg'
-
-Original exception was:
-Traceback (most recent call last):
-  File "setup.py", line 5, in <module>
-    from setuptools import setup
-ModuleNotFoundError: No module named 'setuptools'
-```
-
-#### Description:
-You are missing the python-dev package, it is required to run golem from source
-
-#### Resolution:
-Install python3.6-dev
-```
-sudo apt-get install python3.6-dev -y
-```
-
-#### Found
-23 feb 2018 by @kascheri12
-
-#### Relates to:
-https://github.com/golemfactory/golem/issues/2184
-
-#### Affected version:
-All golem versions, commands are applicable from 0.12.0 ( python version upgrade )
 
 ### EnvironmentError: Library "OpenEXR.so" not found
 _TODO: reproduce and copy full errors_
