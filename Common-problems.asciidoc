@@ -345,6 +345,109 @@ unknown
 
 ## Linux
 
+### SyntaxError: invalid syntax
+
+#### Symptoms:
+`python golemapp.py` shows 
+```
+Traceback (most recent call last):
+  File "/usr/local/bin/golemapp", line 11, in <module>
+    load_entry_point('golem', 'gui_scripts', 'golemapp')()
+  File "/usr/local/lib/python3.5/dist-packages/pkg_resources/__init__.py", line 572, in load_entry_point
+    return get_distribution(dist).load_entry_point(group, name)
+  File "/usr/local/lib/python3.5/dist-packages/pkg_resources/__init__.py", line 2755, in load_entry_point
+    return ep.load()
+  File "/usr/local/lib/python3.5/dist-packages/pkg_resources/__init__.py", line 2408, in load
+    return self.resolve()
+  File "/usr/local/lib/python3.5/dist-packages/pkg_resources/__init__.py", line 2414, in resolve
+    module = __import__(self.module_name, fromlist=['__name__'], level=0)
+  File "/home/kentrendz/golem/golemapp.py", line 15, in <module>
+    from golem.node import Node
+  File "/home/kentrendz/golem/golem/node.py", line 4, in <module>
+    from golem.client import Client
+  File "/home/kentrendz/golem/golem/client.py", line 60, in <module>
+    from golem.task.taskserver import TaskServer
+  File "/home/kentrendz/golem/golem/task/taskserver.py", line 25, in <module>
+    from .server import concent
+  File "/home/kentrendz/golem/golem/task/server/concent.py", line 4, in <module>
+    from golem.network.concent.handlers_library import library
+  File "/home/kentrendz/golem/golem/network/concent/handlers_library.py", line 29
+    self._handlers: typing.Dict[message.base.Message, weakref.ref] = {}
+                  ^
+SyntaxError: invalid syntax
+```
+
+#### Description:
+The project switched to python 3.6 as lowest supported version, this error indicates python3.5 can not run the code anymore
+
+#### Resolution:
+Install python3.6 next to your system python ( do not replace it! )
+```
+sudo add-apt-repository ppa:jonathonf/python-3.6
+sudo apt-get update && sudo apt-get install python3.6 python3.6-dev python3.6-venv -y
+```
+or
+Build python 3.6 including dev and venv.
+
+#### Found
+22 feb 2018 by @kascheri12
+
+#### Relates to:
+https://github.com/golemfactory/golem/pull/2012
+
+#### Affected version:
+Last working version on 3.5 is 0.11.0, from 0.12.0 python3.6 is required
+
+### ModuleNotFoundError: No module named 'setuptools'
+
+#### Symptoms:
+`python setup.py develop` shows 
+```
+Traceback (most recent call last):
+  File "setup.py", line 5, in <module>
+    from setuptools import setup
+ModuleNotFoundError: No module named 'setuptools'
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 63, in apport_excepthook
+    from apport.fileutils import likely_packaged, get_recent_crashes
+  File "/usr/lib/python3/dist-packages/apport/__init__.py", line 5, in <module>
+    from apport.report import Report
+  File "/usr/lib/python3/dist-packages/apport/report.py", line 30, in <module>
+    import apport.fileutils
+  File "/usr/lib/python3/dist-packages/apport/fileutils.py", line 23, in <module>
+    from apport.packaging_impl import impl as packaging
+  File "/usr/lib/python3/dist-packages/apport/packaging_impl.py", line 23, in <module>
+    import apt
+  File "/usr/lib/python3/dist-packages/apt/__init__.py", line 23, in <module>
+    import apt_pkg
+ModuleNotFoundError: No module named 'apt_pkg'
+
+Original exception was:
+Traceback (most recent call last):
+  File "setup.py", line 5, in <module>
+    from setuptools import setup
+ModuleNotFoundError: No module named 'setuptools'
+```
+
+#### Description:
+You are missing the python-dev package, it is required to run golem from source
+
+#### Resolution:
+Install python3.6-dev
+```
+sudo apt-get install python3.6-dev -y
+```
+
+#### Found
+23 feb 2018 by @kascheri12
+
+#### Relates to:
+https://github.com/golemfactory/golem/issues/2184
+
+#### Affected version:
+All golem versions, commands are applicable from 0.12.0 ( python version upgrade )
+
 ### EnvironmentError: Library "OpenEXR.so" not found
 _TODO: reproduce and copy full errors_
 
