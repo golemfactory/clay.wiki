@@ -43,11 +43,74 @@ unknown
 
 ## Windows
 
+### "Error Starting Docker" first run of golem after installation
+
+#### Symptoms
+- When `golem` starts it shows the error "Error Starting Docker"
+
+image::https://user-images.githubusercontent.com/10008353/36040756-b3bc64ae-0dc6-11e8-84e4-08fa270300d9.png[Error starting docker]
+
+#### Description
+Docker requires specific settings to be able to run, check the included docker quickstart terminal for the full error and solve that first
+
+#### Resolution
+- close Golem
+- hit windows key and type "Docker Quickstart Terminal"
+- wait for it to start, this can take a while
+- If any error appears, follow the proposed resolution
+
+#### Found
+20 Dec 2017 by @ederenn
+
+#### Relates to:
+None
+
+#### Affected version:
+None
+
+### "Error Starting Docker" after upgrade of golem
+
+#### Symptoms:
+- When `golem` starts it shows the error "Error Starting Docker" 
+
+image::https://user-images.githubusercontent.com/10008353/36040756-b3bc64ae-0dc6-11e8-84e4-08fa270300d9.png[Error starting docker]
+
+- When starting `Docker Quickstart Terminal` it shows error "Error creating machine"
+
+image::https://user-images.githubusercontent.com/10008353/36040768-bcba4b02-0dc6-11e8-829f-ff2bb13af2e9.png[Error creating machine]
+
+- In `golem.log` it shows `ERROR    golem.docker.manager    DockerMachine: failed to start the VM: Command '['docker-machine', 'restart', 'golem']' returned non-zero exit status 1.`
+
+#### Description:
+During the upgrade of golem, VirtualBox also got updated, this caused the existing docker-machines to stop working. 
+
+#### Resolution
+
+- close Golem
+- close VirtualBox in Task Manager
+- hit windows key and type "Add or remove programs"
+- then search for "virtual box" and select "modify"
+- click modify -> repair
+- restart
+
+#### Found
+
+20 Dec 2017 by @ederenn
+
+#### Relates to
+
+https://github.com/golemfactory/golem/issues/1786
+
+#### Affected version
+
+golem 0.9.1 and before
+
 ## Mac
 
 ## Linux
 
 # Builds and tests
+
 These are the common problems while running tests and building packages.
 
 ## Common
