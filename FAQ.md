@@ -328,7 +328,7 @@ SONM’s goal is similar to what we are trying to achieve. According to SONM’s
 
 For now it is safe to say that the main difference between us is license (Golem: GPLv3, SONM: Apache Licence 2.0) - they announced that their main framework or a platform is called COCAINE (Configurable Omnipotent Custom Applications Integrated Network Engine) https://tech.yandex.com/cocaine/. In addition, we are not using any third party frameworks.
 
-### Golem vs. BOINC
+### Golem vs BOINC
 
 * BOINC is not a marketplace
 * It is a centralized solution (you cannot just join as requestor)
