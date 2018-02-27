@@ -1,6 +1,5 @@
 # Golem Milestones
 
-![Golem roadmap](https://cdn-images-1.medium.com/max/1400/0*1hPeMDKAnUGkx39I.)
 
 ## [Brass Golem](https://github.com/golemfactory/golem/milestone/11) 
 > ...these are created to fulfill one goal, set at the time of their creation, and wait with absolute patience until activated to perform this task.
