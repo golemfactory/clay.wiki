@@ -90,7 +90,6 @@ Currently only subset of showed settings can be modified, check which with `sett
 ```
 {
     "duration": 36000,
-    "id": "awesome-id",
     "name": "Golem Task",
     "type": "Blender",
     "subtasks": 1,
