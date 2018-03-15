@@ -5,6 +5,7 @@
 * [Safety and Security](https://github.com/golemfactory/golem/wiki/FAQ#safety-and-security)
 * [Using Golem (Troubleshooting)](https://github.com/golemfactory/golem/wiki/FAQ#using-golem)
    - [What to do if Something Goes Wrong](https://github.com/golemfactory/golem/wiki/FAQ#what-do-i-do-if-something-goes-wrong)
+   - [Docker Errors])https://github.com/golemfactory/golem/wiki/FAQ#docker-errors)
 * [Golem vs. Others](https://github.com/golemfactory/golem/wiki/FAQ#comparing-golem-to-other-services)
 * [Golem Token](https://github.com/golemfactory/golem/wiki/FAQ#golem-token)
 * [Read our Whitepaper (ctrl + click to open in new tab)](https://golem.network/doc/Golemwhitepaper.pdf)
@@ -321,23 +322,23 @@ The first things to do if you have any error while running Golem are:
 
 If you receive any errors regarding the Docker VM in the GUI or in your logs it is always to try the following steps to troubleshoot:
 
-Shutdown the Golem App
+* Shutdown the Golem App
 
-`Docker-machine ls`
+* `Docker-machine ls`
 
-This command shows if docker is running any errors. It is good to run this command before and after running any of the following docker commands to see if the error is solved.
+     - This command shows if docker is running any errors. It is good to run this command before and after running any of the following docker commands to see if the error is solved.
 
-`Docker-machine restart golem`
+* `Docker-machine restart golem`
 
-This will restart docker’s golem instance.
+     - This will restart docker’s golem instance.
 
-`Docker-machine rm golem`
+* `Docker-machine rm golem`
 
-This will remove the docker container. If you see an error when running this command contact Golem Support.
+     - This will remove the docker container. If you see an error when running this command contact Golem Support.
 
-`Docker-machine create --driver xhyve --xhyve-virtio-9p golem`
+* `Docker-machine create --driver xhyve --xhyve-virtio-9p golem`
 
-This will create and engage the necessary drivers for your docker machine
+     - This will create and engage the necessary drivers for your docker machine
 
 
 * Now you can restart Golem and test.
