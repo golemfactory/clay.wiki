@@ -1,3 +1,5 @@
+_Testing with imunes was removed. PR removing this tests was here: https://github.com/golemfactory/golem/pull/2370/_
+
 # Testing with IMUNES
 
 ## Prerequisites
