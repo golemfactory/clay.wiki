@@ -323,19 +323,19 @@ If you receive any errors regarding the Docker VM in the GUI or in your logs it 
 
 Shutdown the Golem App
 
-<Docker-machine ls>
+`Docker-machine ls`
 
 This command shows if docker is running any errors. It is good to run this command before and after running any of the following docker commands to see if the error is solved.
 
-<Docker-machine restart golem>
+`Docker-machine restart golem`
 
 This will restart docker’s golem instance.
 
-<Docker-machine rm golem>
+`Docker-machine rm golem`
 
 This will remove the docker container. If you see an error when running this command contact Golem Support.
 
-<Docker-machine create --driver xhyve --xhyve-virtio-9p golem>
+`Docker-machine create --driver xhyve --xhyve-virtio-9p golem`
 
 This will create and engage the necessary drivers for your docker machine
 
