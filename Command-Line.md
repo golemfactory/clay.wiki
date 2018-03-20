@@ -108,7 +108,7 @@ Currently only subset of showed settings can be modified, check which with `sett
     "bid": 10.0,
     "resources": [
         "/home/any/blender/benchmark/test_task/cube.blend"
-    ],
+    ]
 }
 ```
 
