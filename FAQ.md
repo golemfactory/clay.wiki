@@ -233,6 +233,13 @@ If you don't have a public ip, your router doesn't support uPNP, you need to for
 
 To check if your ports are forwarded correctly you can use www.canyouseeme.org
 
+### Setting and Saving Your Password
+
+Golem is Open Source software built on the Ethereum blockchain as part of a P2P network, because our network security relies on the decentralized nature of blockchain technology we do not keep backups of your wallet keys or password. We recommend that you backup your keys and password by writing them down and storing them in a safe place. This is the best way to protect your data.
+
+We do not offer password recovery so please write down your password when you first install Golem. We also have documentation on how to backup your app and keys here.
+
+
 ### App Overview
 
 Here are some direct links designed to give you a top to bottom overview of the Golem App. Included in these docs are some troubleshooting tips for common issues. 
@@ -265,12 +272,30 @@ In the future we plan to support GPUs for use within Golem. Docker currently onl
 
 After initial tests we do not have a standard for the "optimal" machine. As the network grows there could be a way to determine which configurations perform better than others. Right now, our main focus it building a strong network. Over time computing standards will become more refined. The best rule of thumb right now is "the more power you are willing to spare, the more tasks you will receive".
 
+### What data do I share with Golem?
+
+We will automatically send any errors that occur in your Golem instance to our dev team so they can improve the product in later releases, your private data will remain private. Specifically, we will be creating a live feed of traceback errors so we can identify bugs more quickly and speed up development on new features.
+
+To be clear we do not store or share any personal data, we only use traceback error data to help improve the app. Because we do not store any other personal data, it is important to write down your password and keys and store them in a safe place.
+
+
 ### How much money can I expect to make with Golem?
 
 
 It is too early to give estimates like this, but you can refer to our [blog post](https://blog.golemproject.net/why-should-render-farms-be-afraid-of-golem-3dd1b9e70f47) to understand better how we fit in the market and what financial and technical advantages we offer.
 
 As we grow, your earning potential will also grow.
+
+### Why do I need GNT and ETH?
+
+- GNT:
+
+GNT or Golem Network Token is needed to pay for computations on the network and is the currency that drives our marketplace. As a Requestor, you set a bid for an amount of GNT you are willing to pay to have your task completed. As a Provider, you earn GNT by computing tasks for Requestors. You can set your minimum and maximum price thresholds in your settings.
+
+- ETH:
+
+Golem uses the Ethereum blockchain to facilitate fast and secure payments between Requestors and Providers. ETH is the native currency of Ethereum and is used to pay for transaction fees on the network. Only a small amount is needed to complete a transaction. All Applications built on the Ethereum blockchain pay for transactions using ETH.
+
 
 ### Feature Requests
 
@@ -282,6 +307,79 @@ Be sure to include:
 * Pain points of existing system
 
 If this issue is more severe and disrupting your workflow within the Golem App, you can report it here as well: https://github.com/golemfactory/golem/issues
+
+### Backing Up Your Golem App
+
+We recommend backing up your Golem app when after installing. This will allow you to restore your Golem node if your machine crashes and you need to install your node on another computer without starting from scratch with your reputation.
+
+All you need to do is copy all the files in your app directory. The locations of the app directories for each OS are here:
+
+**Windows:** C:\Documents and Settings\<User>\Application Data\Local Settings\golem\golem\default
+
+**MacOS:** ~/Library/Application Support/golem/default
+
+**Linux:** ~/.local/share/golem/default
+
+Once you’ve copied all the files in your app directory, paste them into an external hard drive, or another storage device of your choosing.
+
+To restore your Golem app, run through an installation and then copy these files back into your app directory.
+
+### Backing Up Your Golem Wallet
+
+Your Golem wallet stores GNT and ETH for use on the network. We highly recommend that you backup your wallet when you begin to use your Golem app. That way if your computer crashes and you cannot recover your files, you have the keys to your wallet to restore Golem on a new machine.
+
+**Finding Your Wallet Keys:**
+
+Your wallet keys can be found in your app directory. The locations of the app directories for each supported OS are below:
+
+**Windows:** C:\Documents and Settings\<User>\Application Data\Local Settings\golem\golem\default
+
+**MacOS:** ~/Library/Application Support/golem/default
+
+**Linux:** ~/.local/share/golem/default
+
+These directories contain everything associated with your Golem account and the app itself. The exact location of the wallet keys are inside those directories under:
+
+ `/keys/keystore.json`
+
+
+
+Copy your keys from that file directory onto a piece of paper and store in a safe place. You can also back these files up to another hard drive if you wish, but the safest way to store this data is to write it down (just remember where you put it!).
+
+# Submitting a Task
+
+### Pricing Best Practices
+
+Pricing Best Practices:*
+
+The formula for calculating the estimated cost of a task: 
+
+{subtask amount*GNT/h*Subtask timeout settings in hourly increments}
+
+Examples:
+
+```5 substasks * 0.5 GNT/hr * 30mins Subtask Timeout = 1.25 GNT
+
+5 * 0.5 * (30/60) = 1.25
+
+      B. 10 subtasks * 1 GNT/hr * 1hr Subtask Timeout = 10 GNT
+10 * 1 * 1 = 10
+
+Note: If your settings result in a number with long decimal, Golem will round to the nearest 100th.
+
+3 substasks * 0.5 GNT/hr * 12mins 30sec Substask Timeout = 0.31 GNT
+
+3 * 0.5 * (12.5/60) = 0.3125 rounded down to 0.31
+
+      B.   5 subtasks * 0.5 GNT/hr * 15mins 30sec Subtask Timeout = 0.65 GNT
+
+5 * 0.5 GNT/hr * (15.5/60) = 0.645833333~ rounded up to 0.65```
+
+
+
+Since price is directly tied to your subtask timeouts, it is important to test your typical workflow a few times in our alpha app to determine the best settings for the lowest price.
+
+User is paying for payment for task (cost: nodes-that-are-computing-tasks*price-estimation*GNT-price)
 
 
 ### What do I do if something goes wrong?
