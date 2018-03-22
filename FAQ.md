@@ -358,22 +358,23 @@ The formula for calculating the estimated cost of a task:
 
 Examples:
 
-```5 substasks * 0.5 GNT/hr * 30mins Subtask Timeout = 1.25 GNT
+5 substasks * 0.5 GNT/hr * 30mins Subtask Timeout = 1.25 GNT
 
-5 * 0.5 * (30/60) = 1.25
+  - or 5 * 0.5 * (30/60) = 1.25
 
-      B. 10 subtasks * 1 GNT/hr * 1hr Subtask Timeout = 10 GNT
-10 * 1 * 1 = 10
+10 subtasks * 1 GNT/hr * 1hr Subtask Timeout = 10 GNT
 
-Note: If your settings result in a number with long decimal, Golem will round to the nearest 100th.
+  - or 10 * 1 * 1 = 10
+
+**Note: If your settings result in a number with long decimal, Golem will round to the nearest 100th.**
 
 3 substasks * 0.5 GNT/hr * 12mins 30sec Substask Timeout = 0.31 GNT
 
-3 * 0.5 * (12.5/60) = 0.3125 rounded down to 0.31
+  - or 3 * 0.5 * (12.5/60) = 0.3125 rounded down to 0.31
 
-      B.   5 subtasks * 0.5 GNT/hr * 15mins 30sec Subtask Timeout = 0.65 GNT
+5 subtasks * 0.5 GNT/hr * 15mins 30sec Subtask Timeout = 0.65 GNT
 
-5 * 0.5 GNT/hr * (15.5/60) = 0.645833333~ rounded up to 0.65```
+  - or 5 * 0.5 GNT/hr * (15.5/60) = 0.645833333~ rounded up to 0.65
 
 
 
