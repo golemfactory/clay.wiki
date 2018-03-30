@@ -1,6 +1,6 @@
 This page describes how to include the golem settings and keys into your regular backup.
 The default folder locations will be used, if you use a custom data-dir the same steps apply from that folder.
-We will only focus on the mainnet settings and keys, replace the `mainnet` folder with `rinkeby` to target the test net settings too
+We will only focus on the mainnet settings and keys, replace the `mainnet` folder with `rinkeby` to target the testnet settings.
 
 The default data directory can be found in `<USER_DATA>/golem/`, the location of USER_DATA differs per OS:
 - Windows = `%LOCALAPPDATA%\golem\golem\`
