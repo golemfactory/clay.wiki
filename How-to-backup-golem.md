@@ -7,6 +7,8 @@ The default data directory can be found in `<USER_DATA>/golem/`, the location of
 - Mac Os = `~/Library/Application\ Support/golem/`
 - Linux in `~/.local/share/golem/`
 
+On windows `%LOCALAPPDATA%` is by default: `C:\Users\<username>\AppData\Local\`
+
 From this data directory you want to include in your backup:
 - Ethereum keys: `default/mainnet/keys/keystore.json`
 - GUI settings: `config.json`
