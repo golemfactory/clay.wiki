@@ -360,7 +360,7 @@ Copy your keys from that file directory onto a piece of paper and store in a saf
 
 For individual users, there are two ways to add tasks to the Golem desktop app, via the Add Task button (circle with a “+” sign) on the main toolbar which allows the user to select a file through the system chooser or via drag and drop. Both single files or folders can be added.
 
-To add a task via the system chooser, click the Add Task icon, select your file or folder and your task will be added to Golem (after you have filled out the Task Settings). Keep in mind that on Window you can only add folders this way. If you want to add files, please use drag and drop on this system. 
+To add a task via the system chooser, click the Add Task icon, select your file or folder and your task will be added to Golem (after you have filled out the Task Settings). Keep in mind that on Windows you can only add folders this way. If you want to add files, please use drag and drop on this system. 
 To add a file via drag and drop, simply drag a file (or multiple files inside a folder, in case of tasks with multiple resources) onto the Task view, and the task will be added.
 
 **Task Settings:**
