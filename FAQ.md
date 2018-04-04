@@ -516,9 +516,13 @@ If you receive any errors regarding the Docker VM in the GUI or in your logs it 
 
      - This will remove the docker container. If you see an error when running this command contact Golem Support.
 
-* `Docker-machine create --driver xhyve --xhyve-virtio-9p golem`
+* On Mac run: `Docker-machine create --driver xhyve --xhyve-virtio-9p golem`
 
      - This will create and engage the necessary drivers for your docker machine
+
+* On Windows run: `Docker-machine create --driver virtualbox golem`
+
+    - This will create and engage the necessary drivers for your docker machine
 
 
 * Now you can restart Golem and test.
