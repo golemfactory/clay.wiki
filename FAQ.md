@@ -580,14 +580,13 @@ https://coinmarketcap.com/currencies/golem-network-tokens/#markets
 
 The two most popular wallets used to store Golem are:
 
-https://www.myetherwallet.com
-https://github.com/ethereum/mist/releases
+* https://www.myetherwallet.com
+* https://github.com/ethereum/mist/releases
 
 
 Be sure to read and follow all of their safety instructions before sending your GNT to your new wallet. There are a lot of phishing scams out there, and if you are not careful, you can easily compromise your wallet security. If you follow their instructions carefully you should have no problem.
 
-For more wallet suggestions from our users [go to our chat and pose your question in the #wallets room](chat.golem.network)
-
+For more wallet suggestions from our users go to our [chat](chat.golem.network) and pose your question in the #wallets room.
 
 
 ### "I sent my tokens to the wrong address and my GNT is gone"
