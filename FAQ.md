@@ -314,11 +314,11 @@ We recommend backing up your Golem app when after installing. This will allow yo
 
 All you need to do is copy all the files in your app directory. The locations of the app directories for each OS are here:
 
-**Windows:** C:\Users\<User>\AppData\Local\golem\golem\default
+**Windows:** `C:\Users\<User>\AppData\Local\golem\golem\default`
 
-**MacOS:** ~/Library/Application Support/golem/default
+**MacOS:** `~/Library/Application Support/golem/default`
 
-**Linux:** ~/.local/share/golem/default
+**Linux:** `~/.local/share/golem/default`
 
 Once you’ve copied all the files in your app directory, paste them into an external hard drive, or another storage device of your choosing.
 
@@ -332,11 +332,11 @@ Your Golem wallet stores GNT and ETH for use on the network. We highly recommend
 
 Your wallet keys can be found in your app directory. The locations of the app directories for each supported OS are below:
 
-**Windows:** C:\Documents and Settings\<User>\Application Data\Local Settings\golem\golem\default
+**Windows:** `C:\Users\<User>\AppData\Local\golem\golem\default`
 
-**MacOS:** ~/Library/Application Support/golem/default
+**MacOS:** `~/Library/Application Support/golem/default`
 
-**Linux:** ~/.local/share/golem/default
+**Linux:** `~/.local/share/golem/default`
 
 These directories contain everything associated with your Golem account and the app itself. The exact location of the wallet keys are inside those directories under:
 
