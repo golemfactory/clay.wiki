@@ -310,7 +310,9 @@ If this issue is more severe and disrupting your workflow within the Golem App, 
 
 ### Backing Up Your Golem App
 
-This page describes how to include the golem settings and keys into your regular backup.
+We recommend backing up your Golem app when after installing. This will allow you to restore your Golem node if your machine crashes and you need to install your node on another computer without starting from scratch with your reputation.
+All you need to do is copy all the files in your app directory. 
+
 The default folder locations will be used, if you use a custom data-dir the same steps apply from that folder.
 We will only focus on the mainnet settings and keys, replace the `mainnet` folder with `rinkeby` to target the testnet settings.
 
