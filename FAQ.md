@@ -229,7 +229,7 @@ Key security elements will be:
 
 Make sure you choose the latest install package when installing on Windows.
 
-If you don't have a public ip, your router doesn't support uPNP, you need to forward ports 40102,40103 and 3282 to your machine from your router for Golem to accept tasks. Refer https://bitcoin.org/en/full-node#enabling-connections for port forwarding instructions but use above ports instead. You may also need to open the ports through your firewall. For router specific instructions on how to forward your ports go to https://portforward.com/
+If you don't have a public ip, your router doesn't support uPNP, you need to forward ports 40102, 40103 and 3282 to your machine from your router for Golem to accept tasks. Refer https://bitcoin.org/en/full-node#enabling-connections for port forwarding instructions but use above ports instead. You may also need to open the ports through your firewall. For router specific instructions on how to forward your ports go to https://portforward.com/
 
 To check if your ports are forwarded correctly you can use www.canyouseeme.org
 
