@@ -389,6 +389,7 @@ This section includes all render specific settings:
 **Output to:** Choose your output filepath. This is where your render frames will be saved. This will override your default file location in your App Settings.
 
 **Blender Compositing:** Turn this feature on if your blender file requires the use of compositing. It’s suggested to turn off this option if you have more subtasks than frames, otherwise images may not be rendered correctly. To learn more about compositing go here: https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Compositing
+WARNING: This option is by default turn off and not available on mainnet. 
 
 *Note: At this point you can save your settings as a preset. If your files uses Cycles, there will be an option to set how many Samples you want instead of Frames.*
 
