@@ -278,6 +278,8 @@ We will automatically send any errors that occur in your Golem instance to our d
 
 To be clear we do not store or share any personal data, we only use traceback error data to help improve the app. Because we do not store any other personal data, it is important to write down your password and keys and store them in a safe place.
 
+If you want to run Golem without sending error messages to our team, you can simply not check the icon that says "I want to help Golem by sending my statistics anonymously." If you checked the icon on your first initial setup and changed your mind, you can run golem through the CLI with the `--nomonitor` flag to turn off error reporting.
+
 
 ### How much money can I expect to make with Golem?
 
