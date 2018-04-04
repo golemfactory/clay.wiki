@@ -419,33 +419,18 @@ This is why Golem exists, to save you time while rendering.
 
 Once your settings are complete you can set your price. Learn more about price [here](https://github.com/golemfactory/golem/wiki/FAQ#pricing-best-practices).
 
+**Local render test**
 
 Local render test determines if the file is valid, if it uses cycles, if it is valid blender file. Imperative to verification and accuracy.
 
 https://docs.golem.network/04-task-settings.html
-Determining whether or not your blender has cycles
-File Guidelines
 
-You cannot submit a file that is IP protected, this includes rendering copyrighted material without the license to do so.
-Pre-Baking must be completed on any files which require it before rendering with Golem
-Using the Particle System to create randomly generated objects (ie. trees, fire, snow) may not work with Golem. You must pre-bake the file and attach the added elements to your task
-If your machine is not powerful enough to create the local test render, you will not be able to submit your task
+**File Guidelines**
 
-Figure out all variables and most common uses - provide recommended settings
-
-If task times out they cannot start again in middle. Halfway timeout, start again, start from beginning paying 1.5x
-
-Video: Submitting a task (wait til last moment); Timeouts explained (benchmarking files); Pricing best practices
-
-You cannot submit any task with asserts that are IP protected
-Pre baking scene - need to be done before using render farm or use special instructions
-Randomly created object - trees, shifted or gone, wont be able to use Golem (Particle System?) Do not use in Golem
-
-Pre bake scene, attach element with particle add multiple elements to the blender task, fire, trees, snow. Submit to Golem:
-
-Multiple elements - Drag and drop only for windows, Plus only for Mac.
-
-https://docs.blender.org/manual/en/dev/render/blender_render/bake.html
+* You cannot submit a file that is IP protected, this includes rendering copyrighted material without the license to do so.
+* Pre-Baking must be completed on any files which require it before rendering with Golem. Check [here](https://docs.blender.org/manual/en/dev/render/blender_render/bake.html) for details 
+* Using the Particle System to create randomly generated objects (ie. trees, fire, snow) may not work with Golem. You must pre-bake the file and attach the added elements to your task.
+* If your machine is not powerful enough to create the local test render, you will not be able to submit your task.
 
 
 ### Pricing Best Practices
