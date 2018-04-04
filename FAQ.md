@@ -417,7 +417,7 @@ From: https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Basic_Animation/Rend
 
 This is why Golem exists, to save you time while rendering.
 
-Once your settings are complete you can set your price. Learn more about price here. (link to pricing best practices below.
+Once your settings are complete you can set your price. Learn more about price [here](https://github.com/golemfactory/golem/wiki/FAQ#pricing-best-practices).
 
 
 Local render test determines if the file is valid, if it uses cycles, if it is valid blender file. Imperative to verification and accuracy.
