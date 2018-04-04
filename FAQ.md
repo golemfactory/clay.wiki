@@ -435,11 +435,9 @@ https://docs.golem.network/04-task-settings.html
 
 ### Pricing Best Practices
 
-Pricing Best Practices:*
-
 The formula for calculating the estimated cost of a task: 
 
-{subtask amount*GNT/h*Subtask timeout settings in hourly increments}
+(subtask amount * GNT/h) * (Subtask timeout settings in hourly increments)
 
 Examples:
 
@@ -464,8 +462,6 @@ Examples:
 
 
 Since price is directly tied to your subtask timeouts, it is important to test your typical workflow a few times in our alpha app to determine the best settings for the lowest price.
-
-User is paying for payment for task (cost: nodes-that-are-computing-tasks*price-estimation*GNT-price)
 
 
 ### What do I do if something goes wrong?
