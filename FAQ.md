@@ -195,7 +195,7 @@ In the future, as the network evolves and more developers build on top of Golem,
 ### Can you use private data for computation? Can providers see your data?
 
 Unfortunately, right now Golem cannot support private data. Provider nodes usually need direct access to the data being computed so it will need to be decrypted at some point. 
-Curious and technically savvy providers can look at what is being computed for now. We will be working over time on solutions to increase the privacy of computations. We have begun work with QubesOS, discussing the implementation of Intel SGX technology to help verify computations in a more secure manner.
+Curious and technically savvy providers can look at what is being computed for now. We will be working over time on solutions to increase the privacy of computations. We have begun work with Invisible Things Lab, creators of QubesOS, discussing the implementation of Intel SGX technology to help verify computations in a more secure manner.
 
 ### What if someone would like to use Golem for DDoS, Botnet or other illegal activities?
 
