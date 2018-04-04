@@ -310,19 +310,24 @@ If this issue is more severe and disrupting your workflow within the Golem App, 
 
 ### Backing Up Your Golem App
 
-We recommend backing up your Golem app when after installing. This will allow you to restore your Golem node if your machine crashes and you need to install your node on another computer without starting from scratch with your reputation.
+This page describes how to include the golem settings and keys into your regular backup.
+The default folder locations will be used, if you use a custom data-dir the same steps apply from that folder.
+We will only focus on the mainnet settings and keys, replace the `mainnet` folder with `rinkeby` to target the testnet settings.
 
-All you need to do is copy all the files in your app directory. The locations of the app directories for each OS are here:
+The default data directory can be found in `<USER_DATA>/golem/`, the location of USER_DATA differs per OS:
+- Windows = `%LOCALAPPDATA%\golem\golem\`
+- Mac Os = `~/Library/Application\ Support/golem/`
+- Linux in `~/.local/share/golem/`
 
-**Windows:** `C:\Users\<User>\AppData\Local\golem\golem\default`
+On windows `%LOCALAPPDATA%` is by default: `C:\Users\<username>\AppData\Local\`
 
-**MacOS:** `~/Library/Application Support/golem/default`
-
-**Linux:** `~/.local/share/golem/default`
-
-Once you’ve copied all the files in your app directory, paste them into an external hard drive, or another storage device of your choosing.
-
-To restore your Golem app, run through an installation and then copy these files back into your app directory.
+From this data directory you want to include in your backup:
+- Ethereum keys: `default/mainnet/keys/keystore.json`
+- GUI settings: `config.json`
+- Golem settings: 
+  - `default/mainnet/app_cfg.ini`
+  - `default/mainnet/environments.ini`
+  - `default/mainnet/golem.db`
 
 ### Backing Up Your Golem Wallet
 
