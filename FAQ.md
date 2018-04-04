@@ -113,7 +113,7 @@ We are building the transaction framework on top of Ethereum. Ethereum gives us 
 
 ### Are you using some external solutions / libraries?
 
-We're using IPFS (https://ipfs.io/) for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
+We're using modified version of Dat Project (https://datproject.org/) called HyperG for resource distribution and Docker (https://www.docker.com/) containers as computational environments.
 
 ### [back to top](https://github.com/golemfactory/golem/wiki/FAQ#jump-to-a-section)
 
