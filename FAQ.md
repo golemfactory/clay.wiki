@@ -314,7 +314,7 @@ We recommend backing up your Golem app when after installing. This will allow yo
 
 All you need to do is copy all the files in your app directory. The locations of the app directories for each OS are here:
 
-**Windows:** C:\Documents and Settings\<User>\Application Data\Local Settings\golem\golem\default
+**Windows:** C:\Users\badb\AppData\Local\golem\golem\default
 
 **MacOS:** ~/Library/Application Support/golem/default
 
