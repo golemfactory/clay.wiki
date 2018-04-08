@@ -354,6 +354,10 @@ These directories contain everything associated with your Golem account and the 
 
 Copy your keys from that file directory onto a piece of paper and store in a safe place. You can also back these files up to another hard drive if you wish, but the safest way to store this data is to write it down (just remember where you put it!).
 
+## Restoring your backup
+
+To restore your settings and keys, move all the files back to the original locations mentioned above before running golem. Please note: In the current version it is not supported to restore the backup on another OS, or another user account, use this at own risk.
+
 # Submitting a Task
 
 ### Two Ways to Add a Task:
