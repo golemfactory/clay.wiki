@@ -31,12 +31,14 @@ Creating a subnet of nodes [here](https://github.com/golemfactory/golem/wiki/Cre
 Add a new issue to the repository or write a comment on [Rocket Chat](chat.golem.network). Add an annotation "[ERR]", "[UX]" or "[FUNC]" (see description above). If you add information about an error, please append as much information as possible, try to add screenshots and attach your logs to the issue. You can send your detailed comments to [contact@golem.network](mailto:contact@golem.network) with all the above information and attachments.
 
 # Where are the logs?
-_From version 0.10.0 and up_
+_From version 0.14.0 and up_
 
 The logs are located in the `logs` folder inside the Golem data directory. The default values can be found below, you can set your own using the `-d` argument when starting `golemapp`.
 
+Logs for mainnet and testnet are stored seperately, replace `mainnet` with `rinkeby` to find the test logs
+
 By default, the log files are located at:
-- windows in `%LOCALAPPDATA%\golem\golem\default\logs`
-- mac in `~/Library/Application\ Support/golem/default/logs`
-- linux in `~/.local/share/golem/default/logs`
+- windows in `%LOCALAPPDATA%\golem\golem\default\mainnet\logs`
+- mac in `~/Library/Application\ Support/golem/default/mainnet/logs`
+- linux in `~/.local/share/golem/default/mainnet/logs`
 
