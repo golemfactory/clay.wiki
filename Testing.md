@@ -42,3 +42,5 @@ By default, the log files are located at:
 - mac in `~/Library/Application\ Support/golem/default/mainnet/logs`
 - linux in `~/.local/share/golem/default/mainnet/logs`
 
+Note: For testnet users the logs are located in the rinkeby/logs rather than mainnet/logs folders. Understanding your Logs
+
