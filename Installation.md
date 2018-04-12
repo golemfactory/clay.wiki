@@ -55,29 +55,21 @@ For more info see [[this instruction|https://docs.golem.network]]
 
 ## Command line interface
 
-   - **On Windows**
+Start Golem using the Graphical Interface or type the following in your terminal:
 
-      Open the windows command prompt and type: 
+- `golemapp`
 
-      `golemapp --nogui`
+   To start Golem on the test network.
 
-      And wait for Golem to start. Then type (in another console window):
+- `golemapp --mainnet`
 
-      `golemcli -i`
+    To start Golem on mainnet.
 
-      to use the command line interface in interactive mode.
+Then, you can type (in another terminal):
 
-   - **On Linux/macOS**
+`golemcli -i`
 
-      In terminal write:
-
-      `golemapp --nogui`
-
-      And wait for Golem to start. Then type (in another terminal):
-
-      `golemcli -i`
-
-      to use the command line interface in interactive mode.
+to use the command line interface in interactive mode.
 
 
 # Running from the source
