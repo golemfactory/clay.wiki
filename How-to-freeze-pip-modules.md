@@ -17,6 +17,7 @@ To upgrade all frozen packages to the latest ( allowed ) versions:
 1. create and activate a new/clean venv
 2. ```pip install -r requirements_to-freeze.txt --upgrade```
 3. `pip freeze > requirements.txt`
-4. check if no strange changes appeared in git before you test, commit and push
+4. add the first line of the _to-freeze.txt to the newly generated .txt file
+5. check if no strange changes appeared in git before you test, commit and push
 
 Repeat this process for `requirements-build.txt` and `requirements-win.txt`. Each needs its own clean venv.
