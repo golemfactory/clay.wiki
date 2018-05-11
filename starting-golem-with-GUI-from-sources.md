@@ -30,3 +30,5 @@ npm run start[:mainnet]
 # Closing
 When closing hit CTRL+C but be sure to do it in backward order: GUI App first, GUI server then, Node at end.
 
+# Troubleshooting
+* In case you encounter an error trying to run the app with a specific version of NodeJS, you may consider using Node Version Manager: https://github.com/creationix/nvm
