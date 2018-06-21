@@ -2,7 +2,7 @@
 2. Launch installer
 3. Accept License Agreement
 
-[[https://drive.google.com/file/d/1STqPBmVVFwaAhcZykDRoE0e1KU6Ih-yh/view?usp=sharing|alt=1.png]]
+[[https://golem.network/img/screens/1.png|alt=1.png]]
 
 4. Select location
 
