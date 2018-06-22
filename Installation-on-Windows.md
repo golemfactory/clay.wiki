@@ -4,39 +4,39 @@
 
 3. The installer will extract all necessary files for prerequisites and will launch itself
 
-4. Click “next”
+4. Click "next"
 
 5. Make sure that Docker Toolbox and Microsoft Visual C++ 2015 are checked
 
-6. Click “next”
+6. Click "next"
 
 7. Docker Toolbox and Microsoft Visual C++ are required prerequisites and installing them can take some time
 
-8. Allow (by clicking “yes”) both Docker Toolbox and Microsoft Visual C++ to make changes on your device to be sure that Golem could work properly 
+8. Allow (by clicking "yes") both Docker Toolbox and Microsoft Visual C++ to make changes on your device to be sure that Golem could work properly 
 
 9. Golem Setup Wizard will launch
 
-10. Click “next”
+10. Click "next"
 
 11. Accept License Agreement
 
 12. Select location
 
-13. Click “next”
+13. Click "next"
 
 14. Choose what kind of Golem Dapp shortcuts you want to have
 
-15. Click `Install` to begin installation
+15. Click "Install" to begin installation
  
 16. Allow Golem to make changes on your device
 
 17. You have properly installed Golem Dapp!
 
-18. Click “finish”
+18. Click "finish"
 
 19. Restart computer
 
-20. You should be presented with two icons on your desktop: “Golem Testnet” and “Golem Mainnet”. As they work separately, you will have two different setups for your testnet and mainnet application (username, password, wallet). For the purpose of this tutorial we chose Mainnet
+20. You should be presented with two icons on your desktop: "Golem Testnet" and "Golem Mainnet". As they work separately, you will have two different setups for your testnet and mainnet application (username, password, wallet). For the purpose of this tutorial we chose Mainnet
 
 21. You will be asked to check if your ports 40102, 40103 and 3282 are forwarded, or if you have public IP. It is important, as without it Golem will not work. You can learn more [here](https://golem.network/documentation/03-installation/#port-forwarding)
 
@@ -47,7 +47,7 @@ You will also be able to confirm that you want to help Golem team by sending you
 
 24. At this stage, VirtualBox will ask you if you want it to make changes on your device
 
-25. Click “yes”
+25. Click "yes"
 
 26. It is time to create your unique Golem password. It is crucial to remember that with Golem (and all decentralized applications) you are the only owner of your account, so there is no way of recovering your password as we don’t have access to it
 
