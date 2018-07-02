@@ -10,7 +10,7 @@
 
 3. The installer will extract all necessary files for prerequisites and will launch itself
 
-![](https://golem.network/images/install_mainnet/Screen%20Shot%202018-04-10%20at%2018.05.55.png)
+![](https://golem.network/images/install_mainnet/Screen%20Shot%202018-04-10%20at%2018.05.55.png){:height="60%" width="60%"}
 
 
 
