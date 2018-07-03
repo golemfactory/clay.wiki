@@ -1,3 +1,5 @@
+Instructions below were based on screenshots from Golem v0.15.1
+
 1. Download latest installer from [[this site|https://github.com/golemfactory/golem/releases]]
 
 
