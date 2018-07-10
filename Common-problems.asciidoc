@@ -14,6 +14,40 @@ These are the common problems while installing the released versions
 ## Mac
 
 ## Linux
+### Installation from source with anaconda
+
+#### Symptoms:
+After installing `golem` from source using python from `anaconda` distribution, a following error appears:
+```bash
+jacek:golem/ (develop) $ golemapp --mainnet --log-level DEBUG                                                              [15:49:46]
+INFO     [talkback                           ] Disabling talkback 'sentry' service
+INFO     [talkback                           ] Disabling talkback 'sentry-metrics' service
+INFO     [golemapp                           ] GOLEM Version: 0.16.1+dev215.g5101f04
+INFO     [golemapp                           ] Protocol Version: 28
+INFO     [golemapp                           ] golem_messages Version: 2.10.0
+INFO     [golemapp                           ] system: Linux, release: 4.13.0-45-generic, version: #50~16.04.1-Ubuntu SMP Wed May 30 11:18:27 UTC 2018, machine: x86_64
+INFO     [golemapp                           ] cpu: GenuineIntel Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz, 8 cores
+INFO     [golemapp                           ] memory: 31.1 GiB, swap: 15.3 GiB
+INFO     [golemapp                           ] Ethereum chain: mainnet
+INFO     [golemapp                           ] Concent disabled
+DEBUG    [peewee                             ] ('PRAGMA user_version', None)
+WARNING  [twisted                            ] Native worker connection closed uncleanly: A process has ended with a probable error condition: process ended by signal 11.
+ERROR    [twisted                            ] wamp.error.canceled: callee disconnected from in-flight request
+```
+#### Description:
+**No idea what causes the problem.**
+
+#### Resolution:
+Do not use `anaconda`, instead use python installed globally, as in [this solution](https://github.com/golemfactory/golem/wiki/Common-problems#resolution-10).
+
+#### Found
+10 Jul 2018 by @inexxt
+
+#### Relates to:
+None
+
+#### Affected version:
+0.16.1
 
 # Running
 These are the common problems while running the released versions
