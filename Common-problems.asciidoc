@@ -34,8 +34,9 @@ DEBUG    [peewee                             ] ('PRAGMA user_version', None)
 WARNING  [twisted                            ] Native worker connection closed uncleanly: A process has ended with a probable error condition: process ended by signal 11.
 ERROR    [twisted                            ] wamp.error.canceled: callee disconnected from in-flight request
 ```
+
 #### Description:
-**No idea what causes the problem.**
+*No idea what causes the problem.*
 
 #### Resolution:
 Do not use `anaconda`, instead use python installed globally, as in [this solution](https://github.com/golemfactory/golem/wiki/Common-problems#resolution-10).
