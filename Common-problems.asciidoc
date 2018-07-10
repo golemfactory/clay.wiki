@@ -36,10 +36,10 @@ ERROR    [twisted                            ] wamp.error.canceled: callee disco
 ```
 
 #### Description:
-**No idea what causes the problem.**
+_No idea what causes the problem_
 
 #### Resolution:
-Do not use `anaconda`, instead use python installed globally, as in (this solution)[https://github.com/golemfactory/golem/wiki/Common-problems#resolution-10].
+Do not use `anaconda`, instead use python installed globally, as in the https://github.com/golemfactory/golem/wiki/Common-problems#resolution-10
 
 #### Found
 10 Jul 2018 by @inexxt
