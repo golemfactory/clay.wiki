@@ -120,7 +120,7 @@ Instructions below were based on screenshots from Golem v0.15.1
 
 
 
-23. You will have to scroll down all the way to be able to accept the user interaction guidelines and disclaimer
+23. You will have to scroll all the way down to be able to accept the user interaction guidelines and disclaimer
 You will also be able to confirm that you want to help Golem team by sending your statistics anonymously (these are traceback errors to help improve the tool, not personal data)
 
 ![](https://golem.network/images/install_mainnet/Screen%20Shot%202018-04-10%20at%2018.19.24.png)
