@@ -120,10 +120,10 @@ See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Wind
 
   To run the tests:
 
-  `python3 setup.py test`
+  `python3 -m pytest tests`
 
-To run more complicated test with imunes follow instruction from 
-[here](https://github.com/golemfactory/golem/wiki/Testing-with-IMUNES).
+<!-- To run more complicated test with imunes follow instruction from 
+[here](https://github.com/golemfactory/golem/wiki/Testing-with-IMUNES). -->
 
 
 # Packaging
