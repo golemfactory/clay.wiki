@@ -31,7 +31,7 @@ seed host = <ip of node_A>
 
 
 **Note:** <br/>
-When launching 2 instances of golem on the same local machine replace the `<ip of node_A>` with `127.0.0.1` <br/>and add `-d <data dir path of node_B>` flag to create separate data directory for your 2nd instance.
+When launching 2 instances of golem on the same local machine replace the `<ip of node_A>` with `127.0.0.1` and add `-d <data dir path of node_B>` flag to create separate data directory for your 2nd instance.
 
 Then, you shall observe in logs on node_A:
 
