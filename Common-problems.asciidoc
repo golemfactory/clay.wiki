@@ -430,32 +430,6 @@ https://github.com/golemfactory/golem/issues/2184
 #### Affected version:
 All golem versions, commands are applicable from `0.12.0` ( python version upgrade )
 
-### Building TaskCollector failed make: g++-5: Command not found
-_TODO: reproduce and copy full errors_
-
-#### Symptoms:
-`setup.py develop` shows 
-```
-Building TaskCollector failed b'make: g++-5: Command not found\nmake: *** [Release/taskcollector] Error 127\n'
-```
-
-#### Description:
-You are missing the `g\++-5` shortcut on your system library folder, you can link it to `g++`
-
-#### Resolution:
-```
-sudo ln -s /usr/bin/g\+\+ /usr/bin/g\+\+-5
-```
-
-#### Found
-unknown date by unknown
-
-#### Relates to:
-No issue reported
-
-#### Affected version:
-unknown
-
 # Running source
 These are the common problems when setting up and running from source
 
