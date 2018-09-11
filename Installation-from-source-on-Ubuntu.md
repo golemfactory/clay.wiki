@@ -12,7 +12,7 @@ git clone https://github.com/golemfactory/golem.git
 
 **Dependencies**
 
-1a. Install additional libraries:  
+1. Install additional libraries:  
 ```
 sudo apt install openssl python3-dev libffi-dev pkg-config libjpeg-dev \
     libopenexr-dev libssl-dev autoconf libgmp-dev \
@@ -28,7 +28,7 @@ sudo usermod -a -G docker $USER
 and restart the system for changes to take effect.
 
 
-1b. Install additional python libraries:  
+2. Install additional python libraries:  
 
 ```
 pip3 install -r requirements.txt
@@ -42,12 +42,12 @@ pip3 install --user -r requirements.txt
 
 In case the installation fails with a `403 Client Error: SSL is required` error, you need to re-install pip with `pip3 install --upgrade pip`.
 
-1c. Run setup via
+3. Run setup via
 ```
 python3 setup.py develop --prefix=$HOME/.local
 ```
 
-2. To run tests install additional libraries:
+4. To run tests install additional libraries:
 ```
 sudo apt-get install libyaml-dev mock
 pip3 install pytest pycodestyle freezegun
@@ -56,6 +56,8 @@ pip3 install pytest pycodestyle freezegun
 If you run into import problems, e.g. `ImportError: cannot import name keccak`, run:
   - `sudo apt-get remove python-crypto`
   - `sudo pip install --upgrade pycryptodome`
+
+5. install HyperG: https://github.com/mfranciszkiewicz/golem-hyperdrive/releases
 
 **Build taskcollector**
 
