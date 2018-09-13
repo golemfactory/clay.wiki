@@ -50,7 +50,7 @@ python3 setup.py develop --prefix=$HOME/.local
 4. To run tests install additional libraries:
 ```
 sudo apt-get install libyaml-dev mock
-pip3 install pytest pycodestyle freezegun
+pip3 install --user -r requirements-test.txt
 ```
 
 If you run into import problems, e.g. `ImportError: cannot import name keccak`, run:
