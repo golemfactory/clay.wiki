@@ -19,7 +19,7 @@ So, the general format is:
   }
 }
 ```
-Where `TASK_ID` and `SUBTASK_ID` are respectively task and subtask ids of the process that send the message, and `DATA` is a blob of arbitrary data (encodable in json, that is), and **IMPORTANT: all strings have to be encoded in `utf-8`. The value under key "data" will be passed as `data` parameter to `Task.react_to_message`.
+Where `TASK_ID` and `SUBTASK_ID` are respectively task and subtask ids of the process that send the message, and `DATA` is a blob of arbitrary data (encodable in json, that is), and **IMPORTANT NOTE**: all strings have to be encoded in `utf-8`. The value under key "data" will be passed as `data` parameter to `Task.react_to_message`.
 
 The `task_id` and `subtask_id` are stored in `params.py` under `params.task_id` and `params.subtask_id`, respectively. Note that they are encoded in `utf-8`.
 
