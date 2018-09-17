@@ -3,7 +3,9 @@ Introduced in https://github.com/golemfactory/golem/pull/3199
 StateUpdate is a mechanism for communication between Provider and Requestor during (sub)task execution. On a high level: docker script (on a Provider's side), while running, has an ability to send data to main task class (residing on a Requestor side) and get some data back. This is done synchronously, e.g., the RPC call does not return until the response data is sent back.
 
 On an implementation level, this diagram shows what is actually happening:
-[StateUpdate diagram - [source](./resources/StateUpdateDiagram.xml)](./resources/StateUpdateDiagram.png)
+
+[[resources/StateUpdateDiagram.png]]
+[StateUpdate diagram - [source](../resources/StateUpdateDiagram.xml)]
 
 This data has to have a specific format - it has to be a dictionary deserializable by `StateUpdateData.from_dict()`.
 So, the general format is:
