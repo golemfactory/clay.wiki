@@ -5,7 +5,7 @@ StateUpdate is a mechanism for communication between Provider and Requestor duri
 On an implementation level, this diagram shows what is actually happening:
 
 [[resources/StateUpdateDiagram.png]]
-[StateUpdate diagram - [source](../resources/StateUpdateDiagram.xml)]
+[StateUpdate diagram - [source](https://github.com/golemfactory/golem/wiki/resources/StateUpdateDiagram.xml)]
 
 This data has to have a specific format - it has to be a dictionary deserializable by `StateUpdateData.from_dict()`.
 So, the general format is:
