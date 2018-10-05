@@ -112,6 +112,12 @@ Currently only subset of showed settings can be modified, check which with `sett
 }
 ```
 
+If there are more than one blend files in resources, you can add 
+```python
+    "main_scene_file": "/home/path/to/main_scene_file.blend",
+```
+
+
 `tasks stats` - Show statistics for tasks
 
 `tasks show [--sort {id|remaining|subtasks|statsus|completion}]` - Show task details
