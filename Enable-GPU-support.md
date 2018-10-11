@@ -10,4 +10,4 @@
 
 * Install Golem [from sources](https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Ubuntu) or from the [installation package](https://github.com/golemfactory/golem/wiki/Installation-on-Ubuntu)
 
-* Build the nvidia docker images -> instructions?
+* Run Golem normally and it will build the required docker images if the prerequisites have been satisfied.
