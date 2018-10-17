@@ -17,7 +17,7 @@ git clone https://github.com/golemfactory/golem.git
 sudo apt install openssl python3-dev libffi-dev pkg-config libjpeg-dev \
     libopenexr-dev libssl-dev autoconf libgmp-dev \
     libfreeimage-dev libtool python3-netifaces python3-psutil build-essential \
-    python3-pip docker.io
+    python3-pip docker.io rustc cargo
 ```
 To enable docker usage add yourself to `docker` group
 
