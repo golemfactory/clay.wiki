@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* ubuntu (18.04 ?)
+* ubuntu (18.04 recommended)
 * nvidia GPU
 * nvidia proprietary driver version 396+
 
