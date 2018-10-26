@@ -60,15 +60,6 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
 
 **Build taskcollector**
 
-1. Install FreeImage (version 3.17.0 or newer):
-  - from source:
-    - download source code of FreeImage
-    - `unzip <free_image_archive>`
-    - `cd FreeImage`
-    - `make`
-    - `sudo make install`
-    - `make clean`
-2. Build taskcollector:
   - `cd apps/rendering/resources/taskcollector`
   - `make`
 
