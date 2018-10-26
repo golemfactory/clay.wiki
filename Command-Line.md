@@ -117,6 +117,11 @@ If there are more than one blend files in resources, you can add
     "main_scene_file": "/home/path/to/main_scene_file.blend",
 ```
 
+To compute on gpu add:
+```python
+    "compute_on": "gpu",
+```
+
 
 `tasks stats` - Show statistics for tasks
 
