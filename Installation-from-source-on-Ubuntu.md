@@ -49,7 +49,6 @@ python3 setup.py develop --prefix=$HOME/.local
 
 4. To run tests install additional libraries:
 ```
-sudo apt-get install libyaml-dev mock
 pip3 install --user -r requirements-test.txt
 ```
 
