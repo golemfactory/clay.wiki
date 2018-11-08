@@ -3,18 +3,18 @@
 `golemcli` requires a running Golem instance to work. To start Golem in headless mode, type:
 - for the packaged version:
   
-  `golemapp`
+  testnet: `golemapp` mainnet: `golemapp --mainnet`
 - when running from source:
   
-  `python golemapp.py`
+  testnet: `python golemapp.py` mainnet: `python golemapp.py --mainnet`
 
 You can now execute the command line interface client in interactive mode:
 - for the packaged version:
   
-  `golemcli -i`
+  testnet: `golemcli -i` mainnet: `golemcli --mainnet -i`
 - when running from source:
   
-  `python golemcli.py -i`
+  testnet: `python golemcli.py -i` mainnet: `python golemcli.py --mainnet -i`
 
 
 
