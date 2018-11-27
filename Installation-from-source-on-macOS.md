@@ -141,4 +141,4 @@ docker image pull golemfactory/blender:1.4
 
 **That's it!**
 
-## If you want to install GUI please follow [this instructions](https://github.com/golemfactory/golem-electron#wrench-installation)  
+** If you want to install GUI please follow [this instructions](https://github.com/golemfactory/golem-electron#wrench-installation)**  
