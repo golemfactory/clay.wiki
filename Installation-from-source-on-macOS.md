@@ -11,7 +11,7 @@ When required, just follow the instructions.
 
 ## Setup your system
 
-### Mac OS X 10.10 (Yosemite) or later
+### Mac OS X Sierra and higher
 
 **Install dependencies**
 
@@ -32,26 +32,16 @@ When required, just follow the instructions.
 
 4. Install software, drivers and libraries with `brew`:  
 ```
-  brew install docker
+  brew tap caskroom/cask
   brew cask install docker
-  brew install docker-machine
   brew install openexr
   brew install freeimage
   brew install gmp
   brew install golemfactory/hyperg/hyperg
   brew install ethereum/ethereum/ethereum
-  brew install xhyve
-  brew install docker-machine-driver-xhyve
 ```
 
-5. `docker-machine-driver-xhyve` driver requires superuser privileges to access the hypervisor. To
-enable, execute:
-```
-  sudo chown root:wheel /usr/local/opt/docker-machine-driver-xhyve/bin/docker-machine-driver-xhyve
-  sudo chmod u+s /usr/local/opt/docker-machine-driver-xhyve/bin/docker-machine-driver-xhyve
-```
-
-6. pull docker images
+5. pull docker images
 
 source: https://stackoverflow.com/a/44719239/3805131
 
