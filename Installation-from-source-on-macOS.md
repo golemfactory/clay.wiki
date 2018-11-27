@@ -36,7 +36,6 @@ brew switch python 3.6.5_1
 4. Install software, drivers and libraries with `brew`:  
 ```
   brew tap caskroom/cask
-  brew install docker
   brew cask install docker
   brew install openexr
   brew install freeimage
@@ -91,39 +90,8 @@ docker image pull golemfactory/blender:1.4
   pip install -r requirements-test.txt
 ```
 
-**Create and run docker machine**
+**Run Docker for Mac**
 
-1. Create docker machine using xhyve driver
-
-```
-  docker-machine create  --driver xhyve --xhyve-virtio-9p --xhyve-cpu-count 1 --xhyve-memory-size 2596 golem
-  docker-machine start golem  
-  eval $(docker-machine env golem)
-```
-
-2. Start docker machine, if required (when your macOS was restarted)
-
-```
-  docker-machine start golem
-```
-
-3. Check whether machine is active (`*` active, `-` inactive)
-
-```
-  docker-machine ls
-```
-
-4. Make machine active
-
-```
-  eval $(docker-machine env golem)
-```
-
-5. Considering there is a problem, restart docker machine
-
-```
-  docker-machine restart golem
-```
 
 ## Run
 
