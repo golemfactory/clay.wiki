@@ -20,9 +20,12 @@ When required, just follow the instructions.
   /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. Install the latest Python 3 with `brew`:
+2. Install Python 3 with `brew`:
 ```
-  brew install python3
+  brew unlink python
+  brew install https://raw.githubusercontent.com/Homebrew/homebrew- 
+  core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
+brew switch python 3.6.5_1
 ```
 
 3. Update pip, setuptools, and wheel:
@@ -137,3 +140,5 @@ docker image pull golemfactory/blender:1.4
 ```
 
 **That's it!**
+
+## If you want to install GUI please follow [this instructions](https://github.com/golemfactory/golem-electron#wrench-installation)  
