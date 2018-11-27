@@ -33,6 +33,7 @@ When required, just follow the instructions.
 4. Install software, drivers and libraries with `brew`:  
 ```
   brew tap caskroom/cask
+  brew install docker
   brew cask install docker
   brew install openexr
   brew install freeimage
