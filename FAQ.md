@@ -319,13 +319,13 @@ We will only focus on the mainnet settings and keys, replace the `mainnet` folde
 
 The default data directory can be found in `<USER_DATA>/golem/`, the location of USER_DATA differs per OS:
 - Windows = `%LOCALAPPDATA%\golem\golem\`
-- Mac Os = `~/Library/Application\ Support/golem/`
+- Mac Os = `~/Library/Application Support/golem/`
 - Linux in `~/.local/share/golem/`
 
 On windows `%LOCALAPPDATA%` is by default: `C:\Users\<username>\AppData\Local\`
 
 From this data directory you want to include in your backup:
-- Ethereum keys: `default/mainnet/keys/keystore.json`
+- Ethereum keys: `default/mainnet/transaction_system/wallet.json`
 - GUI settings: `config.json`
 - Golem settings: 
   - `default/mainnet/app_cfg.ini`
@@ -333,24 +333,23 @@ From this data directory you want to include in your backup:
   - `default/mainnet/golem.db`
 
 ### Backing Up Your Golem Wallet
+IMPORTANT: Backing up your wallet does not mean that you will be able to easily reuse the wallet with the new app instance. It means that you will be able to recover your funds with use of external entities like myetherwallet. If you want to make a backup with reuse of the current ethereum address please backup whole golem app and store files in a safe place.
 
-Your Golem wallet stores GNT and ETH for use on the network. We highly recommend that you backup your wallet when you begin to use your Golem app. That way if your computer crashes and you cannot recover your files, you have the keys to your wallet to restore Golem on a new machine.
+Your Golem wallet stores GNT and ETH for use on the network. We highly recommend that you backup your wallet when you begin to use your Golem app. That way if your computer crashes and you cannot recover your files, you have the keys to your wallet to recover your funds.
 
 **Finding Your Wallet Keys:**
 
 Your wallet keys can be found in your app directory. The locations of the app directories for each supported OS are below:
 
-**Windows:** `C:\Users\<User>\AppData\Local\golem\golem\default`
+**Windows:** `%LOCALAPPDATA%\golem\golem\default\mainnet` (or \rinkeby for testnet)
 
-**MacOS:** `~/Library/Application Support/golem/default`
+**MacOS:** `~/Library/Application Support/golem/default/mainnet` (or /rinkeby for testnet)
 
-**Linux:** `~/.local/share/golem/default`
+**Linux:** `~/.local/share/golem/default/mainnet` (or /rinkeby for testnet)
 
 These directories contain everything associated with your Golem account and the app itself. The exact location of the wallet keys are inside those directories under:
 
- `/keys/keystore.json`
-
-
+ `/transaction_system/wallet.json`
 
 Copy your keys from that file directory onto a piece of paper and store in a safe place. You can also back these files up to another hard drive if you wish, but the safest way to store this data is to write it down (just remember where you put it!).
 
