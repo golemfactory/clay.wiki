@@ -54,6 +54,16 @@ docker image pull golemfactory/base:1.2
 docker image pull golemfactory/blender:1.4
 ```
 
+6. install the `rust` language compiler
+
+Go to https://www.rust-lang.org/tools/install and choose your preferred installation method.
+
+Or, alternatively, just go with the default:
+
+```
+curl https://sh.rustup.rs -sSf | sh
+```
+
 ## Prepare stuff for development
 
 **Prepare virtual environment**
