@@ -83,7 +83,7 @@ See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-macO
 See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Ubuntu
 
 ### Arch Linux (unofficial)
-See: https://github.com/golemfactory/golem/wiki/Installation-ArchLinux
+See: https://github.com/golemfactory/golem/wiki/Installing-Golem-on-Arch-Linux-(unofficial)
 
 ### Windows
 See: https://github.com/golemfactory/golem/wiki/Installation-from-source-on-Windows
