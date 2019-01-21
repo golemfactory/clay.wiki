@@ -2,7 +2,7 @@ Please note that these instructions are for the **64-bit** version of [Python 3.
 
 1. OpenSSL libraries (64-bit)
 
-  - Download and extract [OpenSSL libraries](https://indy.fulgan.com/SSL/openssl-1.0.1u-x64_86-win64.zip) to a known location, e.g. `C:\OpenSSL`.
+  - Download and extract [OpenSSL libraries](https://indy.fulgan.com/SSL/openssl-1.0.2q-x64_86-win64.zip) to a known location, e.g. `C:\OpenSSL`.
   - **Prepend** `C:\OpenSSL` to your `PATH` environment variable. You will have to restart your running command line windows for this change to take effect.
 
 
