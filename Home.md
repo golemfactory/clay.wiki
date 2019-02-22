@@ -8,7 +8,6 @@ Welcome to the Golem wiki!
 * [[FAQ]]
 * [[Use cases]]
   - [[Blender]]
-  - [[LuxRender]]
 * [[Components and Licenses]]
 * [[Common problems]]
 * [[Development]]
