@@ -8,6 +8,7 @@ Tested, but removed:
 * 3DS Max rendering
 * PBRT rendering
 * Hashcash 
+* Luxrender
 
 Coming soon:
 * Machine-learning tasks
