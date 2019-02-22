@@ -12,4 +12,3 @@ It communicates with external technologies some of them may be downloaded and in
 Benchmarks:
 * General: [Minilight] (http://www.hxa.name/minilight) by Harrison Ainsworth / HXA7241 and Juraj Sukop
 * Blender: [scene-Helicopter] (https://www.blender.org/download/demo-files/) (CC0)
-* LuxRender: [SchoolCorridor](http://www.luxrender.net/wiki/Show-off_pack) by Simon Wendsche
