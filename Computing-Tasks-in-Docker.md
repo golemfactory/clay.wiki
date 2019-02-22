@@ -37,15 +37,11 @@ There is a new field `docker_images` which holds a list of `DockerImages`. The i
 So far there are three images:
 * `Dockerfile.base` for building the base image `golem/base` based on `debian/jessie`
 * `Dockerfile.blender` for building the Blender image `golem/blender` based on `golem/base`
-* `Dockerfile.luxrender` for building the LuxRendef image `golem/luxrender` based on `golem/base`
 
-To build, go to the golem root dir and execute, for `<image>` in `{"base", "blender", "luxrender"}`:
+To build, go to the golem root dir and execute, for `<image>` in `{"base", "blender"}`:
 ```
 $ docker build -t golem/<image> -f scripts/Dockerfile.<image> .
 ```
-
-Note that `Dockerfile.luxrender` downloads the luxrender binary distribution from imapp's repo 
-`https://github.com/imapp-pl/golem-binary-dependencies`.
 
 ## How to prepare a Docker-based task
 
