@@ -14,7 +14,7 @@ List of proposed  functionalities:
 * Local verification: a probabilistic verification system based on the calculation of a fraction of the task on the requestor’s machine;
 * Basic UI and CLI;
 * Basic reputation system; 
-* Implementation of Blender and LuxRender tasks.
+* Implementation of Blender tasks.
 
 Next version: [0.4] (https://github.com/golemfactory/golem/milestones/Brass%200.4) 
 
