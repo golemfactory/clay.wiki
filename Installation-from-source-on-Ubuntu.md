@@ -40,21 +40,21 @@ For more details on Python virtual envs take a look [here](https://docs.python-g
 **3a.** Install `virtualenv` and `virtualenvwrapper`:
 
    ```
-   $ pip3 install virtualenv virtualenvwrapper
-   $ source /usr/local/bin/virtualenvwrapper.sh
+   sudo pip3 install virtualenv virtualenvwrapper
+   source /usr/local/bin/virtualenvwrapper.sh
    ```
    The script `virtualenvwrapper.sh` provides additional commands that we'll use below.
 
 **3b.** Create a virtual env:
 
    ```
-   $ mkvirtualenv --python=$(which python3) golem-env
+   mkvirtualenv --python=$(which python3) golem-env
    ```
    This creates `~/.virtualenvs/golem-env`.
    At this point `(golem-env)` should appear at the beginning of your prompt.
    If you need to enable the virtual env manually just type:
    ```
-   $ workon golem-env
+   workon golem-env
    ```
 
 ### 4. Install additional Python libraries
@@ -86,8 +86,22 @@ If you run into import problems, e.g. `ImportError: cannot import name keccak`, 
   - `sudo pip install --upgrade pycryptodome`
 
 ### 7. Install HyperG
-Download the latest release [here](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases).
-Extract the archive in a directory available on your system's PATH.
+**7a.** Downloading binaries
+
+Download the latest Linux release [here](https://github.com/mfranciszkiewicz/golem-hyperdrive/releases).
+Extract the archive to a directory of your choosing, for example:
+```
+tar xzf hyperg_0.2.10_linux-x64.tar.gz $HOME/.local/bin/
+```
+
+**7b.** Adding HyperG to PATH
+
+HyperG needs to be available on your system's PATH. Considering the example above, the directory `$HOME/.local/bin` should already be included in PATH (this depends on your Ubuntu version, you can run `echo $PATH` to verify).
+
+If your HyperG directory is not included in PATH, you need to add it manually. For example, this can be done by adding the below line to `$HOME/.profile` (this assumes you're using `bash` as your shell, which is the default on Ubuntu):
+```
+export PATH="$PATH:<path_to_your_hyperg_directory>"
+```
 
 ### Done!
 You are now ready to run Golem!
