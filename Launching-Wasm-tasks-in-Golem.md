@@ -1,6 +1,3 @@
-WebAssembly Task
-================
-
 The WebAssembly task is capable of running arbitrary code compiled to
 WebAssembly with Emscripten backend on Golem. Under the hood, the task uses
 the [WebAssembly Sandbox](https://github.com/golemfactory/sp-wasm).
