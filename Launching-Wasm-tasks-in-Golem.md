@@ -8,7 +8,7 @@ task on Golem.
 
 ### Program compilation
 First, you have to compile the code you want to run to WebAssembly using Emscripteny+JavaScript
-backend. The instructions on how to that can be found
+backend. The instructions on how to do that can be found
 [here](https://github.com/golemfactory/sp-wasm).
 
 ### Subtask division
