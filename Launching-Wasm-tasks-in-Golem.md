@@ -122,4 +122,4 @@ golemcli tasks create path/to/the/task_definition.json
 
 ## Wasm store
 In order to simplify the on-boarding process for Wasm in Golem, we have prepared a special repo on Github which
-includes several example precompiled Wasm binaries that are known to run fine in Golem. The repo can be accessed [here](https://github.com/golemfactory/wasm-store).
+contains a curated list of precompiled Wasm binaries that are known to run fine in Golem. The repo can be accessed [here](https://github.com/golemfactory/wasm-store).
