@@ -1,11 +1,1 @@
-Welcome to the Golem wiki!
-
-* [[About]]
-* [[Roadmap]]
-* [[Installation]]
-* [[Testing]]
-* [[Command Line]]
-* [[FAQ]]
-* [[Components and Licenses]]
-* [[Common problems]]
-* [[Development]]
+You can find Golem documentation [here](https://docs.golem.network/#/)
